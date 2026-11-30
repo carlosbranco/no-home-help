@@ -1,0 +1,390 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "ES",
+    "country_name": "Spain",
+    "country_local_name": "España",
+    "country_slug": "spain",
+    "region_code": "52",
+    "region_name": "Aragón",
+    "region_slug": "aragon",
+    "city_name": "Zaragoza",
+    "city_slug": "zaragoza"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Zaragoza - No Home Help",
+    "description": "Ayuda para personas sin hogar en Zaragoza: shelter, food, health care, benefits, jobs, legal advice and specialist support."
+  },
+  "page": {
+    "heading": "Ayuda para personas sin hogar en Zaragoza",
+    "last_verified": "2026-11-30",
+    "urgent": "Emergencia: 112. Para alojamiento y atención social, contacta con el Albergue Municipal en el 976 726 047.",
+    "notice": "Los alojamientos pueden estar completos, cambiar horarios o exigir valoración. Llama antes siempre que sea posible. Ningún recurso garantiza plaza, ayuda económica, tratamiento o empleo.",
+    "intro": "Empieza por la puerta de entrada local. Si el primer recurso está completo, pide otra opción concreta. Explica quién necesita ayuda, si hay menores, embarazo, discapacidad, violencia, un animal o una necesidad médica urgente.",
+    "footer": "No Home Help es independiente de administraciones y entidades. La información se comprobó con fuentes oficiales o de los propios servicios; comunica cualquier cambio."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Ayuda urgente y orientación",
+      "entries": [
+        {
+          "id": "112-emergencias",
+          "title": "112 — emergencias",
+          "description": "Llama ante peligro inmediato, lesión grave, incendio, sobredosis o delito en curso. Es gratuito y coordina los servicios de emergencia.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "112",
+          "website": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_es.htm",
+          "hours": "24 horas",
+          "how_to_access": "Di la dirección o punto reconocible, qué ocurre y cuántas personas necesitan ayuda."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Alojamiento de emergencia y vivienda",
+      "entries": [
+        {
+          "id": "albergue-municipal-zaragoza",
+          "title": "Albergue Municipal de Zaragoza — primera atención",
+          "description": "Centro municipal con acogida, alojamiento, higiene, alimentación y atención social. La disponibilidad y duración dependen de valoración; no se garantiza plaza.",
+          "last_verified": "2026-11-30",
+          "address": "Calle Alonso V, 30, 50002 Zaragoza",
+          "phone": "976726047",
+          "website": "https://www.zaragoza.es/sede/servicio/equipamiento/490",
+          "hours": "24 horas",
+          "how_to_access": "Llama o acude y explica si necesitas dormir esa noche, composición familiar, movilidad, salud y cualquier riesgo."
+        },
+        {
+          "id": "hermandad-refugio-zaragoza",
+          "title": "Hermandad del Refugio",
+          "description": "Entidad histórica que ofrece acogida y distintos apoyos básicos, incluidos alojamiento y comida según capacidad y programa.",
+          "last_verified": "2026-11-30",
+          "address": "Calle Crespo de Agüero, 1, Zaragoza",
+          "phone": "976221837",
+          "website": "https://www.hermandaddelrefugio.es/",
+          "hours": "",
+          "how_to_access": "Llama antes para confirmar qué servicio está activo, horario y requisitos de entrada."
+        },
+        {
+          "id": "servicios-sociales-alojamiento-zaragoza",
+          "title": "Servicios Sociales — alternativas de alojamiento",
+          "description": "Los servicios sociales municipales pueden valorar recursos de emergencia y otras alternativas cuando los albergues conocidos están completos o no son adecuados.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "010",
+          "website": "https://www.zaragoza.es/sede/portal/servicios-sociales/servicio/centros/",
+          "hours": "",
+          "how_to_access": "Explica que no tienes un lugar seguro esa noche y pide una alternativa concreta, no solo una cita posterior."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Comida y alimentos",
+      "entries": [
+        {
+          "id": "hermandad-refugio-comidas",
+          "title": "Hermandad del Refugio — alimentación",
+          "description": "Ofrece apoyo alimentario dentro de sus programas. Los turnos y el acceso pueden cambiar.",
+          "last_verified": "2026-11-30",
+          "address": "Calle Crespo de Agüero, 1, Zaragoza",
+          "phone": "976221837",
+          "website": "https://www.hermandaddelrefugio.es/",
+          "hours": "",
+          "how_to_access": "Confirma por teléfono si la comida requiere valoración o derivación."
+        },
+        {
+          "id": "bancos-de-alimentos-fesbal",
+          "title": "Bancos de Alimentos — localizar una entidad",
+          "description": "La red informa de bancos de alimentos provinciales. Normalmente la entrega se realiza mediante entidades sociales y puede requerir derivación.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.fesbal.org.es/",
+          "hours": "",
+          "how_to_access": "Busca el banco provincial y pregunta qué entidad puede valorar y tramitar la ayuda en tu zona."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Apoyo comunitario",
+      "entries": [
+        {
+          "id": "caritas-zaragoza",
+          "title": "Cáritas Diocesana de Zaragoza",
+          "description": "Acogida, orientación social y programas de inclusión, empleo y vivienda. La atención concreta depende de valoración.",
+          "last_verified": "2026-11-30",
+          "address": "Paseo Echegaray y Caballero, 100, Zaragoza",
+          "phone": "976294730",
+          "website": "https://www.caritas-zaragoza.org/",
+          "hours": "",
+          "how_to_access": "Llama para conocer el punto de primera acogida y si necesitas cita."
+        },
+        {
+          "id": "caritas-ayuda",
+          "title": "Cáritas — acogida y ayuda cercana",
+          "description": "La red diocesana ofrece acogida, orientación y, según la localidad, alimentos, ropa, alojamiento o apoyo de vivienda. Los recursos y horarios cambian por sede.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.caritas.es/",
+          "hours": "",
+          "how_to_access": "Usa el buscador de Cáritas diocesanas, llama antes y pregunta por el punto de acogida más cercano."
+        },
+        {
+          "id": "cruz-roja-ayuda",
+          "title": "Cruz Roja — atención a personas vulnerables",
+          "description": "Puede orientar sobre necesidades básicas, empleo, salud, migración y otros programas. Cada asamblea dispone de servicios distintos.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "900221122",
+          "website": "https://www2.cruzroja.es/",
+          "hours": "",
+          "how_to_access": "Llama o localiza la asamblea más cercana; explica la necesidad urgente y dónde te encuentras."
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": [
+        {
+          "id": "albergue-municipal-higiene",
+          "title": "Albergue Municipal — duchas e higiene",
+          "description": "El equipamiento municipal incluye servicios básicos de higiene para personas atendidas.",
+          "last_verified": "2026-11-30",
+          "address": "Calle Alonso V, 30, 50002 Zaragoza",
+          "phone": "976726047",
+          "website": "https://www.zaragoza.es/sede/servicio/equipamiento/490",
+          "hours": "",
+          "how_to_access": "Pregunta en recepción por acceso, turno y artículos que debes llevar."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa y calzado",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención sanitaria",
+      "entries": [
+        {
+          "id": "informacion-sanitaria-publica",
+          "title": "Sistema Nacional de Salud — orientación sanitaria",
+          "description": "Información sobre acceso a atención primaria, urgencias y tarjeta sanitaria. En una urgencia vital no retrases la atención por falta de documentos.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm",
+          "hours": "",
+          "how_to_access": "Pregunta en el centro de salud más cercano o en servicios sociales qué documentación alternativa puede aceptarse."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "linea-024",
+          "title": "024 — atención a la conducta suicida",
+          "description": "Línea nacional gratuita, confidencial y disponible para personas con pensamientos suicidas y para familiares. Si existe peligro inmediato, llama al 112.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "024",
+          "website": "https://www.sanidad.gob.es/linea024/home.htm",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Espacios públicos útiles",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y servicios sociales",
+      "entries": [
+        {
+          "id": "centros-servicios-sociales-zaragoza",
+          "title": "Centros Municipales de Servicios Sociales",
+          "description": "Valoración de ayudas, alojamiento, prestaciones, empadronamiento y acompañamiento social según domicilio o lugar de estancia.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "010",
+          "website": "https://www.zaragoza.es/sede/portal/servicios-sociales/servicio/centros/",
+          "hours": "",
+          "how_to_access": "Llama al 010 para localizar el centro correspondiente y pedir cita; indica si la necesidad es urgente."
+        },
+        {
+          "id": "ingreso-minimo-vital",
+          "title": "Ingreso Mínimo Vital",
+          "description": "Prestación de la Seguridad Social para hogares con ingresos y patrimonio bajos. Exige solicitud y comprobación de requisitos; no es una ayuda inmediata.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "020",
+          "website": "https://imv.seg-social.es/",
+          "hours": "",
+          "how_to_access": "Usa el simulador o pide cita con la Seguridad Social. Si no tienes dirección estable, solicita apoyo de servicios sociales."
+        },
+        {
+          "id": "servicios-sociales-municipales",
+          "title": "Servicios sociales municipales",
+          "description": "Pueden valorar alojamiento, ayudas urgentes, alimentos, empadronamiento, prestaciones y derivaciones. La ayuda depende de valoración, requisitos y presupuesto.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mdsocialesa2030.gob.es/derechos-sociales/servicios-sociales/index.htm",
+          "hours": "",
+          "how_to_access": "Pide cita en el ayuntamiento de la ciudad donde te encuentras y explica si duermes en la calle o puedes perder el alojamiento hoy."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Trabajo y formación",
+      "entries": [
+        {
+          "id": "sepe-empleo",
+          "title": "SEPE — prestaciones y búsqueda de empleo",
+          "description": "Información sobre prestaciones por desempleo, inscripción, formación y ofertas. Algunas gestiones requieren cita, identificación o inscripción autonómica.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "060",
+          "website": "https://www.sepe.es/HomeSepe/",
+          "hours": "",
+          "how_to_access": "Pide una cita o ayuda presencial si no tienes internet, teléfono estable o documentos completos."
+        },
+        {
+          "id": "empleate-portal",
+          "title": "Empléate — ofertas de trabajo",
+          "description": "Portal público de ofertas de empleo y formación. Nunca pagues por una entrevista y no entregues documentos originales a un supuesto empleador.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://empleate.gob.es/empleo/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ayuda jurídica",
+      "entries": [
+        {
+          "id": "asistencia-juridica-gratuita",
+          "title": "Asistencia jurídica gratuita",
+          "description": "Las personas sin recursos suficientes pueden solicitar abogado y otras prestaciones si cumplen los requisitos. La concesión no es automática.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mjusticia.gob.es/es/ciudadania/tramites/asistencia-juridica-gratuita",
+          "hours": "",
+          "how_to_access": "Pregunta en el Colegio de la Abogacía o juzgado de tu ciudad por el Servicio de Orientación Jurídica."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos y empadronamiento",
+      "entries": []
+    },
+    {
+      "id": "mail",
+      "title": "Correo y dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Consigna y pertenencias",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Violencia, abuso y seguridad",
+      "entries": [
+        {
+          "id": "telefono-016",
+          "title": "016 — violencia contra las mujeres",
+          "description": "Información, asesoramiento jurídico y atención psicosocial ante violencia contra las mujeres. No aparece en la factura, aunque conviene borrar el registro del teléfono.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "016",
+          "website": "https://violenciagenero.igualdad.gob.es/informacionUtil/recursos/telefono016/",
+          "hours": "24 horas",
+          "how_to_access": "En peligro inmediato llama al 112. También admite WhatsApp en el 600 000 016 y chat web."
+        },
+        {
+          "id": "trata-explotacion",
+          "title": "Atención ante trata o explotación",
+          "description": "La Policía Nacional mantiene un canal confidencial para comunicar trata de personas y explotación. En peligro inmediato llama al 112.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "900105090",
+          "website": "https://www.policia.es/_es/colabora_trata.php",
+          "hours": "24 horas",
+          "how_to_access": "También puede usarse trata@policia.es. No confrontes a la persona que controla a la víctima."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": [
+        {
+          "id": "cear-refugio-asilo",
+          "title": "CEAR — asilo y refugio",
+          "description": "Orientación para personas solicitantes de asilo, refugiadas o apátridas. Las citas, plazas y programas dependen de cada delegación.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.cear.es/",
+          "hours": "",
+          "how_to_access": "Consulta la delegación más cercana y confirma si atiende con cita o por derivación."
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}

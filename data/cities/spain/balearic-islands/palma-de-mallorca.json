@@ -1,0 +1,379 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "ES",
+    "country_name": "Spain",
+    "country_local_name": "España",
+    "country_slug": "spain",
+    "region_code": "07",
+    "region_name": "Islas Baleares",
+    "region_slug": "balearic-islands",
+    "city_name": "Palma de Mallorca",
+    "city_slug": "palma-de-mallorca"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Palma de Mallorca - No Home Help",
+    "description": "Ayuda para personas sin hogar en Palma de Mallorca: shelter, food, health care, benefits, jobs, legal advice and specialist support."
+  },
+  "page": {
+    "heading": "Ayuda para personas sin hogar en Palma de Mallorca",
+    "last_verified": "2026-11-30",
+    "urgent": "Emergencia: 112. Para una persona en la calle, solicita orientación a UMES o al recurso Ca l’Ardiaca.",
+    "notice": "Los alojamientos pueden estar completos, cambiar horarios o exigir valoración. Llama antes siempre que sea posible. Ningún recurso garantiza plaza, ayuda económica, tratamiento o empleo.",
+    "intro": "Empieza por la puerta de entrada local. Si el primer recurso está completo, pide otra opción concreta. Explica quién necesita ayuda, si hay menores, embarazo, discapacidad, violencia, un animal o una necesidad médica urgente.",
+    "footer": "No Home Help es independiente de administraciones y entidades. La información se comprobó con fuentes oficiales o de los propios servicios; comunica cualquier cambio."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Ayuda urgente y orientación",
+      "entries": [
+        {
+          "id": "umes-mallorca",
+          "title": "UMES — Unidad Móvil de Emergencia Social",
+          "description": "Equipo de calle del IMAS que contacta con personas sin hogar, valora necesidades y enlaza con alojamiento y servicios.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.imasmallorca.net/ca/unitat-mobil-demergencia-social-umes/",
+          "hours": "",
+          "how_to_access": "Usa la información de contacto publicada por IMAS o pide a emergencias que active recursos sociales cuando exista riesgo."
+        },
+        {
+          "id": "112-emergencias",
+          "title": "112 — emergencias",
+          "description": "Llama ante peligro inmediato, lesión grave, incendio, sobredosis o delito en curso. Es gratuito y coordina los servicios de emergencia.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "112",
+          "website": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_es.htm",
+          "hours": "24 horas",
+          "how_to_access": "Di la dirección o punto reconocible, qué ocurre y cuántas personas necesitan ayuda."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Alojamiento de emergencia y vivienda",
+      "entries": [
+        {
+          "id": "ca-lardiaca",
+          "title": "Ca l’Ardiaca — alojamiento transitorio",
+          "description": "Centro de baja exigencia con alojamiento y atención básica para personas sin hogar. La entrada y permanencia dependen de valoración y capacidad.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.imasmallorca.net/ca/ca-lardiaca-allotjament-transitori/",
+          "hours": "",
+          "how_to_access": "Contacta con IMAS o UMES para saber el procedimiento actual y si existe plaza."
+        },
+        {
+          "id": "casa-de-familia-sapiencia",
+          "title": "Casa de Família — Fundació Social La Sapiència",
+          "description": "Alojamiento temporal con acompañamiento social para recuperar autonomía. El acceso no es directo ni inmediato.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://sapiencia.org/casa-familia/",
+          "hours": "",
+          "how_to_access": "Requiere valoración técnica y puede existir lista de espera; llama para conocer la vía de derivación."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Comida y alimentos",
+      "entries": [
+        {
+          "id": "ca-lardiaca-necesidades-basicas",
+          "title": "Ca l’Ardiaca — necesidades básicas",
+          "description": "El recurso cubre alimentación y necesidades básicas de las personas admitidas.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.imasmallorca.net/ca/ca-lardiaca-allotjament-transitori/",
+          "hours": "",
+          "how_to_access": "Pregunta a IMAS o UMES por apoyo de comida aunque no haya plaza de alojamiento."
+        },
+        {
+          "id": "bancos-de-alimentos-fesbal",
+          "title": "Bancos de Alimentos — localizar una entidad",
+          "description": "La red informa de bancos de alimentos provinciales. Normalmente la entrega se realiza mediante entidades sociales y puede requerir derivación.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.fesbal.org.es/",
+          "hours": "",
+          "how_to_access": "Busca el banco provincial y pregunta qué entidad puede valorar y tramitar la ayuda en tu zona."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Apoyo comunitario",
+      "entries": [
+        {
+          "id": "imas-inclusion-social",
+          "title": "IMAS — Inclusión Social",
+          "description": "Información insular sobre recursos para personas sin hogar, acompañamiento y derivaciones.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.imasmallorca.net/ca/inclusio-social/",
+          "hours": "",
+          "how_to_access": "Explica dónde estás durmiendo y pregunta por el recurso de primera acogida adecuado a tu situación."
+        },
+        {
+          "id": "caritas-ayuda",
+          "title": "Cáritas — acogida y ayuda cercana",
+          "description": "La red diocesana ofrece acogida, orientación y, según la localidad, alimentos, ropa, alojamiento o apoyo de vivienda. Los recursos y horarios cambian por sede.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.caritas.es/",
+          "hours": "",
+          "how_to_access": "Usa el buscador de Cáritas diocesanas, llama antes y pregunta por el punto de acogida más cercano."
+        },
+        {
+          "id": "cruz-roja-ayuda",
+          "title": "Cruz Roja — atención a personas vulnerables",
+          "description": "Puede orientar sobre necesidades básicas, empleo, salud, migración y otros programas. Cada asamblea dispone de servicios distintos.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "900221122",
+          "website": "https://www2.cruzroja.es/",
+          "hours": "",
+          "how_to_access": "Llama o localiza la asamblea más cercana; explica la necesidad urgente y dónde te encuentras."
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": [
+        {
+          "id": "ca-lardiaca-higiene",
+          "title": "Ca l’Ardiaca — higiene",
+          "description": "El centro ofrece higiene y atención básica dentro del servicio de alojamiento y centro de día.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.imasmallorca.net/ca/ca-lardiaca-allotjament-transitori/",
+          "hours": "",
+          "how_to_access": "Confirma si el servicio de día puede utilizarse sin estancia nocturna."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa y calzado",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención sanitaria",
+      "entries": [
+        {
+          "id": "informacion-sanitaria-publica",
+          "title": "Sistema Nacional de Salud — orientación sanitaria",
+          "description": "Información sobre acceso a atención primaria, urgencias y tarjeta sanitaria. En una urgencia vital no retrases la atención por falta de documentos.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm",
+          "hours": "",
+          "how_to_access": "Pregunta en el centro de salud más cercano o en servicios sociales qué documentación alternativa puede aceptarse."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "linea-024",
+          "title": "024 — atención a la conducta suicida",
+          "description": "Línea nacional gratuita, confidencial y disponible para personas con pensamientos suicidas y para familiares. Si existe peligro inmediato, llama al 112.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "024",
+          "website": "https://www.sanidad.gob.es/linea024/home.htm",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Espacios públicos útiles",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y servicios sociales",
+      "entries": [
+        {
+          "id": "ingreso-minimo-vital",
+          "title": "Ingreso Mínimo Vital",
+          "description": "Prestación de la Seguridad Social para hogares con ingresos y patrimonio bajos. Exige solicitud y comprobación de requisitos; no es una ayuda inmediata.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "020",
+          "website": "https://imv.seg-social.es/",
+          "hours": "",
+          "how_to_access": "Usa el simulador o pide cita con la Seguridad Social. Si no tienes dirección estable, solicita apoyo de servicios sociales."
+        },
+        {
+          "id": "servicios-sociales-municipales",
+          "title": "Servicios sociales municipales",
+          "description": "Pueden valorar alojamiento, ayudas urgentes, alimentos, empadronamiento, prestaciones y derivaciones. La ayuda depende de valoración, requisitos y presupuesto.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mdsocialesa2030.gob.es/derechos-sociales/servicios-sociales/index.htm",
+          "hours": "",
+          "how_to_access": "Pide cita en el ayuntamiento de la ciudad donde te encuentras y explica si duermes en la calle o puedes perder el alojamiento hoy."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Trabajo y formación",
+      "entries": [
+        {
+          "id": "sepe-empleo",
+          "title": "SEPE — prestaciones y búsqueda de empleo",
+          "description": "Información sobre prestaciones por desempleo, inscripción, formación y ofertas. Algunas gestiones requieren cita, identificación o inscripción autonómica.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "060",
+          "website": "https://www.sepe.es/HomeSepe/",
+          "hours": "",
+          "how_to_access": "Pide una cita o ayuda presencial si no tienes internet, teléfono estable o documentos completos."
+        },
+        {
+          "id": "empleate-portal",
+          "title": "Empléate — ofertas de trabajo",
+          "description": "Portal público de ofertas de empleo y formación. Nunca pagues por una entrevista y no entregues documentos originales a un supuesto empleador.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://empleate.gob.es/empleo/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ayuda jurídica",
+      "entries": [
+        {
+          "id": "asistencia-juridica-gratuita",
+          "title": "Asistencia jurídica gratuita",
+          "description": "Las personas sin recursos suficientes pueden solicitar abogado y otras prestaciones si cumplen los requisitos. La concesión no es automática.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mjusticia.gob.es/es/ciudadania/tramites/asistencia-juridica-gratuita",
+          "hours": "",
+          "how_to_access": "Pregunta en el Colegio de la Abogacía o juzgado de tu ciudad por el Servicio de Orientación Jurídica."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos y empadronamiento",
+      "entries": []
+    },
+    {
+      "id": "mail",
+      "title": "Correo y dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Consigna y pertenencias",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Violencia, abuso y seguridad",
+      "entries": [
+        {
+          "id": "telefono-016",
+          "title": "016 — violencia contra las mujeres",
+          "description": "Información, asesoramiento jurídico y atención psicosocial ante violencia contra las mujeres. No aparece en la factura, aunque conviene borrar el registro del teléfono.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "016",
+          "website": "https://violenciagenero.igualdad.gob.es/informacionUtil/recursos/telefono016/",
+          "hours": "24 horas",
+          "how_to_access": "En peligro inmediato llama al 112. También admite WhatsApp en el 600 000 016 y chat web."
+        },
+        {
+          "id": "trata-explotacion",
+          "title": "Atención ante trata o explotación",
+          "description": "La Policía Nacional mantiene un canal confidencial para comunicar trata de personas y explotación. En peligro inmediato llama al 112.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "900105090",
+          "website": "https://www.policia.es/_es/colabora_trata.php",
+          "hours": "24 horas",
+          "how_to_access": "También puede usarse trata@policia.es. No confrontes a la persona que controla a la víctima."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": [
+        {
+          "id": "cear-refugio-asilo",
+          "title": "CEAR — asilo y refugio",
+          "description": "Orientación para personas solicitantes de asilo, refugiadas o apátridas. Las citas, plazas y programas dependen de cada delegación.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.cear.es/",
+          "hours": "",
+          "how_to_access": "Consulta la delegación más cercana y confirma si atiende con cita o por derivación."
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}

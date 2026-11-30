@@ -1,0 +1,356 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "it",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "IT",
+    "country_name": "Italy",
+    "country_local_name": "Italia",
+    "country_slug": "italy",
+    "region_code": "05",
+    "region_name": "Emilia-Romagna",
+    "region_slug": "emilia-romagna",
+    "city_name": "Bologna",
+    "city_slug": "bologna"
+  },
+  "seo": {
+    "title": "Aiuto per persone senza dimora a Bologna - No Home Help",
+    "description": "Aiuto per persone senza dimora a Bologna: shelter, food, health care, benefits, jobs, legal advice and specialist support."
+  },
+  "page": {
+    "heading": "Aiuto per persone senza dimora a Bologna",
+    "last_verified": "2026-11-30",
+    "urgent": "Emergenza immediata: 112. L’Help Center della stazione è il primo accesso cittadino per orientamento e posti disponibili.",
+    "notice": "Le strutture possono essere piene, cambiare orari o richiedere una valutazione. Telefona prima. Nessun elenco garantisce un posto, una prestazione, cure o lavoro.",
+    "intro": "Inizia dal punto di accesso locale. Se il primo servizio è pieno, chiedi un’alternativa concreta. Indica minori, gravidanza, disabilità, violenza, animali e bisogni sanitari urgenti.",
+    "footer": "No Home Help è indipendente da enti e servizi. Le informazioni sono state controllate su fonti ufficiali o dei gestori; segnala ogni cambiamento."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergenza e primo orientamento",
+      "entries": [
+        {
+          "id": "help-center-bologna",
+          "title": "Help Center Bologna",
+          "description": "Punto di primo accesso quotidiano per persone senza dimora: ascolto, orientamento a posti letto, pasti e servizi.",
+          "last_verified": "2026-11-30",
+          "address": "Lato est della stazione di Bologna",
+          "phone": "",
+          "website": "https://www.aspbologna.it/it/attivato-help-center-a-bologna",
+          "hours": "Aperto ogni giorno; verificare gli orari",
+          "how_to_access": "Presentati e indica chiaramente se ti serve un posto per la notte. La presa in carico non garantisce un letto."
+        },
+        {
+          "id": "112-numero-unico-emergenza",
+          "title": "112 — numero unico di emergenza",
+          "description": "Chiama per pericolo immediato, grave malore, incendio, overdose o reato in corso. La chiamata è gratuita.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "112",
+          "website": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_it.htm",
+          "hours": "24 ore",
+          "how_to_access": "Indica luogo preciso, cosa è successo e quante persone hanno bisogno di aiuto."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Accoglienza notturna e abitare",
+      "entries": [
+        {
+          "id": "strutture-accoglienza-asp-bologna",
+          "title": "Strutture di accoglienza ASP",
+          "description": "Rete cittadina di dormitori e strutture per diversi livelli di bisogno. Accesso, durata e requisiti cambiano per servizio.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.aspbologna.it/it/strutture-di-accoglienza",
+          "hours": "",
+          "how_to_access": "Chiedi all’Help Center o al servizio sociale bassa soglia quale struttura ha disponibilità e può accoglierti."
+        },
+        {
+          "id": "help-center-accesso-posti-letto",
+          "title": "Help Center — accesso ai posti letto",
+          "description": "Il punto in stazione verifica bisogni e orienta ai posti disponibili nella rete cittadina. La valutazione non garantisce una sistemazione.",
+          "last_verified": "2026-11-30",
+          "address": "Lato est della stazione di Bologna",
+          "phone": "",
+          "website": "https://www.aspbologna.it/it/attivato-help-center-a-bologna",
+          "hours": "Aperto ogni giorno; verificare gli orari",
+          "how_to_access": "Presentati il prima possibile e chiedi una seconda opzione se non c’è posto nella prima struttura."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Pasti e alimenti",
+      "entries": [
+        {
+          "id": "help-center-pasti-bologna",
+          "title": "Help Center — orientamento a pasti",
+          "description": "Il punto orienta alle mense e alle distribuzioni attive, che possono avere turni o invio.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.aspbologna.it/it/attivato-help-center-a-bologna",
+          "hours": "",
+          "how_to_access": "Chiedi il servizio disponibile oggi e una seconda opzione in caso di chiusura o esaurimento."
+        },
+        {
+          "id": "caritas-diocesana",
+          "title": "Caritas — centro di ascolto locale",
+          "description": "I centri diocesani possono offrire ascolto, pasti, viveri, vestiario, docce o orientamento. Servizi e accesso cambiano in ogni città.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.caritas.it/",
+          "hours": "",
+          "how_to_access": "Trova la Caritas diocesana, telefona prima e chiedi quale centro accoglie nuove persone."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Centri di ascolto e comunità",
+      "entries": [
+        {
+          "id": "servizio-sociale-bassa-soglia",
+          "title": "Servizio sociale di bassa soglia",
+          "description": "Servizio dedicato a persone adulte in grave emarginazione, con valutazione, presa in carico e collegamento ai servizi.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.aspbologna.it/it/servizio-sociale-di-bassa-soglia",
+          "hours": "",
+          "how_to_access": "Chiedi appuntamento o invio tramite Help Center; porta i documenti disponibili ma segnala subito se mancano."
+        },
+        {
+          "id": "santegidio-dove",
+          "title": "Comunità di Sant’Egidio — guida Dove",
+          "description": "La guida raccoglie mense, dormitori, docce, cure e altri servizi gratuiti in diverse città. Verifica sempre luogo e orari prima di partire.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.santegidio.org/pageID/30476/langID/it/DOVE.html",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Docce, lavanderia e igiene",
+      "entries": [
+        {
+          "id": "help-center-servizi-base-bologna",
+          "title": "Servizi di base per persone senza dimora",
+          "description": "La rete di bassa soglia collega a docce, lavanderia e altri bisogni essenziali secondo disponibilità.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.aspbologna.it/it/servizio-sociale-di-bassa-soglia",
+          "hours": "",
+          "how_to_access": "Domanda all’Help Center quale servizio accetta oggi e se serve prenotazione."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Vestiti e scarpe",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Assistenza sanitaria",
+      "entries": [
+        {
+          "id": "assistenza-sanitaria-ssn",
+          "title": "Servizio Sanitario Nazionale",
+          "description": "Informazioni su pronto soccorso, medico di base, tessera sanitaria e accesso alle cure. In emergenza non ritardare le cure per mancanza di documenti.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.salute.gov.it/new/it/tema/assistenza-sanitaria/",
+          "hours": "",
+          "how_to_access": "Chiedi alla ASL locale il punto di accesso e, se necessario, informazioni sui codici STP o ENI."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salute mentale e dipendenze",
+      "entries": [
+        {
+          "id": "telefono-amico-italia",
+          "title": "Telefono Amico Italia",
+          "description": "Ascolto confidenziale per solitudine, crisi emotiva o pensieri suicidi. In pericolo immediato chiama il 112.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "0223272327",
+          "website": "https://www.telefonoamico.it/",
+          "hours": "",
+          "how_to_access": "Controlla sul sito gli orari del telefono e del servizio WhatsApp."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Spazi pubblici utili",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Telefono, ricarica e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Trasporti",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestazioni e servizi sociali",
+      "entries": [
+        {
+          "id": "assegno-di-inclusione",
+          "title": "Assegno di inclusione — ADI",
+          "description": "Sostegno economico e percorso di inclusione per nuclei che rispettano requisiti familiari, economici e di residenza. Non è un aiuto immediato.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.lavoro.gov.it/temi-e-priorita/decreto-lavoro/pagine/assegno-di-inclusione",
+          "hours": "",
+          "how_to_access": "Chiedi a servizi sociali, INPS o patronato una verifica dei requisiti e aiuto con la domanda."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Lavoro e formazione",
+      "entries": [
+        {
+          "id": "centri-per-impiego",
+          "title": "Centri per l’impiego",
+          "description": "Iscrizione, orientamento, offerte e programmi di formazione regionali. Molti servizi sono disponibili anche allo sportello.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.lavoro.gov.it/temi-e-priorita-occupazione/focus/centri-limpiego",
+          "hours": "",
+          "how_to_access": "Porta i documenti disponibili e spiega se non hai domicilio, telefono o accesso internet stabile."
+        },
+        {
+          "id": "supporto-formazione-lavoro",
+          "title": "Supporto per la formazione e il lavoro — SFL",
+          "description": "Percorso collegato a formazione e ricerca attiva di lavoro per persone che rispettano i requisiti. Richiede domanda e partecipazione alle attività.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.lavoro.gov.it/temi-e-priorita/decreto-lavoro/pagine/supporto-la-formazione-e-il-lavoro",
+          "hours": "",
+          "how_to_access": "Patronato, INPS o centro per l’impiego possono aiutare a verificare l’accesso."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Assistenza legale",
+      "entries": [
+        {
+          "id": "patrocinio-spese-stato",
+          "title": "Patrocinio a spese dello Stato",
+          "description": "Chi ha reddito basso può chiedere assistenza legale pagata dallo Stato se rientra nei limiti e la causa è ammissibile.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "",
+          "website": "https://www.giustizia.it/giustizia/page/it/patrocinio_a_spese_dello_stato",
+          "hours": "",
+          "how_to_access": "Chiedi all’Ordine degli Avvocati locale informazioni, moduli e documenti necessari."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documenti e residenza",
+      "entries": []
+    },
+    {
+      "id": "mail",
+      "title": "Posta e recapito",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Deposito bagagli e beni",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Violenza, sfruttamento e sicurezza",
+      "entries": [
+        {
+          "id": "1522-violenza-stalking",
+          "title": "1522 — violenza e stalking",
+          "description": "Servizio pubblico gratuito e multilingue per violenza di genere e stalking, anche via chat.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "1522",
+          "website": "https://www.1522.eu/",
+          "hours": "24 ore",
+          "how_to_access": "In pericolo immediato chiama il 112. Non condividere pubblicamente l’indirizzo di una struttura protetta."
+        },
+        {
+          "id": "114-emergenza-infanzia",
+          "title": "114 — emergenza infanzia",
+          "description": "Segnalazione e aiuto per minori in pericolo, abuso, abbandono o grave emergenza.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "114",
+          "website": "https://www.114.it/",
+          "hours": "24 ore",
+          "how_to_access": "Se il pericolo è immediato chiama anche il 112."
+        },
+        {
+          "id": "numero-verde-antitratta",
+          "title": "800 290 290 — tratta e sfruttamento",
+          "description": "Numero gratuito e multilingue per persone costrette a lavoro, sesso, accattonaggio o attività illegali.",
+          "last_verified": "2026-11-30",
+          "address": "",
+          "phone": "800290290",
+          "website": "https://osservatoriointerventitratta.it/",
+          "hours": "24 ore",
+          "how_to_access": "In pericolo immediato chiama il 112 e non affrontare chi controlla la persona."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Sostegno specialistico",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Veterani",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Aiuto per animali",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Altre risorse utili",
+      "entries": []
+    }
+  ]
+}
