@@ -1,0 +1,383 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "en",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "US",
+    "country_name": "United States",
+    "country_local_name": "United States",
+    "country_slug": "usa",
+    "region_code": "NH",
+    "region_name": "New Hampshire",
+    "region_slug": "new-hampshire",
+    "city_name": "Manchester",
+    "city_slug": "manchester"
+  },
+  "seo": {
+    "title": "Homeless and housing-crisis help in Manchester - No Home Help",
+    "description": "Current Manchester contacts for shelter, meals, day services, health care, benefits, jobs, legal help and specialist support."
+  },
+  "page": {
+    "heading": "Homeless and housing-crisis help in Manchester",
+    "last_verified": "2026-11-30",
+    "urgent": "Immediate danger or medical emergency: call 911. Local shelter or housing access: call 6036419441 (Manchester Coordinated Entry — Families in Transition). Community referrals: call 211. Mental-health crisis: call or text 988.",
+    "notice": "Shelters and services can be full, change hours or require an assessment. Call before travelling whenever possible. No listing guarantees a bed, housing, appointment, benefit, payment, treatment or job.",
+    "intro": "Start with the local coordinated-entry or shelter-access contact. If one shelter is full, ask about overflow, outreach and the next safe option. State who needs help, whether children or a pet are present, and any urgent health, safety, mobility or language needs.",
+    "footer": "No Home Help is independent of government and service providers. Information was checked against official provider or government pages; report a change if a number, address or access rule is no longer correct."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergency help and referral",
+      "entries": [
+        {
+          "id": "911-emergency-services",
+          "title": "911 — emergency services",
+          "description": "Call for immediate danger, serious injury, suspected overdose, fire or a crime in progress. Give the exact address or nearest intersection.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone service",
+          "phone": "911",
+          "website": "https://www.911.gov/needtocallortext911.html",
+          "hours": "24 hours",
+          "how_to_access": "Call 911. Do not use a shelter or referral number when someone needs an ambulance, fire response or immediate police help."
+        },
+        {
+          "id": "211-community-referrals",
+          "title": "211 — community-service referrals",
+          "description": "Referral service for current food, housing, health, transport and other help in Manchester. Availability and eligibility are controlled by each provider.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone and online service",
+          "phone": "211",
+          "website": "https://www.211.org/",
+          "hours": "Call 211 for current availability",
+          "how_to_access": "Call 211 and state the city, household type and immediate need. Ask the navigator to confirm hours and eligibility before travelling."
+        },
+        {
+          "id": "manchester-coordinated-entry",
+          "title": "Manchester Coordinated Entry — Families in Transition",
+          "description": "Local access point for housing assessment, outreach or current shelter referrals. Assessment and referral do not guarantee a bed or housing. Walk-in coordinated-entry assessment for adults; family and youth access points are also listed.",
+          "last_verified": "2026-11-30",
+          "address": "199 Manchester Street, Manchester, NH 03103",
+          "phone": "6036419441",
+          "website": "https://www.manchester-coc.org/need-help-with-housing",
+          "hours": "Monday–Friday 08:00–17:00",
+          "how_to_access": "Call or visit during the stated hours. Explain who needs help, current sleeping location and any urgent health, safety, disability, family or pet needs. Ask separately about same-night shelter."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Shelter and housing access",
+      "entries": [
+        {
+          "id": "new-horizons-shelter",
+          "title": "New Horizons emergency shelter — adults",
+          "description": "Emergency or temporary shelter. Capacity, eligibility, identification, belongings and conduct rules can change. Emergency dormitory shelter for adult men and women.",
+          "last_verified": "2026-11-30",
+          "address": "199 Manchester Street, Manchester, NH 03103",
+          "phone": "6036681877",
+          "website": "https://www.newhorizonsfornh.org/programs/shelter/",
+          "hours": "Daily sign-in; call to confirm current intake",
+          "how_to_access": "Call before travelling. State who needs shelter and ask about space, intake time, identification, accessibility, belongings and any sobriety or programme rules."
+        },
+        {
+          "id": "fit-family-shelter",
+          "title": "Families in Transition — family emergency shelter",
+          "description": "Emergency or temporary shelter. Capacity, eligibility, identification, belongings and conduct rules can change. Emergency shelter route for adults with children.",
+          "last_verified": "2026-11-30",
+          "address": "177 Lake Avenue, Manchester, NH 03103",
+          "phone": "6036419441",
+          "website": "https://www.fitnh.org/services/emergency-homeless-services/",
+          "hours": "Call for current family intake",
+          "how_to_access": "Call before travelling. State who needs shelter and ask about space, intake time, identification, accessibility, belongings and any sobriety or programme rules."
+        },
+        {
+          "id": "waypoint-young-adult-shelter",
+          "title": "Waypoint — young-adult emergency shelter",
+          "description": "Emergency or temporary shelter. Capacity, eligibility, identification, belongings and conduct rules can change. Low-barrier emergency shelter for young adults.",
+          "last_verified": "2026-11-30",
+          "address": "298 Hanover Street, Manchester, NH 03104",
+          "phone": "6035184000",
+          "website": "https://waypointnh.org/programs/emergency-homeless-shelter-for-young-adults/",
+          "hours": "Call for current intake",
+          "how_to_access": "Call before travelling. State who needs shelter and ask about space, intake time, identification, accessibility, belongings and any sobriety or programme rules."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food",
+      "entries": [
+        {
+          "id": "nh-food-bank",
+          "title": "New Hampshire Food Bank — food locator",
+          "description": "Food pantry, meal site or food-assistance locator. Supplies, schedules and household rules can change.",
+          "last_verified": "2026-11-30",
+          "address": "Partner pantries across Manchester",
+          "phone": "6036699725",
+          "website": "https://nhfoodbank.org/find-food/",
+          "hours": "Partner schedules vary",
+          "how_to_access": "Check the locator or call before travelling. Confirm serving time, stock, documents and household eligibility."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Community and religious help",
+      "entries": [
+        {
+          "id": "new-horizons-services",
+          "title": "New Horizons — meals, showers and laundry",
+          "description": "Daytime connection to basic needs, case management or housing services. Individual services and daily capacity vary.",
+          "last_verified": "2026-11-30",
+          "address": "199 Manchester Street, Manchester, NH 03103",
+          "phone": "6036681877",
+          "website": "https://www.newhorizonsfornh.org/",
+          "hours": "Call for current meal and service schedule",
+          "how_to_access": "Call before travelling and ask which day services are available, whether an appointment is needed and when sign-up closes."
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Showers, laundry and hygiene",
+      "entries": [
+        {
+          "id": "new-horizons-services-hygiene",
+          "title": "New Horizons — meals, showers and laundry — hygiene and basic services",
+          "description": "Access to showers, laundry or hygiene support through a shelter or day-service provider. Access can depend on capacity or programme participation.",
+          "last_verified": "2026-11-30",
+          "address": "199 Manchester Street, Manchester, NH 03103",
+          "phone": "6036681877",
+          "website": "https://www.newhorizonsfornh.org/",
+          "hours": "Call for current meal and service schedule",
+          "how_to_access": "Call or ask staff how shower, laundry and hygiene sign-ups work that day. Bring only items the provider permits."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Clothing",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Health care",
+      "entries": [
+        {
+          "id": "manchester-hch",
+          "title": "Health Care for the Homeless — Manchester",
+          "description": "Primary, behavioral or low-cost health care. Appointment, walk-in, insurance and sliding-fee rules vary.",
+          "last_verified": "2026-11-30",
+          "address": "293 Wilson Street, Manchester, NH 03103",
+          "phone": "6036657450",
+          "website": "https://www.manchesternh.gov/Departments/Health/Homeless-Healthcare-Project",
+          "hours": "Appointments and walk-ins; call for current clinic hours",
+          "how_to_access": "Call for an appointment or current walk-in process. Ask about fees, documents, prescriptions and language or accessibility support."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Mental health and addiction",
+      "entries": [
+        {
+          "id": "988-crisis-lifeline",
+          "title": "988 Suicide & Crisis Lifeline",
+          "description": "Crisis counselling by call, text or chat for mental-health, suicide or substance-use distress. It is not a substitute for 911 during immediate physical danger or a medical emergency.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone, text and online service",
+          "phone": "988",
+          "website": "https://988lifeline.org/",
+          "hours": "24 hours",
+          "how_to_access": "Call or text 988. Call 911 instead for immediate danger, serious injury or overdose requiring emergency medical care."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Public toilets and day facilities",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Phone charging and internet",
+      "entries": [
+        {
+          "id": "manchester-city-library",
+          "title": "Manchester City Library — computers and internet",
+          "description": "Public library access to computers, Wi-Fi, charging and printing. Guest sessions and printing may be limited.",
+          "last_verified": "2026-11-30",
+          "address": "405 Pine Street, Manchester, NH 03104",
+          "phone": "6036246550",
+          "website": "https://www.manchester.lib.nh.us/",
+          "hours": "Check current library hours",
+          "how_to_access": "Ask staff about guest computer access, Wi-Fi, charging and printing. Keep passwords and personal documents secure."
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Benefits and social support",
+      "entries": [
+        {
+          "id": "nh-easy",
+          "title": "NH EASY — food, medical and cash assistance",
+          "description": "Official route for food, medical, cash or related public-benefit applications. Eligibility and processing follow programme rules.",
+          "last_verified": "2026-11-30",
+          "address": "Online and DHHS district offices",
+          "phone": "6032719700",
+          "website": "https://nheasy.nh.gov/",
+          "hours": "Online; telephone hours vary",
+          "how_to_access": "Apply and retain the confirmation number. Ask about expedited food assistance and respond promptly to verification requests."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Employment",
+      "entries": [
+        {
+          "id": "american-job-center-locator",
+          "title": "American Job Center — local job and training help",
+          "description": "Official locator for public employment centers offering job search, resume, training and unemployment-service referrals. Individual programmes have eligibility rules.",
+          "last_verified": "2026-11-30",
+          "address": "Use the official locator for the nearest center",
+          "phone": "8778725627",
+          "website": "https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx",
+          "hours": "Hours vary by center",
+          "how_to_access": "Search by ZIP code, then call the selected center to confirm walk-in hours, identification needs and available employment services."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Legal aid",
+      "entries": [
+        {
+          "id": "nh-legal-assistance",
+          "title": "New Hampshire Legal Assistance",
+          "description": "Free civil legal information or representation for eligible low-income residents. Help is not guaranteed.",
+          "last_verified": "2026-11-30",
+          "address": "1850 Elm Street, Suite 7, Manchester, NH 03104",
+          "phone": "8006395290",
+          "website": "https://www.nhla.org/",
+          "hours": "Call or apply online",
+          "how_to_access": "Mention any eviction, court, benefits, domestic-violence or filing deadline immediately during intake."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents and identification",
+      "entries": []
+    },
+    {
+      "id": "mail",
+      "title": "Mailing address",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Storage",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Safety and domestic violence",
+      "entries": [
+        {
+          "id": "ywca-nh-crisis",
+          "title": "YWCA New Hampshire — domestic and sexual violence crisis line",
+          "description": "Confidential crisis support, safety planning, advocacy and possible shelter for survivors. Call 911 for immediate danger.",
+          "last_verified": "2026-11-30",
+          "address": "72 Concord Street, Manchester, NH 03101",
+          "phone": "6036682299",
+          "website": "https://ywcanh.org/",
+          "hours": "24-hour crisis line",
+          "how_to_access": "Call from a safe device if possible. State whether children, immediate danger, shelter, transport, language help or pet safety are needed."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Specialist support",
+      "entries": [
+        {
+          "id": "waypoint-youth",
+          "title": "Waypoint — youth coordinated entry and drop-in",
+          "description": "Specialist support for young people, families or another population facing homelessness. Age, household and programme rules apply.",
+          "last_verified": "2026-11-30",
+          "address": "326 Lincoln Street, Manchester, NH 03103",
+          "phone": "6035184000",
+          "website": "https://www.manchester-coc.org/need-help-with-housing",
+          "hours": "Weekday walk-in hours vary",
+          "how_to_access": "Call and confirm age or household eligibility, current openings, intake hours and required documents."
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Veterans support",
+      "entries": [
+        {
+          "id": "va-homeless-veterans-call-center",
+          "title": "National Call Center for Homeless Veterans",
+          "description": "VA line connecting veterans who are homeless or at risk with local VA staff, shelter and housing referrals, health care and benefits navigation. Calling does not require proof of VA eligibility first.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone service",
+          "phone": "8774243838",
+          "website": "https://www.va.gov/homeless/nationalcallcenter.asp",
+          "hours": "24 hours",
+          "how_to_access": "Call and provide the veteran's location and immediate needs. Ask for the nearest local VA homeless coordinator and emergency options."
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "title": "Help for people with pets",
+      "entries": [
+        {
+          "id": "feeding-pets-of-the-homeless",
+          "title": "Feeding Pets of the Homeless — pet food and veterinary-help locator",
+          "description": "National nonprofit locator and assistance line for pet food banks, limited veterinary help and pet resources for people experiencing homelessness. Funding and local availability vary.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone and online service",
+          "phone": "7758417463",
+          "website": "https://petsofthehomeless.org/get-help/",
+          "hours": "Call for current telephone hours",
+          "how_to_access": "Use the online locator or call. Explain the housing situation, pet, location and urgent veterinary or food need. Assistance is not guaranteed."
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other useful resources",
+      "entries": [
+        {
+          "id": "manchester-coc-help",
+          "title": "Manchester Continuum of Care — housing-help directory",
+          "description": "Official or provider-maintained directory for additional local shelter, outreach and basic-needs options.",
+          "last_verified": "2026-11-30",
+          "address": "Online regional resource",
+          "phone": "6036419441",
+          "website": "https://www.manchester-coc.org/need-help-with-housing",
+          "hours": "Online",
+          "how_to_access": "Use the directory to identify alternatives, then call each provider before travelling because hours, eligibility and vacancies change."
+        }
+      ]
+    }
+  ]
+}
