@@ -1,0 +1,393 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "en",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "US",
+    "country_name": "United States",
+    "country_local_name": "United States",
+    "country_slug": "usa",
+    "region_code": "PA",
+    "region_name": "Pennsylvania",
+    "region_slug": "pennsylvania",
+    "city_name": "Pittsburgh",
+    "city_slug": "pittsburgh"
+  },
+  "seo": {
+    "title": "Homeless and housing-crisis help in Pittsburgh - No Home Help",
+    "description": "Current Pittsburgh contacts for shelter, meals, day services, health care, benefits, jobs, legal help and specialist support."
+  },
+  "page": {
+    "heading": "Homeless and housing-crisis help in Pittsburgh",
+    "last_verified": "2026-11-30",
+    "urgent": "Immediate danger or medical emergency: call 911. Allegheny Link shelter and housing access: call 866-730-2368. Mental-health crisis: call or text 988.",
+    "notice": "Shelters and services can be full, change hours or require an assessment. Call before travelling whenever possible. No listing guarantees a bed, housing, appointment, benefit, payment, treatment or job.",
+    "intro": "Start with the local coordinated-entry or shelter-access contact. If one shelter is full, ask about overflow, outreach and the next safe option. State who needs help, whether children or a pet are present, and any urgent health, safety, mobility or language needs.",
+    "footer": "No Home Help is independent of government and service providers. Information was checked against official provider or government pages; report a change if a number, address or access rule is no longer correct."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergency help and referral",
+      "entries": [
+        {
+          "id": "911-emergency-services",
+          "title": "911 — emergency services",
+          "description": "Call for immediate danger, serious injury, suspected overdose, fire or a crime in progress. Give the exact address or nearest intersection.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone service",
+          "phone": "911",
+          "website": "https://www.911.gov/needtocallortext911.html",
+          "hours": "24 hours",
+          "how_to_access": "Call 911. Do not use a shelter or referral number when someone needs an ambulance, fire response or immediate police help."
+        },
+        {
+          "id": "211-community-referrals",
+          "title": "211 — community-service referrals",
+          "description": "Referral service for current food, housing, health, transport and other help in Pittsburgh. Availability and eligibility are controlled by each provider.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone and online service",
+          "phone": "211",
+          "website": "https://www.211.org/",
+          "hours": "Call 211 for current availability",
+          "how_to_access": "Call 211 and state the city, household type and immediate need. Ask the navigator to confirm hours and eligibility before travelling."
+        },
+        {
+          "id": "allegheny-link",
+          "title": "Allegheny Link — coordinated entry",
+          "description": "Single access point for emergency shelter, rental assistance, housing assessment and other homeless services in Allegheny County.",
+          "last_verified": "2026-11-30",
+          "address": "1 Smithfield Street, Pittsburgh, PA 15222",
+          "phone": "8667302368",
+          "website": "https://www.alleghenycounty.us/Services/Housing/Allegheny-Link",
+          "hours": "Monday–Friday 08:00–16:00",
+          "how_to_access": "Call or visit and describe household type, where you slept and immediate needs. Ask separately about same-night shelter."
+        },
+        {
+          "id": "allegheny-info-line",
+          "title": "Allegheny County human-services information",
+          "description": "Local information and referral for housing instability, shelter and public supports.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone service",
+          "phone": "4123504636",
+          "website": "https://www.alleghenycounty.us/Services/Housing/Allegheny-Link",
+          "hours": "Call for current hours",
+          "how_to_access": "Call and request the Allegheny Link or the appropriate housing and homeless-services team."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Shelter and housing access",
+      "entries": [
+        {
+          "id": "second-avenue-commons",
+          "title": "Second Avenue Commons",
+          "description": "Year-round adult shelter with 95 regular beds, seasonal overflow, day engagement center and onsite health services. Capacity changes.",
+          "last_verified": "2026-11-30",
+          "address": "700 Second Avenue, Pittsburgh, PA 15219",
+          "phone": "4127759001",
+          "website": "https://secondavenuecommons.org/",
+          "hours": "Shelter 24 hours; engagement center daily 07:00–19:00",
+          "how_to_access": "Call or visit and ask about current bed intake. State mobility and pet needs; ask Allegheny Link for alternatives if full."
+        },
+        {
+          "id": "light-of-life-voeghtly",
+          "title": "Light of Life — emergency shelter",
+          "description": "Faith-based emergency shelter and support for adults and families through separate programmes. Admission rules and capacity apply.",
+          "last_verified": "2026-11-30",
+          "address": "234 Voeghtly Street, Pittsburgh, PA 15212",
+          "phone": "4122586100",
+          "website": "https://www.lightoflife.org/get-help/",
+          "hours": "Call for current intake",
+          "how_to_access": "Call before travelling and ask which programme fits the household, current check-in time and faith or recovery expectations."
+        },
+        {
+          "id": "eecm-shelter",
+          "title": "East End Cooperative Ministry — shelter",
+          "description": "Emergency shelter and housing support for adults, with meals and case management. Capacity and referral procedures apply.",
+          "last_verified": "2026-11-30",
+          "address": "6140 Station Street, Pittsburgh, PA 15206",
+          "phone": "4123615549",
+          "website": "https://www.eecm.org/",
+          "hours": "Call for current intake",
+          "how_to_access": "Call or contact Allegheny Link. Confirm availability, referral requirements and arrival instructions."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food",
+      "entries": [
+        {
+          "id": "greater-pittsburgh-food-bank",
+          "title": "Greater Pittsburgh Community Food Bank — food locator",
+          "description": "Locator for partner pantries and distributions in Allegheny County. Partner schedules and requirements vary.",
+          "last_verified": "2026-11-30",
+          "address": "Use the official locator",
+          "phone": "4124603663",
+          "website": "https://pittsburghfoodbank.org/find-food/",
+          "hours": "Varies by partner",
+          "how_to_access": "Search by location, then call the selected site to confirm time and required information."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Community and religious help",
+      "entries": [
+        {
+          "id": "second-avenue-engagement-center",
+          "title": "Second Avenue Commons Engagement Center",
+          "description": "Indoor day center with showers, laundry, charging, computers, Wi-Fi and staff help with housing, insurance and identification.",
+          "last_verified": "2026-11-30",
+          "address": "700 Second Avenue, Pittsburgh, PA 15219",
+          "phone": "4127759001",
+          "website": "https://secondavenuecommons.org/engagement-center/",
+          "hours": "Daily 07:00–19:00",
+          "how_to_access": "Walk in during published hours. Ask staff how to queue for hygiene, computer and navigation services."
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Showers, laundry and hygiene",
+      "entries": [
+        {
+          "id": "second-avenue-hygiene",
+          "title": "Second Avenue Commons — showers and laundry",
+          "description": "Day-center showers and laundry for adults experiencing homelessness. Daily capacity may be limited.",
+          "last_verified": "2026-11-30",
+          "address": "700 Second Avenue, Pittsburgh, PA 15219",
+          "phone": "4127759001",
+          "website": "https://secondavenuecommons.org/engagement-center/",
+          "hours": "Daily 07:00–19:00",
+          "how_to_access": "Arrive early and ask the engagement-center desk for the sign-up procedure and item limits."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Clothing",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Health care",
+      "entries": [
+        {
+          "id": "upmc-second-avenue-clinic",
+          "title": "UPMC clinic at Second Avenue Commons",
+          "description": "Onsite physical and behavioral-health services for people using the Commons. Appointment and walk-in capacity vary.",
+          "last_verified": "2026-11-30",
+          "address": "700 Second Avenue, Pittsburgh, PA 15219",
+          "phone": "4127759001",
+          "website": "https://secondavenuecommons.org/",
+          "hours": "Monday–Friday 09:00–17:00",
+          "how_to_access": "Ask the engagement-center desk or call for current clinic access. Use 911 for a life-threatening emergency."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Mental health and addiction",
+      "entries": [
+        {
+          "id": "988-crisis-lifeline",
+          "title": "988 Suicide & Crisis Lifeline",
+          "description": "Crisis counselling by call, text or chat for mental-health, suicide or substance-use distress. It is not a substitute for 911 during immediate physical danger or a medical emergency.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone, text and online service",
+          "phone": "988",
+          "website": "https://988lifeline.org/",
+          "hours": "24 hours",
+          "how_to_access": "Call or text 988. Call 911 instead for immediate danger, serious injury or overdose requiring emergency medical care."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Public toilets and day facilities",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Phone charging and internet",
+      "entries": [
+        {
+          "id": "carnegie-library-downtown",
+          "title": "Carnegie Library — Downtown",
+          "description": "Public library with computers, Wi-Fi, charging and printing. Sessions and printing may be limited.",
+          "last_verified": "2026-11-30",
+          "address": "612 Smithfield Street, Pittsburgh, PA 15222",
+          "phone": "4122817141",
+          "website": "https://www.carnegielibrary.org/clp_location/downtown/",
+          "hours": "Check current branch hours",
+          "how_to_access": "Ask staff about computer access, charging and printing. Protect passwords on public devices."
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Benefits and social support",
+      "entries": [
+        {
+          "id": "pa-compass",
+          "title": "Pennsylvania COMPASS — SNAP, medical and cash assistance",
+          "description": "Official portal for food, medical and cash-benefit applications. Eligibility and expedited processing follow state rules.",
+          "last_verified": "2026-11-30",
+          "address": "Online and Allegheny County assistance offices",
+          "phone": "8665504355",
+          "website": "https://www.compass.state.pa.us/",
+          "hours": "Online; telephone hours vary",
+          "how_to_access": "Apply and retain the confirmation number. Ask about expedited SNAP and respond promptly to verification requests."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Employment",
+      "entries": [
+        {
+          "id": "american-job-center-locator",
+          "title": "American Job Center — local job and training help",
+          "description": "Official locator for public employment centers offering job search, resume, training and unemployment-service referrals. Individual programs have eligibility rules.",
+          "last_verified": "2026-11-30",
+          "address": "Use the official locator for the nearest center",
+          "phone": "8778725627",
+          "website": "https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx",
+          "hours": "Hours vary by center",
+          "how_to_access": "Search by ZIP code, then call the selected center to confirm walk-in hours, identification needs and available employment services."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Legal aid",
+      "entries": [
+        {
+          "id": "neighborhood-legal-services",
+          "title": "Neighborhood Legal Services",
+          "description": "Free civil legal help for eligible low-income residents, including housing, benefits, family and consumer matters. Representation is not guaranteed.",
+          "last_verified": "2026-11-30",
+          "address": "928 Penn Avenue, Pittsburgh, PA 15222",
+          "phone": "4122556700",
+          "website": "https://nlsa.us/get-help/",
+          "hours": "Call or apply online for intake",
+          "how_to_access": "Mention any eviction, hearing, benefits or filing deadline immediately."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents and identification",
+      "entries": []
+    },
+    {
+      "id": "mail",
+      "title": "Mailing address",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Storage",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Safety and domestic violence",
+      "entries": [
+        {
+          "id": "womens-center-shelter",
+          "title": "Women's Center & Shelter of Greater Pittsburgh",
+          "description": "Confidential domestic-violence crisis support, safety planning, advocacy and emergency shelter access.",
+          "last_verified": "2026-11-30",
+          "address": "Confidential shelter location",
+          "phone": "4126878005",
+          "website": "https://wcspittsburgh.org/",
+          "hours": "24-hour hotline",
+          "how_to_access": "Call from a safe device. State whether children, immediate danger, shelter or transport are needed. Call 911 for immediate danger."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Specialist support",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Veterans support",
+      "entries": [
+        {
+          "id": "va-homeless-veterans-call-center",
+          "title": "National Call Center for Homeless Veterans",
+          "description": "VA line connecting veterans who are homeless or at risk with local VA staff, shelter and housing referrals, health care and benefits navigation. Calling does not require proof of VA eligibility first.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone service",
+          "phone": "8774243838",
+          "website": "https://www.va.gov/homeless/nationalcallcenter.asp",
+          "hours": "24 hours",
+          "how_to_access": "Call and provide the veteran's location and immediate needs. Ask for the nearest local VA homeless coordinator and emergency options."
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "title": "Help for people with pets",
+      "entries": [
+        {
+          "id": "feeding-pets-of-the-homeless",
+          "title": "Feeding Pets of the Homeless — pet food and veterinary-help locator",
+          "description": "National nonprofit locator and assistance line for pet food banks, limited veterinary help and pet resources for people experiencing homelessness. Funding and local availability vary.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone and online service",
+          "phone": "7758417463",
+          "website": "https://petsofthehomeless.org/get-help/",
+          "hours": "Call for current telephone hours",
+          "how_to_access": "Use the online locator or call. Explain the housing situation, pet, location and urgent veterinary or food need. Assistance is not guaranteed."
+        },
+        {
+          "id": "second-avenue-pets",
+          "title": "Second Avenue Commons — shelter route that welcomes pets",
+          "description": "The county identifies Second Avenue Commons as a pet-welcoming shelter option. Capacity and animal-safety rules still apply.",
+          "last_verified": "2026-11-30",
+          "address": "700 Second Avenue, Pittsburgh, PA 15219",
+          "phone": "4127759001",
+          "website": "https://www.alleghenycounty.us/News-Articles/Allegheny-County-Press-Releases/November-2026/11-2-26-Winter-Shelter-Plan",
+          "hours": "Call before arrival",
+          "how_to_access": "Tell staff about the animal before travelling and ask about space, vaccination records, supplies and behavior rules."
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other useful resources",
+      "entries": [
+        {
+          "id": "allegheny-shelter-list",
+          "title": "Allegheny County current shelter list",
+          "description": "Official county route to current adult and family shelter information, including seasonal overflow.",
+          "last_verified": "2026-11-30",
+          "address": "Online resource",
+          "phone": "8667302368",
+          "website": "https://connect.alleghenycounty.us/shelter/",
+          "hours": "Online",
+          "how_to_access": "Check the current list and call Allegheny Link or the shelter before travelling."
+        }
+      ]
+    }
+  ]
+}

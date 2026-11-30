@@ -1,0 +1,394 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "en",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "US",
+    "country_name": "United States",
+    "country_local_name": "United States",
+    "country_slug": "usa",
+    "region_code": "NE",
+    "region_name": "Nebraska",
+    "region_slug": "nebraska",
+    "city_name": "Omaha",
+    "city_slug": "omaha"
+  },
+  "seo": {
+    "title": "Homeless and housing-crisis help in Omaha - No Home Help",
+    "description": "Current Omaha contacts for shelter, meals, day services, health care, benefits, jobs, legal help and specialist support."
+  },
+  "page": {
+    "heading": "Homeless and housing-crisis help in Omaha",
+    "last_verified": "2026-11-30",
+    "urgent": "Immediate danger or medical emergency: call 911. Coordinated-entry and adult shelter access is available through Siena Francis House at 402-341-1821. Community referrals: call 211. Mental-health crisis: call or text 988.",
+    "notice": "Shelters and services can be full, change hours or require an assessment. Call before travelling whenever possible. No listing guarantees a bed, housing, appointment, benefit, payment, treatment or job.",
+    "intro": "Start with the local coordinated-entry or shelter-access contact. If one shelter is full, ask about overflow, outreach and the next safe option. State who needs help, whether children or a pet are present, and any urgent health, safety, mobility or language needs.",
+    "footer": "No Home Help is independent of government and service providers. Information was checked against official provider or government pages; report a change if a number, address or access rule is no longer correct."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergency help and referral",
+      "entries": [
+        {
+          "id": "911-emergency-services",
+          "title": "911 — emergency services",
+          "description": "Call for immediate danger, serious injury, suspected overdose, fire or a crime in progress. Give the exact address or nearest intersection.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone service",
+          "phone": "911",
+          "website": "https://www.911.gov/needtocallortext911.html",
+          "hours": "24 hours",
+          "how_to_access": "Call 911. Do not use a shelter or referral number when someone needs an ambulance, fire response or immediate police help."
+        },
+        {
+          "id": "211-community-referrals",
+          "title": "211 — community-service referrals",
+          "description": "Referral service for current food, housing, health, transport and other help in Omaha. Availability and eligibility are controlled by each provider.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone and online service",
+          "phone": "211",
+          "website": "https://www.211.org/",
+          "hours": "Call 211 for current availability",
+          "how_to_access": "Call 211 and state the city, household type and immediate need. Ask the navigator to confirm hours and eligibility before travelling."
+        },
+        {
+          "id": "omaha-coordinated-entry",
+          "title": "Omaha Metro Coordinated Entry",
+          "description": "Housing assessment through local access points for adults, families, youth and veterans experiencing homelessness. Assessment does not guarantee immediate shelter or housing.",
+          "last_verified": "2026-11-30",
+          "address": "Access at participating agencies",
+          "phone": "4023411821",
+          "website": "https://dhhs.ne.gov/NHAP%20Documents/Access-Point-Flyer.pdf",
+          "hours": "Access-point hours vary",
+          "how_to_access": "Call Siena Francis House or another listed access point and request coordinated-entry assessment. Ask separately about same-night shelter."
+        },
+        {
+          "id": "omaha-211",
+          "title": "United Way of the Midlands 211",
+          "description": "Current referral service for shelter, food, health, transport and other community support in the Omaha area.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone and online service",
+          "phone": "211",
+          "website": "https://ne211.org/",
+          "hours": "24-hour telephone referral",
+          "how_to_access": "Call and state location, household type and immediate need. Ask the navigator to verify intake before travelling."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Shelter and housing access",
+      "entries": [
+        {
+          "id": "siena-francis-house",
+          "title": "Siena Francis House — adult shelter",
+          "description": "Low-barrier emergency shelter and supportive services for adults age 19 and older, plus coordinated-entry access. Capacity and conduct rules apply.",
+          "last_verified": "2026-11-30",
+          "address": "1702 Nicholas Street, Omaha, NE 68102",
+          "phone": "4023411821",
+          "website": "https://sienafrancis.org/",
+          "hours": "24 hours; call for current intake",
+          "how_to_access": "Call or walk in according to current instructions. Ask about availability, accessibility, belongings and the coordinated-entry assessment."
+        },
+        {
+          "id": "open-door-mission-garland",
+          "title": "Open Door Mission — Garland Thompson Men's Center",
+          "description": "Faith-based emergency shelter for adult men, with meals, clothing, recovery and case-management services. Capacity and programme rules apply.",
+          "last_verified": "2026-11-30",
+          "address": "2828 N 23rd Street E, Omaha, NE 68110",
+          "phone": "4024221111",
+          "website": "https://www.opendoormission.org/get-help/",
+          "hours": "Open 24 hours; call for intake",
+          "how_to_access": "Call before travelling and ask about bed availability, identification, sobriety and faith-programme expectations."
+        },
+        {
+          "id": "open-door-mission-lydia-house",
+          "title": "Open Door Mission — Lydia House for women and families",
+          "description": "Emergency shelter for women and families with children, with meals and supportive services. Space and household eligibility apply.",
+          "last_verified": "2026-11-30",
+          "address": "2809 N 20th Street E, Omaha, NE 68110",
+          "phone": "4024221111",
+          "website": "https://www.opendoormission.org/get-help/",
+          "hours": "Open 24 hours; call for intake",
+          "how_to_access": "Call and state whether children are present. Confirm space, arrival instructions and what documents or belongings may be brought."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food",
+      "entries": [
+        {
+          "id": "food-bank-heartland",
+          "title": "Food Bank for the Heartland — food locator",
+          "description": "Locator for partner pantries and mobile distributions in Omaha and surrounding communities. Schedules and eligibility vary.",
+          "last_verified": "2026-11-30",
+          "address": "Use the official locator",
+          "phone": "4023311213",
+          "website": "https://foodbankheartland.org/food-resources/find-food/",
+          "hours": "Varies by partner site",
+          "how_to_access": "Search by ZIP code, then call the selected location to confirm time and required information."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Community and religious help",
+      "entries": [
+        {
+          "id": "timberlake-outreach-center",
+          "title": "Open Door Mission — Timberlake Outreach Center",
+          "description": "Daytime basic-needs support including food, clothing and household items when supplies are available.",
+          "last_verified": "2026-11-30",
+          "address": "2107 E Locust Street, Omaha, NE 68110",
+          "phone": "4028291510",
+          "website": "https://www.opendoormission.org/get-help/timberlake-outreach-center/",
+          "hours": "Check current service schedule",
+          "how_to_access": "Check the schedule or call before travelling. Ask about clothing, food, hygiene and household-item eligibility."
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Showers, laundry and hygiene",
+      "entries": [
+        {
+          "id": "siena-francis-basic-needs",
+          "title": "Siena Francis House — hygiene and basic services",
+          "description": "Emergency shelter campus offering showers, laundry and hygiene access for guests and eligible clients. Daily capacity may be limited.",
+          "last_verified": "2026-11-30",
+          "address": "1702 Nicholas Street, Omaha, NE 68102",
+          "phone": "4023411821",
+          "website": "https://sienafrancis.org/",
+          "hours": "Call for current service schedule",
+          "how_to_access": "Ask shelter or day-service staff how shower and laundry sign-ups work that day."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Clothing",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Health care",
+      "entries": [
+        {
+          "id": "charles-drew-health-center",
+          "title": "Charles Drew Health Center",
+          "description": "Federally qualified medical, dental, behavioral-health and pharmacy services with sliding-fee eligibility.",
+          "last_verified": "2026-11-30",
+          "address": "2915 Grant Street, Omaha, NE 68111",
+          "phone": "4024513553",
+          "website": "https://charlesdrew.com/",
+          "hours": "Call for current clinic hours",
+          "how_to_access": "Call for an appointment or same-day instructions. Ask about sliding-fee documents and medication help."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Mental health and addiction",
+      "entries": [
+        {
+          "id": "988-crisis-lifeline",
+          "title": "988 Suicide & Crisis Lifeline",
+          "description": "Crisis counselling by call, text or chat for mental-health, suicide or substance-use distress. It is not a substitute for 911 during immediate physical danger or a medical emergency.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone, text and online service",
+          "phone": "988",
+          "website": "https://988lifeline.org/",
+          "hours": "24 hours",
+          "how_to_access": "Call or text 988. Call 911 instead for immediate danger, serious injury or overdose requiring emergency medical care."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Public toilets and day facilities",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Phone charging and internet",
+      "entries": [
+        {
+          "id": "omaha-downtown-library",
+          "title": "Omaha Public Library — Downtown Branch",
+          "description": "Public library with computers, Wi-Fi, charging and printing. Sessions and printing may be limited.",
+          "last_verified": "2026-11-30",
+          "address": "1401 Jones Street, Omaha, NE 68102",
+          "phone": "4024444800",
+          "website": "https://omahalibrary.org/locations/downtown-branch/",
+          "hours": "Check current branch hours",
+          "how_to_access": "Ask staff about guest computer access, charging and printing. Protect personal data."
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Benefits and social support",
+      "entries": [
+        {
+          "id": "access-nebraska",
+          "title": "ACCESSNebraska — SNAP, medical and cash assistance",
+          "description": "Official state route for food, medical and cash-benefit applications. Eligibility and processing follow programme rules.",
+          "last_verified": "2026-11-30",
+          "address": "Online, telephone and local DHHS offices",
+          "phone": "8003834278",
+          "website": "https://iserve.nebraska.gov/",
+          "hours": "Online; telephone hours vary",
+          "how_to_access": "Apply and retain the confirmation number. Ask about expedited SNAP and respond promptly to verification requests."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Employment",
+      "entries": [
+        {
+          "id": "american-job-center-locator",
+          "title": "American Job Center — local job and training help",
+          "description": "Official locator for public employment centers offering job search, resume, training and unemployment-service referrals. Individual programs have eligibility rules.",
+          "last_verified": "2026-11-30",
+          "address": "Use the official locator for the nearest center",
+          "phone": "8778725627",
+          "website": "https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx",
+          "hours": "Hours vary by center",
+          "how_to_access": "Search by ZIP code, then call the selected center to confirm walk-in hours, identification needs and available employment services."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Legal aid",
+      "entries": [
+        {
+          "id": "legal-aid-nebraska",
+          "title": "Legal Aid of Nebraska",
+          "description": "Free civil legal help for eligible low-income residents, including housing, benefits, family and consumer matters. Representation is not guaranteed.",
+          "last_verified": "2026-11-30",
+          "address": "209 S 19th Street, Suite 200, Omaha, NE 68102",
+          "phone": "8772502016",
+          "website": "https://www.legalaidofnebraska.org/how-we-help/",
+          "hours": "Call or apply for current intake",
+          "how_to_access": "Mention any eviction, court, benefits or filing deadline immediately."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents and identification",
+      "entries": []
+    },
+    {
+      "id": "mail",
+      "title": "Mailing address",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Storage",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Safety and domestic violence",
+      "entries": [
+        {
+          "id": "wca-omaha",
+          "title": "WCA Omaha — domestic and sexual violence support",
+          "description": "Confidential crisis support, advocacy, safety planning and shelter connection for survivors and children.",
+          "last_verified": "2026-11-30",
+          "address": "Confidential shelter; Omaha advocacy services",
+          "phone": "4023457273",
+          "website": "https://wcaomaha.org/get-help/",
+          "hours": "24-hour crisis hotline",
+          "how_to_access": "Call from a safe device. State whether children, immediate danger, shelter or transport are needed. Call 911 for immediate danger."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Specialist support",
+      "entries": [
+        {
+          "id": "youth-emergency-services",
+          "title": "Youth Emergency Services",
+          "description": "Street outreach, drop-in support and emergency housing connections for young people experiencing homelessness. Age rules vary by programme.",
+          "last_verified": "2026-11-30",
+          "address": "2602 Harney Street, Omaha, NE 68131",
+          "phone": "4025021636",
+          "website": "https://www.yesomaha.org/get-help/",
+          "hours": "Call for current drop-in and intake hours",
+          "how_to_access": "Call or visit during intake hours and confirm age eligibility, shelter availability and required documents."
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Veterans support",
+      "entries": [
+        {
+          "id": "va-homeless-veterans-call-center",
+          "title": "National Call Center for Homeless Veterans",
+          "description": "VA line connecting veterans who are homeless or at risk with local VA staff, shelter and housing referrals, health care and benefits navigation. Calling does not require proof of VA eligibility first.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone service",
+          "phone": "8774243838",
+          "website": "https://www.va.gov/homeless/nationalcallcenter.asp",
+          "hours": "24 hours",
+          "how_to_access": "Call and provide the veteran's location and immediate needs. Ask for the nearest local VA homeless coordinator and emergency options."
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "title": "Help for people with pets",
+      "entries": [
+        {
+          "id": "feeding-pets-of-the-homeless",
+          "title": "Feeding Pets of the Homeless — pet food and veterinary-help locator",
+          "description": "National nonprofit locator and assistance line for pet food banks, limited veterinary help and pet resources for people experiencing homelessness. Funding and local availability vary.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone and online service",
+          "phone": "7758417463",
+          "website": "https://petsofthehomeless.org/get-help/",
+          "hours": "Call for current telephone hours",
+          "how_to_access": "Use the online locator or call. Explain the housing situation, pet, location and urgent veterinary or food need. Assistance is not guaranteed."
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other useful resources",
+      "entries": [
+        {
+          "id": "omaha-homeless-resources",
+          "title": "Omaha shelter and coordinated-entry access points",
+          "description": "Official regional flyer listing coordinated-entry access points for adults, youth, families and veterans.",
+          "last_verified": "2026-11-30",
+          "address": "Online printable resource",
+          "phone": "4023411821",
+          "website": "https://dhhs.ne.gov/NHAP%20Documents/Access-Point-Flyer.pdf",
+          "hours": "Online",
+          "how_to_access": "Use the flyer to identify the right access point, then call before travelling because hours may change."
+        }
+      ]
+    }
+  ]
+}

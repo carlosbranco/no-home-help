@@ -1,0 +1,370 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "en",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "US",
+    "country_name": "United States",
+    "country_local_name": "United States",
+    "country_slug": "usa",
+    "region_code": "VA",
+    "region_name": "Virginia",
+    "region_slug": "virginia",
+    "city_name": "Norfolk",
+    "city_slug": "norfolk"
+  },
+  "seo": {
+    "title": "Homeless and housing-crisis help in Norfolk - No Home Help",
+    "description": "Current Norfolk contacts for shelter, meals, day services, health care, benefits, jobs, legal help and specialist support."
+  },
+  "page": {
+    "heading": "Homeless and housing-crisis help in Norfolk",
+    "last_verified": "2026-11-30",
+    "urgent": "Immediate danger or medical emergency: call 911. Housing crisis or family shelter: call 757-587-4202. Other homeless services: call Norfolk CSB at 757-756-5600.",
+    "notice": "Shelters and services can be full, change hours or require an assessment. Call before travelling whenever possible. No listing guarantees a bed, housing, appointment, benefit, payment, treatment or job.",
+    "intro": "Start with the local coordinated-entry or shelter-access contact. If one shelter is full, ask about overflow, outreach and the next safe option. State who needs help, whether children or a pet are present, and any urgent health, safety, mobility or language needs.",
+    "footer": "No Home Help is independent of government and service providers. Information was checked against official provider or government pages; report a change if a number, address or access rule is no longer correct."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergency help and referral",
+      "entries": [
+        {
+          "id": "911-emergency-services",
+          "title": "911 — emergency services",
+          "description": "Call for immediate danger, serious injury, suspected overdose, fire or a crime in progress. Give the exact address or nearest intersection.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone service",
+          "phone": "911",
+          "website": "https://www.911.gov/needtocallortext911.html",
+          "hours": "24 hours",
+          "how_to_access": "Call 911. Do not use a shelter or referral number when someone needs an ambulance, fire response or immediate police help."
+        },
+        {
+          "id": "211-community-referrals",
+          "title": "211 — community-service referrals",
+          "description": "Referral service for current food, housing, health, transport and other help in Norfolk. Availability and eligibility are controlled by each provider.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone and online service",
+          "phone": "211",
+          "website": "https://www.211.org/",
+          "hours": "Call 211 for current availability",
+          "how_to_access": "Call 211 and state the city, household type and immediate need. Ask the navigator to confirm hours and eligibility before travelling."
+        },
+        {
+          "id": "forkids-housing-crisis-hotline",
+          "title": "ForKids Housing Crisis Hotline",
+          "description": "Central access point for people and families facing a housing emergency in Southeastern Virginia, including prevention, shelter and housing referrals. Calling does not guarantee placement.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone service",
+          "phone": "7575874202",
+          "website": "https://forkids.org/hotline/",
+          "hours": "Monday–Friday 08:00–17:30",
+          "how_to_access": "Call and describe who needs help, where you slept last night and any eviction or safety deadline. Ask for the next available shelter or prevention option."
+        },
+        {
+          "id": "norfolk-csb-homeless-services",
+          "title": "Norfolk Community Services Board — homeless-service contact",
+          "description": "City-listed contact for shelter resources and other homeless services in Norfolk. Staff can help identify an appropriate local route.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone service",
+          "phone": "7577565600",
+          "website": "https://www.norfolk.gov/6430/Homeless-Resources",
+          "hours": "Call for current hours",
+          "how_to_access": "Call and explain the immediate need. Ask staff to confirm the provider, intake time and transport before travelling."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Shelter and housing access",
+      "entries": [
+        {
+          "id": "union-mission-bashford-mens-shelter",
+          "title": "Union Mission — Bashford Men's Shelter",
+          "description": "Year-round faith-based emergency shelter for adult men with meals, showers, clothing, laundry, case management and job-readiness support. Capacity and intake requirements apply.",
+          "last_verified": "2026-11-30",
+          "address": "5100 E Virginia Beach Boulevard, Norfolk, VA 23502",
+          "phone": "7576278686",
+          "website": "https://www.unionmissionministries.org/get-help/",
+          "hours": "Open 24 hours; call extension 200 for availability",
+          "how_to_access": "Call before travelling and ask for extension 200. Confirm bed availability, arrival time, identification rules and programme expectations."
+        },
+        {
+          "id": "union-mission-grace-place",
+          "title": "Union Mission — Grace Place for women and children",
+          "description": "Year-round faith-based emergency shelter for single adult women and women with children. Services include meals, hygiene, clothing, laundry and case management.",
+          "last_verified": "2026-11-30",
+          "address": "5100 E Virginia Beach Boulevard, Norfolk, VA 23502",
+          "phone": "7576278686",
+          "website": "https://unionmissionministries.org/learn/how-we-help/shelter-and-emergency-services/",
+          "hours": "Open 24 hours; call extension 331",
+          "how_to_access": "Call extension 331 and state whether children are present. Confirm availability and what documents or belongings may be brought."
+        },
+        {
+          "id": "forkids-family-shelter",
+          "title": "ForKids — family shelter and housing support",
+          "description": "Family-focused shelter and housing programmes accessed through the regional Housing Crisis Hotline. Locations and placements depend on assessment and availability.",
+          "last_verified": "2026-11-30",
+          "address": "Placement arranged through the hotline",
+          "phone": "7575874202",
+          "website": "https://forkids.org/",
+          "hours": "Hotline Monday–Friday 08:00–17:30",
+          "how_to_access": "Call the Housing Crisis Hotline. State that children are present and ask about shelter, diversion and prevention options."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food",
+      "entries": [
+        {
+          "id": "foodbank-southeastern-virginia",
+          "title": "Foodbank of Southeastern Virginia — food locator",
+          "description": "Locator for partner pantries and food distributions in Norfolk and surrounding communities. Partner hours and requirements vary.",
+          "last_verified": "2026-11-30",
+          "address": "Use the official locator for the nearest pantry",
+          "phone": "7576276599",
+          "website": "https://foodbankonline.org/get-help/",
+          "hours": "Varies by distribution site",
+          "how_to_access": "Use the locator, then call the chosen site to confirm hours, household limits and required information."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Community and religious help",
+      "entries": [
+        {
+          "id": "union-mission-basic-needs",
+          "title": "Union Mission — meals and basic-needs support",
+          "description": "Shelter guests receive meals, clothing, hygiene supplies, laundry and case management. Walk-in day services may be paused, so non-residents should call first.",
+          "last_verified": "2026-11-30",
+          "address": "5100 E Virginia Beach Boulevard, Norfolk, VA 23502",
+          "phone": "7576278686",
+          "website": "https://www.unionmissionministries.org/get-help/",
+          "hours": "Call for current non-resident access",
+          "how_to_access": "Call before travelling. Ask whether meals or practical assistance are currently available to people who are not shelter guests."
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Showers, laundry and hygiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Clothing",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Health care",
+      "entries": [
+        {
+          "id": "norfolk-csb-behavioral-health",
+          "title": "Norfolk Community Services Board",
+          "description": "Public behavioral-health, substance-use and developmental-disability services. Crisis and programme access depend on clinical assessment.",
+          "last_verified": "2026-11-30",
+          "address": "7447 Central Business Park Drive, Norfolk, VA 23513",
+          "phone": "7577565600",
+          "website": "https://www.norfolk.gov/996/Community-Services-Board",
+          "hours": "Call for intake hours",
+          "how_to_access": "Call for an assessment or referral. Use 988 for an immediate mental-health crisis and 911 for immediate danger."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Mental health and addiction",
+      "entries": [
+        {
+          "id": "988-crisis-lifeline",
+          "title": "988 Suicide & Crisis Lifeline",
+          "description": "Crisis counselling by call, text or chat for mental-health, suicide or substance-use distress. It is not a substitute for 911 during immediate physical danger or a medical emergency.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone, text and online service",
+          "phone": "988",
+          "website": "https://988lifeline.org/",
+          "hours": "24 hours",
+          "how_to_access": "Call or text 988. Call 911 instead for immediate danger, serious injury or overdose requiring emergency medical care."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Public toilets and day facilities",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Phone charging and internet",
+      "entries": [
+        {
+          "id": "slover-library",
+          "title": "Slover Library — computers, Wi-Fi and charging",
+          "description": "Public library with internet computers, Wi-Fi, charging and printing. Computer sessions and printing may be limited.",
+          "last_verified": "2026-11-30",
+          "address": "235 E Plume Street, Norfolk, VA 23510",
+          "phone": "7576647323",
+          "website": "https://www.sloverlibrary.com/",
+          "hours": "Check current library hours",
+          "how_to_access": "Ask staff about a guest computer session, charging and printing. Protect passwords and personal information on public devices."
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Benefits and social support",
+      "entries": [
+        {
+          "id": "virginia-commonhelp",
+          "title": "Virginia CommonHelp — SNAP, medical and cash assistance",
+          "description": "Official application portal for SNAP, Medicaid and other qualifying Virginia benefits. Approval and expedited processing depend on programme rules.",
+          "last_verified": "2026-11-30",
+          "address": "Online, telephone and local social-services access",
+          "phone": "8556354370",
+          "website": "https://commonhelp.virginia.gov/",
+          "hours": "Online access; telephone hours vary",
+          "how_to_access": "Submit an application even if some verification documents are not yet available, then respond promptly to requests from the agency."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Employment",
+      "entries": [
+        {
+          "id": "american-job-center-locator",
+          "title": "American Job Center — local job and training help",
+          "description": "Official locator for public employment centers offering job search, resume, training and unemployment-service referrals. Individual programs have eligibility rules.",
+          "last_verified": "2026-11-30",
+          "address": "Use the official locator for the nearest center",
+          "phone": "8778725627",
+          "website": "https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx",
+          "hours": "Hours vary by center",
+          "how_to_access": "Search by ZIP code, then call the selected center to confirm walk-in hours, identification needs and available employment services."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Legal aid",
+      "entries": [
+        {
+          "id": "legal-aid-society-eastern-virginia",
+          "title": "Legal Aid Society of Eastern Virginia",
+          "description": "Free civil legal help for eligible low-income residents, including some housing, benefits, family and consumer matters. Representation is not guaranteed.",
+          "last_verified": "2026-11-30",
+          "address": "125 St Paul's Boulevard, Suite 400, Norfolk, VA 23510",
+          "phone": "7576275423",
+          "website": "https://www.laseva.org/",
+          "hours": "Call or apply online for current intake",
+          "how_to_access": "Contact intake before visiting and mention any eviction, court, benefits or filing deadline immediately."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents and identification",
+      "entries": []
+    },
+    {
+      "id": "mail",
+      "title": "Mailing address",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Storage",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Safety and domestic violence",
+      "entries": [
+        {
+          "id": "ywca-south-hampton-roads",
+          "title": "YWCA South Hampton Roads — domestic and sexual violence crisis support",
+          "description": "Confidential crisis support, advocacy and shelter connection for survivors of domestic or sexual violence. Shelter location and capacity are confidential.",
+          "last_verified": "2026-11-30",
+          "address": "Confidential services in Hampton Roads",
+          "phone": "7572510144",
+          "website": "https://www.ywca-shr.org/crisis-services",
+          "hours": "Crisis line 24 hours",
+          "how_to_access": "Call from a safe device if possible. State whether children, immediate danger or accessibility needs are involved. Call 911 for immediate danger."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Specialist support",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Veterans support",
+      "entries": [
+        {
+          "id": "va-homeless-veterans-call-center",
+          "title": "National Call Center for Homeless Veterans",
+          "description": "VA line connecting veterans who are homeless or at risk with local VA staff, shelter and housing referrals, health care and benefits navigation. Calling does not require proof of VA eligibility first.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone service",
+          "phone": "8774243838",
+          "website": "https://www.va.gov/homeless/nationalcallcenter.asp",
+          "hours": "24 hours",
+          "how_to_access": "Call and provide the veteran's location and immediate needs. Ask for the nearest local VA homeless coordinator and emergency options."
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "title": "Help for people with pets",
+      "entries": [
+        {
+          "id": "feeding-pets-of-the-homeless",
+          "title": "Feeding Pets of the Homeless — pet food and veterinary-help locator",
+          "description": "National nonprofit locator and assistance line for pet food banks, limited veterinary help and pet resources for people experiencing homelessness. Funding and local availability vary.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone and online service",
+          "phone": "7758417463",
+          "website": "https://petsofthehomeless.org/get-help/",
+          "hours": "Call for current telephone hours",
+          "how_to_access": "Use the online locator or call. Explain the housing situation, pet, location and urgent veterinary or food need. Assistance is not guaranteed."
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other useful resources",
+      "entries": [
+        {
+          "id": "norfolk-homeless-resources",
+          "title": "City of Norfolk — current homeless resources",
+          "description": "Official city page with homeless-service contacts, winter overflow information and partner agencies.",
+          "last_verified": "2026-11-30",
+          "address": "Online resource",
+          "phone": "7576646510",
+          "website": "https://www.norfolk.gov/6430/Homeless-Resources",
+          "hours": "Online; city telephone hours vary",
+          "how_to_access": "Check the page for current seasonal information, then call the named provider before travelling."
+        }
+      ]
+    }
+  ]
+}

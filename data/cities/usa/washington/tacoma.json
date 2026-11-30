@@ -1,0 +1,382 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "en",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "US",
+    "country_name": "United States",
+    "country_local_name": "United States",
+    "country_slug": "usa",
+    "region_code": "WA",
+    "region_name": "Washington",
+    "region_slug": "washington",
+    "city_name": "Tacoma",
+    "city_slug": "tacoma"
+  },
+  "seo": {
+    "title": "Homeless and housing-crisis help in Tacoma - No Home Help",
+    "description": "Current Tacoma contacts for shelter, meals, day services, health care, benefits, jobs, legal help and specialist support."
+  },
+  "page": {
+    "heading": "Homeless and housing-crisis help in Tacoma",
+    "last_verified": "2026-11-30",
+    "urgent": "Immediate danger or medical emergency: call 911. Pierce County coordinated entry: call 253-383-3056. Current shelter availability: use the Pierce County shelter page or call 211. Mental-health crisis: call or text 988.",
+    "notice": "Shelters and services can be full, change hours or require an assessment. Call before travelling whenever possible. No listing guarantees a bed, housing, appointment, benefit, payment, treatment or job.",
+    "intro": "Start with the local coordinated-entry or shelter-access contact. If one shelter is full, ask about overflow, outreach and the next safe option. State who needs help, whether children or a pet are present, and any urgent health, safety, mobility or language needs.",
+    "footer": "No Home Help is independent of government and service providers. Information was checked against official provider or government pages; report a change if a number, address or access rule is no longer correct."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergency help and referral",
+      "entries": [
+        {
+          "id": "911-emergency-services",
+          "title": "911 — emergency services",
+          "description": "Call for immediate danger, serious injury, suspected overdose, fire or a crime in progress. Give the exact address or nearest intersection.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone service",
+          "phone": "911",
+          "website": "https://www.911.gov/needtocallortext911.html",
+          "hours": "24 hours",
+          "how_to_access": "Call 911. Do not use a shelter or referral number when someone needs an ambulance, fire response or immediate police help."
+        },
+        {
+          "id": "211-community-referrals",
+          "title": "211 — community-service referrals",
+          "description": "Referral service for current food, housing, health, transport and other help in Tacoma. Availability and eligibility are controlled by each provider.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone and online service",
+          "phone": "211",
+          "website": "https://www.211.org/",
+          "hours": "Call 211 for current availability",
+          "how_to_access": "Call 211 and state the city, household type and immediate need. Ask the navigator to confirm hours and eligibility before travelling."
+        },
+        {
+          "id": "associated-ministries-coordinated-entry",
+          "title": "Associated Ministries — Pierce County coordinated entry",
+          "description": "First step for housing resources, diversion and assessment for people experiencing homelessness in Pierce County. Assessment does not guarantee shelter or housing.",
+          "last_verified": "2026-11-30",
+          "address": "901 S 13th Street, Tacoma, WA 98405",
+          "phone": "2533833056",
+          "website": "https://www.piercecountywa.gov/ce",
+          "hours": "Call for current assessment hours",
+          "how_to_access": "Call and describe the household, where you slept and immediate needs. Ask separately about same-night shelter availability."
+        },
+        {
+          "id": "pierce-shelter-availability",
+          "title": "Pierce County emergency shelter availability",
+          "description": "Official current list of shelter contacts and availability across Tacoma and Pierce County.",
+          "last_verified": "2026-11-30",
+          "address": "Online and telephone referrals",
+          "phone": "211",
+          "website": "https://www.piercecountywa.gov/7695/Homeless-Emergency-Shelter-Availability",
+          "hours": "Updated by providers; call to confirm",
+          "how_to_access": "Check the list, then call the shelter before travelling. Ask about household, pet and accessibility eligibility."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Shelter and housing access",
+      "entries": [
+        {
+          "id": "trm-rain-mens-shelter",
+          "title": "Tacoma Rescue Mission — temporary men's shelter at RAIN Center",
+          "description": "Emergency overnight shelter for adult men while the main men's shelter is being expanded. Capacity and conduct rules apply.",
+          "last_verified": "2026-11-30",
+          "address": "2304 Jefferson Avenue, Tacoma, WA 98402",
+          "phone": "2533834493",
+          "website": "https://www.trm.org/needhelp/",
+          "hours": "Call for current intake and opening time",
+          "how_to_access": "Call before travelling because the temporary location and schedule can change. Confirm bed availability and arrival time."
+        },
+        {
+          "id": "trm-womens-shelter",
+          "title": "Tacoma Rescue Mission — women's shelter",
+          "description": "Emergency shelter for adult women, with evening bed sign-up and case-management support. Capacity changes nightly.",
+          "last_verified": "2026-11-30",
+          "address": "Call Tacoma Rescue Mission for the current women's shelter entrance",
+          "phone": "2533834493",
+          "website": "https://www.trm.org/needhelp/",
+          "hours": "Published evening sign-up begins 18:30; confirm first",
+          "how_to_access": "Call before travelling and ask for the current address, sign-up time and space. Arrive early if instructed."
+        },
+        {
+          "id": "trm-adams-family-shelter",
+          "title": "Tacoma Rescue Mission — Adams Street Family Shelter",
+          "description": "Emergency shelter and support for families with children. Capacity, household eligibility and intake procedures apply.",
+          "last_verified": "2026-11-30",
+          "address": "2909 S Adams Street, Tacoma, WA 98409",
+          "phone": "2533834493",
+          "website": "https://www.trm.org/needhelp/",
+          "hours": "Call for current family intake",
+          "how_to_access": "Call and state that children are present. Confirm availability, referral requirements and what to bring."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food",
+      "entries": [
+        {
+          "id": "emergency-food-network",
+          "title": "Emergency Food Network — food pantry locator",
+          "description": "Locator for partner pantries, meal sites and distributions throughout Pierce County. Schedules and eligibility vary.",
+          "last_verified": "2026-11-30",
+          "address": "Use the official locator",
+          "phone": "2535841040",
+          "website": "https://www.efoodnet.org/find-food/",
+          "hours": "Varies by partner",
+          "how_to_access": "Search by location, then call the selected site to confirm hours and required information."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Community and religious help",
+      "entries": [
+        {
+          "id": "nativity-house",
+          "title": "Catholic Community Services Nativity House",
+          "description": "Day shelter and homeless-service center offering meals, case management and practical support. Individual service schedules vary.",
+          "last_verified": "2026-11-30",
+          "address": "702 S 14th Street, Tacoma, WA 98405",
+          "phone": "2535022780",
+          "website": "https://ccsww.org/",
+          "hours": "Call for current day-center hours",
+          "how_to_access": "Call or arrive during service hours and ask which meals, hygiene and case-management services are available."
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Showers, laundry and hygiene",
+      "entries": [
+        {
+          "id": "nativity-house-hygiene",
+          "title": "Nativity House — showers and laundry",
+          "description": "Day-center hygiene services for people experiencing homelessness. Demand and daily capacity may be limited.",
+          "last_verified": "2026-11-30",
+          "address": "702 S 14th Street, Tacoma, WA 98405",
+          "phone": "2535022780",
+          "website": "https://ccsww.org/",
+          "hours": "Call for current schedule",
+          "how_to_access": "Arrive early and ask staff how shower and laundry sign-ups work that day."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Clothing",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Health care",
+      "entries": [
+        {
+          "id": "community-health-care-hilltop",
+          "title": "Community Health Care — Hilltop Regional Health Center",
+          "description": "Federally qualified medical, dental and behavioral-health care with sliding-fee eligibility.",
+          "last_verified": "2026-11-30",
+          "address": "1202 Martin Luther King Jr Way, Tacoma, WA 98405",
+          "phone": "2535973813",
+          "website": "https://www.commhealth.org/location/hilltop-regional-health-center/",
+          "hours": "Call for current clinic hours",
+          "how_to_access": "Call for an appointment or same-day access. Ask about sliding-fee documents and medication assistance."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Mental health and addiction",
+      "entries": [
+        {
+          "id": "988-crisis-lifeline",
+          "title": "988 Suicide & Crisis Lifeline",
+          "description": "Crisis counselling by call, text or chat for mental-health, suicide or substance-use distress. It is not a substitute for 911 during immediate physical danger or a medical emergency.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone, text and online service",
+          "phone": "988",
+          "website": "https://988lifeline.org/",
+          "hours": "24 hours",
+          "how_to_access": "Call or text 988. Call 911 instead for immediate danger, serious injury or overdose requiring emergency medical care."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Public toilets and day facilities",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Phone charging and internet",
+      "entries": [
+        {
+          "id": "tacoma-main-library",
+          "title": "Tacoma Public Library — Main Branch",
+          "description": "Public library with computers, Wi-Fi, charging and printing. Sessions and printing may be limited.",
+          "last_verified": "2026-11-30",
+          "address": "1102 Tacoma Avenue S, Tacoma, WA 98402",
+          "phone": "2532802800",
+          "website": "https://www.tacomalibrary.org/locations/1/",
+          "hours": "Check current branch hours",
+          "how_to_access": "Ask staff about guest computer access, charging and printing. Protect personal data."
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Benefits and social support",
+      "entries": [
+        {
+          "id": "washington-connection",
+          "title": "Washington Connection — food and public benefits",
+          "description": "Official Washington portal for Basic Food, cash and medical-benefit applications. Eligibility and processing follow programme rules.",
+          "last_verified": "2026-11-30",
+          "address": "Online and DSHS community-services offices",
+          "phone": "8775012233",
+          "website": "https://www.washingtonconnection.org/",
+          "hours": "Online; telephone hours vary",
+          "how_to_access": "Apply and keep the confirmation number. Ask about expedited Basic Food and respond promptly to verification requests."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Employment",
+      "entries": [
+        {
+          "id": "american-job-center-locator",
+          "title": "American Job Center — local job and training help",
+          "description": "Official locator for public employment centers offering job search, resume, training and unemployment-service referrals. Individual programs have eligibility rules.",
+          "last_verified": "2026-11-30",
+          "address": "Use the official locator for the nearest center",
+          "phone": "8778725627",
+          "website": "https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx",
+          "hours": "Hours vary by center",
+          "how_to_access": "Search by ZIP code, then call the selected center to confirm walk-in hours, identification needs and available employment services."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Legal aid",
+      "entries": [
+        {
+          "id": "northwest-justice-project-clear",
+          "title": "Northwest Justice Project — CLEAR",
+          "description": "Free civil legal advice and referrals for eligible low-income Washington residents, including housing and benefits matters. Representation is not guaranteed.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone and online service",
+          "phone": "8882011014",
+          "website": "https://nwjustice.org/get-legal-help",
+          "hours": "Weekday telephone intake; verify hours",
+          "how_to_access": "Call or apply online and mention any eviction, hearing, benefits or filing deadline immediately."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents and identification",
+      "entries": []
+    },
+    {
+      "id": "mail",
+      "title": "Mailing address",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Storage",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Safety and domestic violence",
+      "entries": [
+        {
+          "id": "crystal-judson-family-justice-center",
+          "title": "Crystal Judson Family Justice Center",
+          "description": "Coordinated domestic-violence advocacy, safety planning, legal help and shelter connection for survivors and families.",
+          "last_verified": "2026-11-30",
+          "address": "718 Court E, Tacoma, WA 98402",
+          "phone": "2537984166",
+          "website": "https://www.familyjusticecenter.us/",
+          "hours": "Call for current office and crisis access",
+          "how_to_access": "Call from a safe device. State whether immediate danger, children, shelter or transport are involved. Call 911 for immediate danger."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Specialist support",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Veterans support",
+      "entries": [
+        {
+          "id": "va-homeless-veterans-call-center",
+          "title": "National Call Center for Homeless Veterans",
+          "description": "VA line connecting veterans who are homeless or at risk with local VA staff, shelter and housing referrals, health care and benefits navigation. Calling does not require proof of VA eligibility first.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone service",
+          "phone": "8774243838",
+          "website": "https://www.va.gov/homeless/nationalcallcenter.asp",
+          "hours": "24 hours",
+          "how_to_access": "Call and provide the veteran's location and immediate needs. Ask for the nearest local VA homeless coordinator and emergency options."
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "title": "Help for people with pets",
+      "entries": [
+        {
+          "id": "feeding-pets-of-the-homeless",
+          "title": "Feeding Pets of the Homeless — pet food and veterinary-help locator",
+          "description": "National nonprofit locator and assistance line for pet food banks, limited veterinary help and pet resources for people experiencing homelessness. Funding and local availability vary.",
+          "last_verified": "2026-11-30",
+          "address": "Telephone and online service",
+          "phone": "7758417463",
+          "website": "https://petsofthehomeless.org/get-help/",
+          "hours": "Call for current telephone hours",
+          "how_to_access": "Use the online locator or call. Explain the housing situation, pet, location and urgent veterinary or food need. Assistance is not guaranteed."
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other useful resources",
+      "entries": [
+        {
+          "id": "tacoma-homeless-services",
+          "title": "City of Tacoma homelessness services",
+          "description": "Official city page with current shelter changes, authorised shelter information and links to coordinated entry and availability.",
+          "last_verified": "2026-11-30",
+          "address": "Online resource",
+          "phone": "211",
+          "website": "https://tacoma.gov/government/departments/neighborhood-and-community-services/homelessness-services/homelessness-services/",
+          "hours": "Online",
+          "how_to_access": "Check for location changes, then call the shelter or coordinated-entry provider before travelling."
+        }
+      ]
+    }
+  ]
+}
