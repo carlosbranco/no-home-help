@@ -1,0 +1,347 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "fr",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "FR",
+    "country_name": "France",
+    "country_local_name": "France",
+    "country_slug": "france",
+    "region_code": "44",
+    "region_name": "Grand Est",
+    "region_slug": "grand-est",
+    "city_name": "Strasbourg",
+    "city_slug": "strasbourg"
+  },
+  "seo": {
+    "title": "Aide aux personnes sans abri à Strasbourg - No Home Help",
+    "description": "Contacts vérifiés à Strasbourg pour l’hébergement, les repas, les soins, les droits, l’emploi et les aides spécialisées."
+  },
+  "page": {
+    "heading": "Strasbourg — aide aux personnes sans abri",
+    "last_verified": "2026-12-01",
+    "urgent": "Danger immédiat, urgence médicale grave, incendie ou violence en cours : appelez le 112. Pour une mise à l’abri, appelez le 115.",
+    "notice": "Les places, horaires et conditions peuvent changer. Appelez avant de vous déplacer si possible. Aucun service ne garantit une place, une prestation ou un emploi.",
+    "intro": "Si le premier hébergement est complet, rappelez le 115 et essayez les autres accueils indiqués. Signalez les enfants, la grossesse, un handicap, un problème de santé, des violences ou la présence d’un animal.",
+    "footer": "No Home Help est indépendant des administrations et des organismes cités. Signalez toute information devenue incorrecte."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Urgences et première orientation",
+      "entries": [
+        {
+          "id": "112-et-15-urgences",
+          "title": "112 et 15 — urgences",
+          "description": "Le 112 coordonne les urgences; le 15 est le SAMU pour une urgence médicale. Ces numéros ne remplacent pas le 115 pour une demande d’hébergement.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "112 / 15",
+          "website": "https://www.service-public.fr/particuliers/actualites/A15841",
+          "hours": "24 h/24",
+          "how_to_access": "Donnez l’adresse exacte, l’état de la personne et le danger présent."
+        },
+        {
+          "id": "115-urgence-sociale-et-hebergement",
+          "title": "115 — urgence sociale et hébergement",
+          "description": "Numéro gratuit pour demander une mise à l’abri et connaître les places disponibles dans le département.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "115",
+          "website": "https://www.service-public.fr/particuliers/vosdroits/F38535",
+          "hours": "24 h/24",
+          "how_to_access": "Appelez de nouveau si aucune place n’est disponible et signalez toute vulnérabilité."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Hébergement et accès au logement",
+      "entries": [
+        {
+          "id": "cahm-fritz-kiener",
+          "title": "CAHM Fritz Kiener",
+          "description": "Hébergement d’urgence municipal pour hommes majeurs isolés sans animal; repas, douche, laverie et accompagnement. Orientation par le 115.",
+          "last_verified": "2026-12-01",
+          "address": "2 rue Fritz Kiener, 67000 Strasbourg",
+          "phone": "0388375606",
+          "website": "https://www.strasbourg.eu/structures-hebergement-urgence",
+          "hours": "17 h–9 h en semaine; continu le week-end et jours fériés",
+          "how_to_access": "Appelez le 115 pour l’orientation; précisez les besoins d’accessibilité."
+        },
+        {
+          "id": "chu-les-remparts",
+          "title": "CHU Les Remparts",
+          "description": "Centre d’hébergement d’urgence municipal pour hommes majeurs isolés sans animal, avec repas, hygiène et accompagnement.",
+          "last_verified": "2026-12-01",
+          "address": "1 rue du Rempart, Strasbourg",
+          "phone": "0368989372",
+          "website": "https://www.strasbourg.eu/structures-hebergement-urgence",
+          "hours": "17 h–9 h en semaine; continu le week-end et jours fériés",
+          "how_to_access": "Accès sur orientation du SIAO 67 par le 115."
+        },
+        {
+          "id": "siao-67-autres-places-d-hebergement",
+          "title": "SIAO 67 — autres places d’hébergement",
+          "description": "Le SIAO connaît les places disponibles dans les associations du Bas-Rhin et peut proposer une autre orientation si les structures municipales sont complètes.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "115",
+          "website": "https://www.strasbourg.eu/personnes-en-grande-precarite",
+          "hours": "24 h/24",
+          "how_to_access": "Rappelez le 115 et demandez les autres places adaptées au profil du ménage."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Repas et aide alimentaire",
+      "entries": [
+        {
+          "id": "soliguide-repas-et-services-proches",
+          "title": "Soliguide — repas et services proches",
+          "description": "Annuaire solidaire avec horaires mis à jour pour repas, colis alimentaires, douches, vêtements et permanences.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://soliguide.fr/",
+          "hours": "",
+          "how_to_access": "Recherchez la ville et vérifiez la date de mise à jour avant le déplacement."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Associations et aide de proximité",
+      "entries": [
+        {
+          "id": "croix-rouge-francaise-aides-materielles",
+          "title": "Croix-Rouge française — aides matérielles",
+          "description": "Les unités locales peuvent proposer alimentation, vêtements, hygiène, accueil et orientation selon les disponibilités.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.croix-rouge.fr/aides-materielles",
+          "hours": "",
+          "how_to_access": "Utilisez l’annuaire du site pour joindre l’unité locale et confirmer l’accès."
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Douches, laverie et hygiène",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Vêtements",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Soins de santé",
+      "entries": [
+        {
+          "id": "assurance-maladie-acces-aux-soins",
+          "title": "Assurance Maladie — accès aux soins",
+          "description": "Informations officielles sur la couverture maladie, la complémentaire santé solidaire et les démarches d’accès aux soins.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3646",
+          "website": "https://www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins",
+          "hours": "",
+          "how_to_access": "Appelez le 3646 ou demandez un accompagnement dans une PASS hospitalière."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Santé mentale et addictions",
+      "entries": [
+        {
+          "id": "3114-prevention-du-suicide",
+          "title": "3114 — prévention du suicide",
+          "description": "Écoute confidentielle par des professionnels pour une personne en souffrance ou son entourage.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3114",
+          "website": "https://3114.fr/",
+          "hours": "24 h/24",
+          "how_to_access": "Appelez le 3114; en danger immédiat, appelez le 112 ou le 15."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Accueil de jour et équipements publics",
+      "entries": [
+        {
+          "id": "accueil-de-jour-du-ccas-a-la-krutenau",
+          "title": "Accueil de jour du CCAS à la Krutenau",
+          "description": "Lieu de journée pour se poser, prendre une boisson, se laver, rencontrer un travailleur social et accéder à des permanences de santé.",
+          "last_verified": "2026-12-01",
+          "address": "Strasbourg, quartier Krutenau",
+          "phone": "0368986458",
+          "website": "https://www.strasbourg.eu/personnes-en-grande-precarite",
+          "hours": "",
+          "how_to_access": "Contactez le CCAS pour l’adresse et les horaires actualisés."
+        }
+      ]
+    },
+    {
+      "id": "phone-internet",
+      "title": "Téléphone, recharge et internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestations et accompagnement social",
+      "entries": [
+        {
+          "id": "mes-droits-sociaux",
+          "title": "Mes droits sociaux",
+          "description": "Simulateur public pour vérifier les aides sociales possibles et accéder aux démarches officielles.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mesdroitssociaux.gouv.fr/",
+          "hours": "",
+          "how_to_access": "Utilisez le simulateur gratuitement; ne payez aucun intermédiaire."
+        },
+        {
+          "id": "caf-aides-au-logement-et-minima-sociaux",
+          "title": "CAF — aides au logement et minima sociaux",
+          "description": "Informations et demandes pour les aides gérées par la CAF, selon la situation et les ressources.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3230",
+          "website": "https://www.caf.fr/allocataires/aides-et-demarches/droits-et-prestations",
+          "hours": "",
+          "how_to_access": "Créez ou consultez votre dossier; un travailleur social peut aider à réunir les justificatifs."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Emploi et insertion",
+      "entries": [
+        {
+          "id": "france-travail",
+          "title": "France Travail",
+          "description": "Inscription comme demandeur d’emploi, offres, accompagnement et démarches d’allocation chômage.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3949",
+          "website": "https://www.francetravail.fr/candidat/",
+          "hours": "",
+          "how_to_access": "L’inscription est gratuite. Demandez un rendez-vous si vous n’avez pas d’accès internet stable."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Aide juridique",
+      "entries": [
+        {
+          "id": "point-justice-conseil-juridique-gratuit",
+          "title": "Point-justice — conseil juridique gratuit",
+          "description": "Service officiel pour obtenir une information juridique gratuite et trouver le Point-justice le plus proche.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3039",
+          "website": "https://www.justice.fr/actu/point-justice",
+          "hours": "",
+          "how_to_access": "Appelez le 3039 pour connaître l’adresse et les horaires du Point-justice le plus proche."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents et identité",
+      "entries": [
+        {
+          "id": "domiciliation-sans-domicile-stable",
+          "title": "Domiciliation sans domicile stable",
+          "description": "La domiciliation permet de recevoir du courrier et d’ouvrir ou maintenir des droits lorsque l’on n’a pas d’adresse stable.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.service-public.fr/particuliers/vosdroits/F17317",
+          "hours": "",
+          "how_to_access": "Demandez au CCAS ou à un organisme agréé; un lien avec la commune peut être demandé."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Domiciliation postale",
+      "entries": [
+        {
+          "id": "pole-accueil-et-accompagnement-social-du-ccas",
+          "title": "Pôle accueil et accompagnement social du CCAS",
+          "description": "Accueil des personnes et familles sans domicile, domiciliation, accès aux droits, accompagnement social et orientation logement.",
+          "last_verified": "2026-12-01",
+          "address": "Strasbourg",
+          "phone": "0368986458",
+          "website": "https://www.strasbourg.eu/personnes-en-grande-precarite",
+          "hours": "",
+          "how_to_access": "Appelez avant le déplacement pour connaître le lieu d’accueil adapté."
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "title": "Consigne et bagagerie",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Sécurité et violences",
+      "entries": [
+        {
+          "id": "3919-violences-faites-aux-femmes",
+          "title": "3919 — violences faites aux femmes",
+          "description": "Écoute, information et orientation pour les femmes victimes de violences et leur entourage. Ce n’est pas un numéro d’intervention d’urgence.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3919",
+          "website": "https://arretonslesviolences.gouv.fr/besoin-d-aide",
+          "hours": "24 h/24, 7 j/7",
+          "how_to_access": "En danger immédiat, appelez le 112 ou le 17."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Aides spécialisées",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Aide aux anciens combattants",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Aide avec un animal",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Autres ressources utiles",
+      "entries": []
+    }
+  ]
+}

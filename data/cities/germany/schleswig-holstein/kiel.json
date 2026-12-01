@@ -1,0 +1,334 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "de",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "DE",
+    "country_name": "Germany",
+    "country_local_name": "Deutschland",
+    "country_slug": "germany",
+    "region_code": "10",
+    "region_name": "Schleswig-Holstein",
+    "region_slug": "schleswig-holstein",
+    "city_name": "Kiel",
+    "city_slug": "kiel"
+  },
+  "seo": {
+    "title": "Hilfe bei Wohnungslosigkeit in Kiel - No Home Help",
+    "description": "Geprüfte Kontakte in Kiel für Notunterkunft, Essen, Medizin, Sozialleistungen, Arbeit und besondere Hilfen."
+  },
+  "page": {
+    "heading": "Kiel — Hilfe bei Wohnungslosigkeit",
+    "last_verified": "2026-12-01",
+    "urgent": "Akute Lebensgefahr, schwere Verletzung, Brand oder laufende Gewalt: 112. Polizei in dringender Gefahr: 110.",
+    "notice": "Plätze, Öffnungszeiten und Voraussetzungen können sich ändern. Rufen Sie möglichst vor dem Weg an. Kein Eintrag garantiert einen Platz, eine Leistung oder Arbeit.",
+    "intro": "Wenn die erste Unterkunft voll ist, fragen Sie ausdrücklich nach weiteren Möglichkeiten und versuchen Sie die Alternativen unten. Nennen Sie Kinder, Schwangerschaft, Krankheit, Behinderung, Gewalt oder ein Tier.",
+    "footer": "No Home Help ist unabhängig von Behörden und Trägern. Bitte melden Sie nicht mehr zutreffende Angaben."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Notfall und erste Anlaufstellen",
+      "entries": [
+        {
+          "id": "112-und-110-notruf",
+          "title": "112 und 110 — Notruf",
+          "description": "112 für Feuerwehr und Rettungsdienst; 110 für die Polizei bei akuter Gefahr oder laufender Straftat.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "112 / 110",
+          "website": "https://www.bbk.bund.de/DE/Warnung-Vorsorge/Vorsorge/Gesundheit-und-Hygiene/Erste-Hilfe-und-Notruf/erste-hilfe-und-notruf_node.html",
+          "hours": "24 Stunden",
+          "how_to_access": "Nennen Sie den genauen Ort, was passiert ist und wie viele Menschen betroffen sind."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Notunterkunft und Zugang zu Wohnraum",
+      "entries": [
+        {
+          "id": "amt-fur-wohnungs-und-unterkunftssicherung",
+          "title": "Amt für Wohnungs- und Unterkunftssicherung",
+          "description": "Beratung und Unterbringung für Familien, Paare, Alleinerziehende und andere Mehrpersonenhaushalte bei akuter Wohnungslosigkeit.",
+          "last_verified": "2026-12-01",
+          "address": "Stresemannplatz 5, 24103 Kiel",
+          "phone": "",
+          "website": "https://www.kiel.de/de/gesundheit_soziales/soziale_unterstuetzung/wohnungslosenhilfe/akuthilfe.php",
+          "hours": "Mo, Di, Do vormittags; Do nachmittags",
+          "how_to_access": "Gehen Sie während der Öffnung zum Amt; außerhalb der Dienstzeit wenden Sie sich bei sofortigem Bedarf an eine Polizeidienststelle."
+        },
+        {
+          "id": "zentrale-beratungsstelle-fur-wohnungslose-manner",
+          "title": "Zentrale Beratungsstelle für wohnungslose Männer",
+          "description": "Beratung, finanzielle Grundversorgung und Vermittlung in Unterkunft für alleinstehende wohnungslose Männer.",
+          "last_verified": "2026-12-01",
+          "address": "Kiel",
+          "phone": "",
+          "website": "https://www.kiel.de/de/gesundheit_soziales/soziale_unterstuetzung/wohnungslosenhilfe/akuthilfe.php",
+          "hours": "",
+          "how_to_access": "Nutzen Sie die städtische Akuthilfe-Seite für den aktuellen Kontakt oder fragen Sie im Amt am Stresemannplatz."
+        },
+        {
+          "id": "frauenberatungsstelle-und-tagestreff",
+          "title": "Frauenberatungsstelle und Tagestreff",
+          "description": "Beratung, Grundversorgung und Unterbringungshilfe für alleinstehende wohnungslose Frauen.",
+          "last_verified": "2026-12-01",
+          "address": "Damperhofstraße 12, Kiel",
+          "phone": "04316614176",
+          "website": "https://www.kiel.de/de/gesundheit_soziales/soziale_unterstuetzung/wohnungslosenhilfe/akuthilfe.php",
+          "hours": "",
+          "how_to_access": "Rufen Sie an oder wenden Sie sich an die städtische Akuthilfe."
+        },
+        {
+          "id": "erfrierungsschutz-container",
+          "title": "Erfrierungsschutz-Container",
+          "description": "Beheizter saisonaler Schutzraum für Menschen, die keine reguläre Unterkunft nutzen wollen; einfache Ausstattung ohne Betten.",
+          "last_verified": "2026-12-01",
+          "address": "Kiel",
+          "phone": "",
+          "website": "https://kiel.de/de/gesundheit_soziales/soziale_unterstuetzung/wohnungslosenhilfe/tagesaufenthalt_und_niedrigschwellige_hilfen.php",
+          "hours": "November bis Mitte April, täglich 18–9",
+          "how_to_access": "Fragen Sie beim Tagestreff oder der Wohnungslosenhilfe nach dem aktuellen Standort."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Essen und Lebensmittelhilfe",
+      "entries": [
+        {
+          "id": "mittagessen-im-tagestreff",
+          "title": "Mittagessen im Tagestreff",
+          "description": "Günstiges Mittagessen; an Werktagen können Marken der St.-Nikolai-Kirche ausgegeben werden.",
+          "last_verified": "2026-12-01",
+          "address": "Schaßstraße 4, Kiel",
+          "phone": "043126044630",
+          "website": "https://kiel.de/de/gesundheit_soziales/soziale_unterstuetzung/wohnungslosenhilfe/tagesaufenthalt_und_niedrigschwellige_hilfen.php",
+          "hours": "Täglich 9–17",
+          "how_to_access": "Fragen Sie am Tagestreff nach dem aktuellen Speiseplan und kostenlosen Möglichkeiten."
+        },
+        {
+          "id": "tafel-suche",
+          "title": "Tafel-Suche",
+          "description": "Bundesweite Suche nach Tafeln, die gerettete Lebensmittel an Menschen mit wenig Geld ausgeben.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.tafel.de/ueber-uns/die-tafeln/tafel-suche",
+          "hours": "",
+          "how_to_access": "Suchen Sie die örtliche Tafel und fragen Sie nach Anmeldung, Nachweisen und Ausgabezeiten."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Soziale und kirchliche Hilfe",
+      "entries": [
+        {
+          "id": "bahnhofsmission-hilfe-vor-ort",
+          "title": "Bahnhofsmission — Hilfe vor Ort",
+          "description": "Bahnhofsmissionen bieten je nach Standort Aufenthalt, Beratung, Getränke, kleine Hilfen und Weitervermittlung.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.bahnhofsmission.de/index.php?id=3",
+          "hours": "",
+          "how_to_access": "Suchen Sie einen Standort und prüfen Sie die aktuellen Öffnungszeiten."
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Dusche, Wäsche und Hygiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Kleidung",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Medizinische Hilfe",
+      "entries": [
+        {
+          "id": "medizinische-grundversorgung-im-tagestreff",
+          "title": "Medizinische Grundversorgung im Tagestreff",
+          "description": "Wöchentliche ärztliche und zahnärztliche Behandlung unabhängig von einer Krankenversicherung.",
+          "last_verified": "2026-12-01",
+          "address": "Schaßstraße 4, Kiel",
+          "phone": "043126044630",
+          "website": "https://kiel.de/de/gesundheit_soziales/soziale_unterstuetzung/wohnungslosenhilfe/tagesaufenthalt_und_niedrigschwellige_hilfen.php",
+          "hours": "Wöchentlich; Termin vor Ort",
+          "how_to_access": "Melden Sie sich im Tagestreff für den nächsten Termin an."
+        },
+        {
+          "id": "116-117-arztlicher-bereitschaftsdienst",
+          "title": "116 117 — ärztlicher Bereitschaftsdienst",
+          "description": "Medizinische Hilfe außerhalb der Sprechzeiten bei dringenden, aber nicht lebensbedrohlichen Beschwerden.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "116117",
+          "website": "https://www.116117.de/",
+          "hours": "24 Stunden",
+          "how_to_access": "Rufen Sie 116 117; bei Lebensgefahr 112."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Psychische Krise und Sucht",
+      "entries": [
+        {
+          "id": "telefonseelsorge",
+          "title": "TelefonSeelsorge",
+          "description": "Kostenlose, anonyme Krisenbegleitung per Telefon und online.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "08001110111 / 08001110222 / 116123",
+          "website": "https://www.telefonseelsorge.de/",
+          "hours": "24 Stunden",
+          "how_to_access": "Rufen Sie eine der Nummern an; bei unmittelbarer Gefahr 112."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Tagesaufenthalt und öffentliche Einrichtungen",
+      "entries": [
+        {
+          "id": "tagestreff-und-kontaktladen",
+          "title": "Tagestreff und Kontaktladen",
+          "description": "Tagesaufenthalt mit günstigem Essen, kostenlosen Duschen und Waschmöglichkeiten, Ruheraum, Kleidung, Beratung sowie ärztlicher und zahnärztlicher Grundversorgung.",
+          "last_verified": "2026-12-01",
+          "address": "Schaßstraße 4, 24103 Kiel",
+          "phone": "043126044630",
+          "website": "https://kiel.de/de/gesundheit_soziales/soziale_unterstuetzung/wohnungslosenhilfe/tagesaufenthalt_und_niedrigschwellige_hilfen.php",
+          "hours": "Täglich 9–17",
+          "how_to_access": "Kommen Sie während der Öffnung; fragen Sie vor Ort nach medizinischen Terminen."
+        }
+      ]
+    },
+    {
+      "id": "phone-internet",
+      "title": "Telefon, Laden und Internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Mobilität",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Sozialleistungen und Beratung",
+      "entries": [
+        {
+          "id": "burgergeld-und-jobcenter",
+          "title": "Bürgergeld und Jobcenter",
+          "description": "Offizielle Informationen zu Bürgergeld, Voraussetzungen, Antrag und zuständigem Jobcenter.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "08004555500",
+          "website": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden/buergergeld",
+          "hours": "",
+          "how_to_access": "Stellen Sie den Antrag beim Jobcenter; bitten Sie eine Beratungsstelle um Hilfe, wenn Unterlagen fehlen."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Arbeit und Einkommen",
+      "entries": [
+        {
+          "id": "bundesagentur-fur-arbeit",
+          "title": "Bundesagentur für Arbeit",
+          "description": "Arbeitssuchendmeldung, Stellenangebote, Arbeitslosengeld und Beratung.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "08004555500",
+          "website": "https://www.arbeitsagentur.de/arbeitslos-arbeit-finden",
+          "hours": "",
+          "how_to_access": "Melden Sie sich frühzeitig arbeitsuchend; die Beratung ist kostenfrei."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Rechtliche Hilfe",
+      "entries": [
+        {
+          "id": "beratungshilfe",
+          "title": "Beratungshilfe",
+          "description": "Staatliche Hilfe für anwaltliche Beratung bei geringem Einkommen, wenn keine andere zumutbare Hilfe besteht.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://service.justiz.de/beratungshilfe",
+          "hours": "",
+          "how_to_access": "Nutzen Sie den Vorab-Check und beantragen Sie Beratungshilfe beim Amtsgericht."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Ausweis und Dokumente",
+      "entries": []
+    },
+    {
+      "id": "mail",
+      "title": "Postadresse",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Gepäckaufbewahrung",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Sicherheit und Gewalt",
+      "entries": [
+        {
+          "id": "hilfetelefon-gewalt-gegen-frauen",
+          "title": "Hilfetelefon Gewalt gegen Frauen",
+          "description": "Vertrauliche Beratung für betroffene Frauen, Angehörige und Fachkräfte in vielen Sprachen.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "116016",
+          "website": "https://www.hilfetelefon.de/",
+          "hours": "24 Stunden",
+          "how_to_access": "Rufen Sie 116 016; bei akuter Gefahr 110 oder 112."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Spezialisierte Hilfe",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Veteranenhilfe",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Hilfe mit Tieren",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Weitere hilfreiche Angebote",
+      "entries": []
+    }
+  ]
+}

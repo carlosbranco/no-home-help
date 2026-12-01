@@ -1,0 +1,357 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "ES",
+    "country_name": "Spain",
+    "country_local_name": "España",
+    "country_slug": "spain",
+    "region_code": "58",
+    "region_name": "Galicia",
+    "region_slug": "galicia",
+    "city_name": "Vigo",
+    "city_slug": "vigo"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Vigo - No Home Help",
+    "description": "Contactos verificados en Vigo para alojamiento, comida, salud, prestaciones, empleo y apoyo especializado."
+  },
+  "page": {
+    "heading": "Vigo — ayuda para personas sin hogar",
+    "last_verified": "2026-12-01",
+    "urgent": "Peligro inmediato, emergencia médica grave, incendio o violencia en curso: llama al 112.",
+    "notice": "Las plazas, horarios y requisitos pueden cambiar. Llama antes de desplazarte cuando sea posible. Ningún recurso garantiza plaza, prestación o empleo.",
+    "intro": "Si el primer alojamiento está completo, pide otras opciones a servicios sociales y prueba las alternativas de esta guía. Explica si hay menores, embarazo, discapacidad, enfermedad, violencia o animales.",
+    "footer": "No Home Help es independiente de las administraciones y entidades citadas. Informa si algún dato ha cambiado."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergencias y primera orientación",
+      "entries": [
+        {
+          "id": "112-emergencias",
+          "title": "112 — emergencias",
+          "description": "Número único para una emergencia médica grave, incendio, delito o peligro inmediato.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "112",
+          "website": "https://www.112.es/",
+          "hours": "24 horas",
+          "how_to_access": "Indica la ubicación exacta y qué está ocurriendo."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Alojamiento y acceso a vivienda",
+      "entries": [
+        {
+          "id": "ciies-albergue-municipal",
+          "title": "CIIES — albergue municipal",
+          "description": "Alojamiento temporal, alimentación y atención especializada para personas sin hogar o en emergencia social.",
+          "last_verified": "2026-12-01",
+          "address": "Vigo",
+          "phone": "",
+          "website": "https://hoxe.vigo.org/movemonos/ciies_inmediata.php?lang=gal",
+          "hours": "20:00–9:00; 365 días",
+          "how_to_access": "Acude al Centro Integral de Inclusión e Emerxencia Social; las plazas se asignan por llegada y valoración técnica."
+        },
+        {
+          "id": "hermanos-misioneros-de-los-enfermos-pobres",
+          "title": "Hermanos Misioneros de los Enfermos Pobres",
+          "description": "Albergue gratuito de corta estancia y apoyo alimentario, en colaboración con el Concello.",
+          "last_verified": "2026-12-01",
+          "address": "Vigo",
+          "phone": "",
+          "website": "https://hoxe.vigo.org/movemonos/vulnerabilidade_soc3.php?lang=cas",
+          "hours": "",
+          "how_to_access": "Solicita información en Servicios Sociales o en el CIIES para conocer disponibilidad y dirección."
+        },
+        {
+          "id": "servicios-sociales-y-valoracion-ciies",
+          "title": "Servicios Sociales y valoración CIIES",
+          "description": "Valoración para alojamiento, intervención social y otros programas de inclusión cuando el albergue inmediato no resuelve la situación.",
+          "last_verified": "2026-12-01",
+          "address": "Praza do Rei 1, 36202 Vigo",
+          "phone": "010",
+          "website": "https://hoxe.vigo.org/pdf/social/Memoria_Benestar_Social_2024.pdf",
+          "hours": "",
+          "how_to_access": "Contacta con Servicios Sociales o con el CIIES y pide alternativas si no hay plaza."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Comida y ayuda alimentaria",
+      "entries": [
+        {
+          "id": "ciies-comedor-social",
+          "title": "CIIES — comedor social",
+          "description": "Comedor de 70 plazas con servicio de comida para personas en riesgo de exclusión y recursos insuficientes.",
+          "last_verified": "2026-12-01",
+          "address": "Vigo",
+          "phone": "",
+          "website": "https://hoxe.vigo.org/movemonos/ciies_inmediata.php?lang=gal",
+          "hours": "13:00–15:00; 365 días",
+          "how_to_access": "Solicita plaza en el centro; puede asignarse por llegada o valoración técnica."
+        },
+        {
+          "id": "comedor-de-la-esperanza",
+          "title": "Comedor de la Esperanza",
+          "description": "Comedor social para personas sin hogar o en riesgo de exclusión, financiado mediante convenio municipal.",
+          "last_verified": "2026-12-01",
+          "address": "Vigo",
+          "phone": "",
+          "website": "https://xornal.vigo.org/noticias/33610-o-concello-renova-o-apoio-a-cinco-entidades-sociais-por-546-000-euros-anuais",
+          "hours": "",
+          "how_to_access": "Consulta con Fundación Casa Caridad o Servicios Sociales el horario y acceso actuales."
+        },
+        {
+          "id": "vida-digna-comedor-y-alimentos",
+          "title": "Vida Digna — comedor y alimentos",
+          "description": "Comedor social en fines de semana y festivos y apoyo alimentario para familias derivadas.",
+          "last_verified": "2026-12-01",
+          "address": "Vigo",
+          "phone": "",
+          "website": "https://hoxe.vigo.org/movemonos/vulnerabilidade_soc3.php?lang=cas",
+          "hours": "Fines de semana y festivos",
+          "how_to_access": "Pregunta en Servicios Sociales o en la entidad por la derivación y el horario."
+        },
+        {
+          "id": "cruz-roja-ayuda-basica-y-orientacion",
+          "title": "Cruz Roja — ayuda básica y orientación",
+          "description": "La red local puede ofrecer alimentos, higiene, ropa, atención social y derivaciones según disponibilidad.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "900221122",
+          "website": "https://www2.cruzroja.es/donde-estamos",
+          "hours": "",
+          "how_to_access": "Busca la oficina local y llama para confirmar el servicio y sus requisitos."
+        },
+        {
+          "id": "caritas-red-de-acogida-y-apoyo",
+          "title": "Cáritas — red de acogida y apoyo",
+          "description": "Las Cáritas diocesanas y parroquiales ofrecen acogida, orientación y ayuda básica según valoración y recursos.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.caritas.es/que-hacemos/donde-estamos/",
+          "hours": "",
+          "how_to_access": "Localiza la Cáritas diocesana y pregunta por el punto de acogida más cercano."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Entidades sociales y religiosas",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": [
+        {
+          "id": "ciies-duchas-lavanderia-y-ropero",
+          "title": "CIIES — duchas, lavandería y ropero",
+          "description": "Unidad de higiene con duchas, lavado de ropa y ropero para personas usuarias y turnos libres.",
+          "last_verified": "2026-12-01",
+          "address": "Vigo",
+          "phone": "",
+          "website": "https://hoxe.vigo.org/movemonos/ciies_inmediata.php?lang=gal",
+          "hours": "",
+          "how_to_access": "Pregunta en el CIIES por el turno libre del día."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención sanitaria",
+      "entries": [
+        {
+          "id": "centros-de-salud-y-tarjeta-sanitaria",
+          "title": "Centros de salud y tarjeta sanitaria",
+          "description": "Información oficial del Sistema Nacional de Salud y acceso a los servicios sanitarios de la comunidad autónoma.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.sanidad.gob.es/organizacion/sns/home.htm",
+          "hours": "",
+          "how_to_access": "Para urgencia vital llama al 112; para atención ordinaria acude al centro de salud correspondiente."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "024-linea-de-atencion-a-la-conducta-suicida",
+          "title": "024 — línea de atención a la conducta suicida",
+          "description": "Atención confidencial para personas con pensamientos suicidas y familiares o allegados.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "024",
+          "website": "https://www.sanidad.gob.es/linea024/home.htm",
+          "hours": "24 horas",
+          "how_to_access": "Llama al 024; si hay peligro inmediato, llama al 112."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Centros de día y espacios públicos",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y apoyo social",
+      "entries": [
+        {
+          "id": "ingreso-minimo-vital",
+          "title": "Ingreso Mínimo Vital",
+          "description": "Prestación de la Seguridad Social para hogares que cumplen los requisitos de vulnerabilidad económica.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "020",
+          "website": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/65850d68-8d06-4645-bde7-05374ee42ac7",
+          "hours": "",
+          "how_to_access": "Solicita por los canales oficiales o pide apoyo a servicios sociales; la solicitud es gratuita."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Empleo e inserción",
+      "entries": [
+        {
+          "id": "sepe-empleo-y-prestaciones",
+          "title": "SEPE — empleo y prestaciones",
+          "description": "Información sobre prestaciones por desempleo, inscripción y acceso a servicios públicos de empleo.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "060",
+          "website": "https://www.sepe.es/HomeSepe/es/personas.html",
+          "hours": "",
+          "how_to_access": "Consulta el servicio autonómico de empleo para la inscripción y el SEPE para prestaciones."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Asistencia jurídica",
+      "entries": [
+        {
+          "id": "asistencia-juridica-gratuita",
+          "title": "Asistencia jurídica gratuita",
+          "description": "Información oficial sobre abogado y procurador gratuitos para quienes cumplan los requisitos económicos y legales.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mjusticia.gob.es/es/ciudadania/tramites/asistencia-juridica-gratuita",
+          "hours": "",
+          "how_to_access": "Consulta el Colegio de Abogados de la provincia o el juzgado para tramitar la solicitud."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificación",
+      "entries": [
+        {
+          "id": "padron-y-domicilio-sin-vivienda-estable",
+          "title": "Padrón y domicilio sin vivienda estable",
+          "description": "El empadronamiento permite acceder a derechos y servicios; servicios sociales municipales deben valorar los casos sin domicilio fijo.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-4784",
+          "hours": "",
+          "how_to_access": "Pide cita en el ayuntamiento o solicita apoyo al trabajador social municipal."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Dirección postal",
+      "entries": [
+        {
+          "id": "ciies-direccion-postal-y-empadronamiento",
+          "title": "CIIES — dirección postal y empadronamiento",
+          "description": "Servicio de dirección postal y apoyo al empadronamiento para facilitar salud, prestaciones y otras gestiones.",
+          "last_verified": "2026-12-01",
+          "address": "Vigo",
+          "phone": "",
+          "website": "https://hoxe.vigo.org/movemonos/ciies_inmediata.php?lang=gal",
+          "hours": "",
+          "how_to_access": "Solicita el servicio en el CIIES y lleva los documentos disponibles."
+        }
+      ]
+    },
+    {
+      "id": "storage",
+      "title": "Consigna y equipaje",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Seguridad y violencia",
+      "entries": [
+        {
+          "id": "016-violencia-contra-las-mujeres",
+          "title": "016 — violencia contra las mujeres",
+          "description": "Información, asesoramiento jurídico y atención psicosocial inmediata por teléfono, WhatsApp y otros canales.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "016",
+          "website": "https://violenciagenero.igualdad.gob.es/informacionUtil/recursos/telefono016/",
+          "hours": "24 horas",
+          "how_to_access": "No deja rastro en la factura; borra el registro de llamadas si es necesario. En peligro llama al 112."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Apoyo a veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}

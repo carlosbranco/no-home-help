@@ -1,0 +1,347 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "sv",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "SE",
+    "country_name": "Sweden",
+    "country_local_name": "Sverige",
+    "country_slug": "sweden",
+    "region_code": "27",
+    "region_name": "Skåne",
+    "region_slug": "skane",
+    "city_name": "Malmö",
+    "city_slug": "malmo"
+  },
+  "seo": {
+    "title": "Hjälp vid hemlöshet i Malmö - No Home Help",
+    "description": "Kontrollerade kontakter i Malmö för akutboende, mat, vård, ekonomiskt stöd, arbete och särskilt stöd."
+  },
+  "page": {
+    "heading": "Malmö — hjälp vid hemlöshet",
+    "last_verified": "2026-12-01",
+    "urgent": "Omedelbar fara, allvarlig skada, brand eller pågående våld: ring 112.",
+    "notice": "Platser, öppettider och villkor kan ändras. Ring före besök när det är möjligt. Ingen verksamhet kan garantera plats, bidrag eller arbete.",
+    "intro": "Om första boendet är fullt, be socialtjänsten om fler alternativ och prova kontakterna nedan. Berätta om barn, graviditet, sjukdom, funktionsnedsättning, våld eller husdjur.",
+    "footer": "No Home Help är oberoende av myndigheter och verksamheter. Rapportera uppgifter som inte längre stämmer."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Akut hjälp och första kontakt",
+      "entries": [
+        {
+          "id": "social-jour-malmo",
+          "title": "Social jour Malmö",
+          "description": "Akut social hjälp när ordinarie socialtjänst är stängd, även vid akut hemlöshet.",
+          "last_verified": "2026-12-01",
+          "address": "Malmö",
+          "phone": "040345678",
+          "website": "https://malmo.se/For-sakerhetspersonal/Viktiga-kontakter.html",
+          "hours": "Vardagar 16–8; helger dygnet runt",
+          "how_to_access": "Ring och förklara att du saknar en säker plats för natten och vilka särskilda behov som finns."
+        },
+        {
+          "id": "112-akutnummer",
+          "title": "112 — akutnummer",
+          "description": "Ring vid omedelbar fara, allvarlig skada, brand eller pågående brott.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "112",
+          "website": "https://www.sosalarm.se/112-och-andra-viktiga-nummer/112/",
+          "hours": "Dygnet runt",
+          "how_to_access": "Ange exakt plats och vad som har hänt."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Akutboende och väg till bostad",
+      "entries": [
+        {
+          "id": "mottag-boende-socialtjansten",
+          "title": "Mottag boende — socialtjänsten",
+          "description": "Kommunens ingång för den som är hemlös eller behöver stöd med sin boendesituation.",
+          "last_verified": "2026-12-01",
+          "address": "Malmö",
+          "phone": "040341000",
+          "website": "https://malmo.se/Bo-och-leva/Stod-och-omsorg/Kontakta-socialtjansten.html",
+          "hours": "Vardagar",
+          "how_to_access": "Ring kontaktcenter och be om Mottag boende; efter stängning ring Social jour."
+        },
+        {
+          "id": "malmo-stads-boenden-for-hemlosa",
+          "title": "Malmö stads boenden för hemlösa",
+          "description": "Flera boenden som förmedlas efter individuell prövning av socialtjänsten.",
+          "last_verified": "2026-12-01",
+          "address": "Malmö",
+          "phone": "040341000",
+          "website": "https://malmo.se/Bo-och-leva/Stod-och-omsorg/Hemloshet/",
+          "hours": "",
+          "how_to_access": "Kontakta socialtjänsten för bedömning och fråga efter fler alternativ om ett boende är fullt."
+        },
+        {
+          "id": "varmestuga-malmo",
+          "title": "Värmestuga Malmö",
+          "description": "Lågtröskel nattligt skydd för vuxna som är hemlösa och behöver skydd, utan åtskillnad efter nationalitet eller uppehållsstatus.",
+          "last_verified": "2026-12-01",
+          "address": "Adress lämnas av Värmestuga Malmö",
+          "phone": "",
+          "website": "https://malmo.se/Bo-och-leva/Stod-och-omsorg/Hemloshet/Stod-till-hemlosa.html",
+          "hours": "Säsongsöppet; kontrollera aktuella datum",
+          "how_to_access": "Kontrollera Värmestuga Malmös webbplats eller fråga socialtjänsten efter aktuell adress och öppettid."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Mat och livsmedelsstöd",
+      "entries": [
+        {
+          "id": "cafe-david",
+          "title": "Café David",
+          "description": "Frukost, lunch, dusch, klädbyte, social rådgivning och kontakt med vård för vuxna i utsatthet.",
+          "last_verified": "2026-12-01",
+          "address": "Agneslundsvägen 18, Malmö",
+          "phone": "0406642252",
+          "website": "https://www.skanestadsmission.se/kontakt/",
+          "hours": "Alla dagar 7:30–14:30",
+          "how_to_access": "Kom under öppettid; ring vid frågor om dagens mat och service."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Ideellt och religiöst stöd",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Dusch, tvätt och hygien",
+      "entries": [
+        {
+          "id": "crossroads-malmo",
+          "title": "Crossroads Malmö",
+          "description": "Frukost, dusch och rådgivning för EU-medborgare som lever i fattigdom och hemlöshet.",
+          "last_verified": "2026-12-01",
+          "address": "Agneslundsvägen 18, Malmö",
+          "phone": "0406642240",
+          "website": "https://malmo.se/For-sakerhetspersonal/Viktiga-kontakter.html",
+          "hours": "",
+          "how_to_access": "Kontakta Skåne Stadsmission för aktuella öppettider."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Kläder",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Hälso- och sjukvård",
+      "entries": [
+        {
+          "id": "stadsmissionshalsan",
+          "title": "Stadsmissionshälsan",
+          "description": "Lågtröskel vård och stöd för människor i hemlöshet och annan social utsatthet.",
+          "last_verified": "2026-12-01",
+          "address": "Agneslundsvägen 18, Malmö",
+          "phone": "0406642240",
+          "website": "https://malmo.se/Bo-och-leva/Stod-och-omsorg/Hemloshet/Stod-till-hemlosa.html",
+          "hours": "",
+          "how_to_access": "Fråga på Café David eller ring Skåne Stadsmission om mottagningstid."
+        },
+        {
+          "id": "1177-vardguiden",
+          "title": "1177 Vårdguiden",
+          "description": "Sjukvårdsrådgivning och hjälp att hitta rätt mottagning. 1177 ersätter inte 112 vid livshotande tillstånd.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "1177",
+          "website": "https://www.1177.se/",
+          "hours": "Dygnet runt",
+          "how_to_access": "Ring 1177 för råd; ring 112 vid omedelbar fara."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Psykisk hälsa och beroende",
+      "entries": [
+        {
+          "id": "mind-sjalvmordslinjen",
+          "title": "Mind Självmordslinjen",
+          "description": "Anonymt stöd via telefon och chatt för den som har självmordstankar eller oroar sig för någon annan.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "90101",
+          "website": "https://mind.se/hitta-hjalp/sjalvmordslinjen/",
+          "hours": "Dygnet runt",
+          "how_to_access": "Ring 90 101; ring 112 vid omedelbar fara."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Mötesplatser och offentliga lokaler",
+      "entries": [
+        {
+          "id": "aktivitetshuset",
+          "title": "Aktivitetshuset",
+          "description": "Kommunal mötesplats för vuxna hemlösa med stöd, aktiviteter och väg vidare till andra insatser.",
+          "last_verified": "2026-12-01",
+          "address": "Malmö",
+          "phone": "0200811212",
+          "website": "https://malmo.se/Bo-och-leva/Stod-och-omsorg/Hemloshet/",
+          "hours": "Vardagar 8–16:30 för uppsökande verksamhet",
+          "how_to_access": "Ring uppsökarverksamheten eller Malmö kontaktcenter för aktuell adress och tillgång."
+        }
+      ]
+    },
+    {
+      "id": "phone-internet",
+      "title": "Telefon, laddning och internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Ekonomiskt bistånd och socialt stöd",
+      "entries": [
+        {
+          "id": "forsakringskassan",
+          "title": "Försäkringskassan",
+          "description": "Information om statliga ersättningar och hur du ansöker eller får hjälp med ett pågående ärende.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "0771524524",
+          "website": "https://www.forsakringskassan.se/privatperson",
+          "hours": "",
+          "how_to_access": "Kontakta ett servicekontor om du saknar e-legitimation eller stabil internetåtkomst."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Arbete och försörjning",
+      "entries": [
+        {
+          "id": "arbetsformedlingen",
+          "title": "Arbetsförmedlingen",
+          "description": "Inskrivning, jobbsökning, stöd och information om arbetslöshetsrelaterade steg.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "0771600000",
+          "website": "https://arbetsformedlingen.se/",
+          "hours": "",
+          "how_to_access": "Skriv in dig eller ring; be om hjälp på ett servicekontor vid digitala hinder."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Juridisk hjälp",
+      "entries": [
+        {
+          "id": "rattshjalp-och-juridisk-radgivning",
+          "title": "Rättshjälp och juridisk rådgivning",
+          "description": "Officiell information om rådgivning enligt rättshjälpslagen och ekonomiskt stöd för juridiskt biträde.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.domstol.se/amnen/rattshjalp/",
+          "hours": "",
+          "how_to_access": "Kontakta en jurist eller advokat och fråga om rådgivning och rättshjälp."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Handlingar och legitimation",
+      "entries": [
+        {
+          "id": "statens-servicecenter",
+          "title": "Statens servicecenter",
+          "description": "Servicekontor kan hjälpa med ärenden hos bland annat Skatteverket, Försäkringskassan och Arbetsförmedlingen.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "0771456456",
+          "website": "https://www.statenssc.se/besok-servicekontor",
+          "hours": "",
+          "how_to_access": "Sök närmaste servicekontor och kontrollera öppettider."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Postadress",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Förvaring",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Säkerhet och våld",
+      "entries": [
+        {
+          "id": "kvinnofridslinjen",
+          "title": "Kvinnofridslinjen",
+          "description": "Nationell stödlinje för den som utsatts för hot, våld eller sexuella övergrepp.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "116016",
+          "website": "https://kvinnofridslinjen.se/",
+          "hours": "Dygnet runt",
+          "how_to_access": "Ring 116 016. Ring 112 vid akut fara."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Specialiserat stöd",
+      "entries": [
+        {
+          "id": "uppsokarverksamhet-for-vuxna",
+          "title": "Uppsökarverksamhet för vuxna",
+          "description": "Uppsökande stöd till vuxna i hemlöshet och länk till socialtjänst, boende och vård.",
+          "last_verified": "2026-12-01",
+          "address": "Malmö",
+          "phone": "0200811212",
+          "website": "https://malmo.se/For-sakerhetspersonal/Viktiga-kontakter.html",
+          "hours": "Vardagar 8–16:30",
+          "how_to_access": "Ring om du själv behöver stöd eller är orolig för någon som lever ute."
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Veteranstöd",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Hjälp med djur",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Andra användbara resurser",
+      "entries": []
+    }
+  ]
+}

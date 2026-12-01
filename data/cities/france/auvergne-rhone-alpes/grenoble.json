@@ -1,0 +1,356 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "fr",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "FR",
+    "country_name": "France",
+    "country_local_name": "France",
+    "country_slug": "france",
+    "region_code": "84",
+    "region_name": "Auvergne-Rhône-Alpes",
+    "region_slug": "auvergne-rhone-alpes",
+    "city_name": "Grenoble",
+    "city_slug": "grenoble"
+  },
+  "seo": {
+    "title": "Aide aux personnes sans abri à Grenoble - No Home Help",
+    "description": "Contacts vérifiés à Grenoble pour l’hébergement, les repas, les soins, les droits, l’emploi et les aides spécialisées."
+  },
+  "page": {
+    "heading": "Grenoble — aide aux personnes sans abri",
+    "last_verified": "2026-12-01",
+    "urgent": "Danger immédiat, urgence médicale grave, incendie ou violence en cours : appelez le 112. Pour une mise à l’abri, appelez le 115.",
+    "notice": "Les places, horaires et conditions peuvent changer. Appelez avant de vous déplacer si possible. Aucun service ne garantit une place, une prestation ou un emploi.",
+    "intro": "Si le premier hébergement est complet, rappelez le 115 et essayez les autres accueils indiqués. Signalez les enfants, la grossesse, un handicap, un problème de santé, des violences ou la présence d’un animal.",
+    "footer": "No Home Help est indépendant des administrations et des organismes cités. Signalez toute information devenue incorrecte."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Urgences et première orientation",
+      "entries": [
+        {
+          "id": "112-et-15-urgences",
+          "title": "112 et 15 — urgences",
+          "description": "Le 112 coordonne les urgences; le 15 est le SAMU pour une urgence médicale. Ces numéros ne remplacent pas le 115 pour une demande d’hébergement.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "112 / 15",
+          "website": "https://www.service-public.fr/particuliers/actualites/A15841",
+          "hours": "24 h/24",
+          "how_to_access": "Donnez l’adresse exacte, l’état de la personne et le danger présent."
+        },
+        {
+          "id": "115-urgence-sociale-et-hebergement",
+          "title": "115 — urgence sociale et hébergement",
+          "description": "Numéro gratuit pour demander une mise à l’abri et connaître les places disponibles dans le département.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "115",
+          "website": "https://www.service-public.fr/particuliers/vosdroits/F38535",
+          "hours": "24 h/24",
+          "how_to_access": "Appelez de nouveau si aucune place n’est disponible et signalez toute vulnérabilité."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Hébergement et accès au logement",
+      "entries": [
+        {
+          "id": "centre-d-accueil-intercommunal",
+          "title": "Centre d’Accueil Intercommunal",
+          "description": "Hébergement d’urgence ouvert en continu avec 87 places pour hommes, femmes, familles et femmes victimes de violences.",
+          "last_verified": "2026-12-01",
+          "address": "Grenoble",
+          "phone": "115",
+          "website": "https://www.grenoble.fr/717-l-hebergement-d-urgence.htm",
+          "hours": "24 h/24",
+          "how_to_access": "Orientation obligatoire par le 115."
+        },
+        {
+          "id": "site-d-hebergement-du-rondeau",
+          "title": "Site d’hébergement du Rondeau",
+          "description": "Places d’urgence et d’hébergement alternatif pour personnes et familles en détresse sociale ou de santé.",
+          "last_verified": "2026-12-01",
+          "address": "Secteur du Rondeau, Grenoble",
+          "phone": "115",
+          "website": "https://www.grenoble.fr/717-l-hebergement-d-urgence.htm",
+          "hours": "",
+          "how_to_access": "Accès par orientation du 115 ou évaluation sociale selon le dispositif."
+        },
+        {
+          "id": "service-de-l-hebergement-alternatif",
+          "title": "Service de l’Hébergement Alternatif",
+          "description": "Appartements temporaires et dispositifs complémentaires lorsque les réponses d’urgence ordinaires sont saturées, notamment pour des familles.",
+          "last_verified": "2026-12-01",
+          "address": "Grenoble",
+          "phone": "115",
+          "website": "https://www.grenoble.fr/717-l-hebergement-d-urgence.htm",
+          "hours": "",
+          "how_to_access": "Demandez au 115 ou au travailleur social si une orientation alternative est possible."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Repas et aide alimentaire",
+      "entries": [
+        {
+          "id": "soliguide-repas-et-services-proches",
+          "title": "Soliguide — repas et services proches",
+          "description": "Annuaire solidaire avec horaires mis à jour pour repas, colis alimentaires, douches, vêtements et permanences.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://soliguide.fr/",
+          "hours": "",
+          "how_to_access": "Recherchez la ville et vérifiez la date de mise à jour avant le déplacement."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Associations et aide de proximité",
+      "entries": [
+        {
+          "id": "croix-rouge-francaise-aides-materielles",
+          "title": "Croix-Rouge française — aides matérielles",
+          "description": "Les unités locales peuvent proposer alimentation, vêtements, hygiène, accueil et orientation selon les disponibilités.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.croix-rouge.fr/aides-materielles",
+          "hours": "",
+          "how_to_access": "Utilisez l’annuaire du site pour joindre l’unité locale et confirmer l’accès."
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Douches, laverie et hygiène",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Vêtements",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Soins de santé",
+      "entries": [
+        {
+          "id": "pass-du-chu-grenoble-alpes",
+          "title": "PASS du CHU Grenoble Alpes",
+          "description": "Consultations et accès aux soins pour personnes en grande précarité, y compris sans couverture sociale.",
+          "last_verified": "2026-12-01",
+          "address": "Hôpital Nord, pavillon Saint-Eynard, Grenoble",
+          "phone": "",
+          "website": "https://www.grenoble.fr/demarche/393/659-demander-un-hebergement-d-urgence.htm",
+          "hours": "",
+          "how_to_access": "Présentez-vous ou demandez au 115 ou à un travailleur social de confirmer les horaires."
+        },
+        {
+          "id": "pass-du-groupe-hospitalier-mutualiste",
+          "title": "PASS du Groupe Hospitalier Mutualiste",
+          "description": "Permanence d’accès aux soins pour personnes très précaires sans couverture ou rencontrant des obstacles aux soins.",
+          "last_verified": "2026-12-01",
+          "address": "Grenoble",
+          "phone": "",
+          "website": "https://www.grenoble.fr/demarche/393/659-demander-un-hebergement-d-urgence.htm",
+          "hours": "",
+          "how_to_access": "Confirmez les horaires auprès de l’hôpital avant de vous déplacer."
+        },
+        {
+          "id": "assurance-maladie-acces-aux-soins",
+          "title": "Assurance Maladie — accès aux soins",
+          "description": "Informations officielles sur la couverture maladie, la complémentaire santé solidaire et les démarches d’accès aux soins.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3646",
+          "website": "https://www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins",
+          "hours": "",
+          "how_to_access": "Appelez le 3646 ou demandez un accompagnement dans une PASS hospitalière."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Santé mentale et addictions",
+      "entries": [
+        {
+          "id": "3114-prevention-du-suicide",
+          "title": "3114 — prévention du suicide",
+          "description": "Écoute confidentielle par des professionnels pour une personne en souffrance ou son entourage.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3114",
+          "website": "https://3114.fr/",
+          "hours": "24 h/24",
+          "how_to_access": "Appelez le 3114; en danger immédiat, appelez le 112 ou le 15."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Accueil de jour et équipements publics",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Téléphone, recharge et internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestations et accompagnement social",
+      "entries": [
+        {
+          "id": "ccas-de-grenoble-aide-sociale",
+          "title": "CCAS de Grenoble — aide sociale",
+          "description": "Évaluation sociale, accès aux droits et aides facultatives selon la résidence, les ressources et la composition du ménage.",
+          "last_verified": "2026-12-01",
+          "address": "Grenoble",
+          "phone": "0457384400",
+          "website": "https://www.grenoble.fr/demarche/381/659-solliciter-une-aide-sociale-facultative.htm",
+          "hours": "",
+          "how_to_access": "Appelez pour obtenir un rendez-vous avec un travailleur social."
+        },
+        {
+          "id": "mes-droits-sociaux",
+          "title": "Mes droits sociaux",
+          "description": "Simulateur public pour vérifier les aides sociales possibles et accéder aux démarches officielles.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mesdroitssociaux.gouv.fr/",
+          "hours": "",
+          "how_to_access": "Utilisez le simulateur gratuitement; ne payez aucun intermédiaire."
+        },
+        {
+          "id": "caf-aides-au-logement-et-minima-sociaux",
+          "title": "CAF — aides au logement et minima sociaux",
+          "description": "Informations et demandes pour les aides gérées par la CAF, selon la situation et les ressources.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3230",
+          "website": "https://www.caf.fr/allocataires/aides-et-demarches/droits-et-prestations",
+          "hours": "",
+          "how_to_access": "Créez ou consultez votre dossier; un travailleur social peut aider à réunir les justificatifs."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Emploi et insertion",
+      "entries": [
+        {
+          "id": "france-travail",
+          "title": "France Travail",
+          "description": "Inscription comme demandeur d’emploi, offres, accompagnement et démarches d’allocation chômage.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3949",
+          "website": "https://www.francetravail.fr/candidat/",
+          "hours": "",
+          "how_to_access": "L’inscription est gratuite. Demandez un rendez-vous si vous n’avez pas d’accès internet stable."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Aide juridique",
+      "entries": [
+        {
+          "id": "point-justice-conseil-juridique-gratuit",
+          "title": "Point-justice — conseil juridique gratuit",
+          "description": "Service officiel pour obtenir une information juridique gratuite et trouver le Point-justice le plus proche.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3039",
+          "website": "https://www.justice.fr/actu/point-justice",
+          "hours": "",
+          "how_to_access": "Appelez le 3039 pour connaître l’adresse et les horaires du Point-justice le plus proche."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents et identité",
+      "entries": [
+        {
+          "id": "domiciliation-sans-domicile-stable",
+          "title": "Domiciliation sans domicile stable",
+          "description": "La domiciliation permet de recevoir du courrier et d’ouvrir ou maintenir des droits lorsque l’on n’a pas d’adresse stable.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.service-public.fr/particuliers/vosdroits/F17317",
+          "hours": "",
+          "how_to_access": "Demandez au CCAS ou à un organisme agréé; un lien avec la commune peut être demandé."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Domiciliation postale",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Consigne et bagagerie",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Sécurité et violences",
+      "entries": [
+        {
+          "id": "3919-violences-faites-aux-femmes",
+          "title": "3919 — violences faites aux femmes",
+          "description": "Écoute, information et orientation pour les femmes victimes de violences et leur entourage. Ce n’est pas un numéro d’intervention d’urgence.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3919",
+          "website": "https://arretonslesviolences.gouv.fr/besoin-d-aide",
+          "hours": "24 h/24, 7 j/7",
+          "how_to_access": "En danger immédiat, appelez le 112 ou le 17."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Aides spécialisées",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Aide aux anciens combattants",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Aide avec un animal",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Autres ressources utiles",
+      "entries": []
+    }
+  ]
+}

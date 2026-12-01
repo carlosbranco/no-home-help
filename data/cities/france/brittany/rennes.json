@@ -1,0 +1,380 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "fr",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "FR",
+    "country_name": "France",
+    "country_local_name": "France",
+    "country_slug": "france",
+    "region_code": "53",
+    "region_name": "Brittany",
+    "region_slug": "brittany",
+    "city_name": "Rennes",
+    "city_slug": "rennes"
+  },
+  "seo": {
+    "title": "Aide aux personnes sans abri à Rennes - No Home Help",
+    "description": "Contacts vérifiés à Rennes pour l’hébergement, les repas, les soins, les droits, l’emploi et les aides spécialisées."
+  },
+  "page": {
+    "heading": "Rennes — aide aux personnes sans abri",
+    "last_verified": "2026-12-01",
+    "urgent": "Danger immédiat, urgence médicale grave, incendie ou violence en cours : appelez le 112. Pour une mise à l’abri, appelez le 115.",
+    "notice": "Les places, horaires et conditions peuvent changer. Appelez avant de vous déplacer si possible. Aucun service ne garantit une place, une prestation ou un emploi.",
+    "intro": "Si le premier hébergement est complet, rappelez le 115 et essayez les autres accueils indiqués. Signalez les enfants, la grossesse, un handicap, un problème de santé, des violences ou la présence d’un animal.",
+    "footer": "No Home Help est indépendant des administrations et des organismes cités. Signalez toute information devenue incorrecte."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Urgences et première orientation",
+      "entries": [
+        {
+          "id": "112-et-15-urgences",
+          "title": "112 et 15 — urgences",
+          "description": "Le 112 coordonne les urgences; le 15 est le SAMU pour une urgence médicale. Ces numéros ne remplacent pas le 115 pour une demande d’hébergement.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "112 / 15",
+          "website": "https://www.service-public.fr/particuliers/actualites/A15841",
+          "hours": "24 h/24",
+          "how_to_access": "Donnez l’adresse exacte, l’état de la personne et le danger présent."
+        },
+        {
+          "id": "115-urgence-sociale-et-hebergement",
+          "title": "115 — urgence sociale et hébergement",
+          "description": "Numéro gratuit pour demander une mise à l’abri et connaître les places disponibles dans le département.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "115",
+          "website": "https://www.service-public.fr/particuliers/vosdroits/F38535",
+          "hours": "24 h/24",
+          "how_to_access": "Appelez de nouveau si aucune place n’est disponible et signalez toute vulnérabilité."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Hébergement et accès au logement",
+      "entries": [
+        {
+          "id": "siao-35-hebergement-d-urgence",
+          "title": "SIAO 35 — hébergement d’urgence",
+          "description": "Le 115 traite les demandes d’abri et oriente vers les places disponibles pour tous les publics.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "115",
+          "website": "https://aides.metropole.rennes.fr/aide-aux-sans-abris/",
+          "hours": "24 h/24",
+          "how_to_access": "Appelez le 115 et signalez les enfants, la santé, les violences ou un handicap."
+        },
+        {
+          "id": "antenne-siao-cao-rennes-metropole",
+          "title": "Antenne SIAO-CAO Rennes Métropole",
+          "description": "Évaluation sociale et demandes d’hébergement ou de logement d’insertion.",
+          "last_verified": "2026-12-01",
+          "address": "Rue de la Barbotière, Rennes",
+          "phone": "0299275060",
+          "website": "https://logement.metropole.rennes.fr/logement-jeunes-et-hebergement-temporaire/",
+          "hours": "",
+          "how_to_access": "Appelez pour connaître l’accueil adapté; l’urgence de nuit passe par le 115."
+        },
+        {
+          "id": "hisseo-hotel-a-vocation-sociale",
+          "title": "Hisséo — hôtel à vocation sociale",
+          "description": "Solution temporaire de quelques jours selon situation et disponibilité, avec orientation sociale.",
+          "last_verified": "2026-12-01",
+          "address": "Rennes",
+          "phone": "0299275060",
+          "website": "https://logement.metropole.rennes.fr/logement-jeunes-et-hebergement-temporaire/",
+          "hours": "",
+          "how_to_access": "Demandez au SIAO ou à un travailleur social si cette solution correspond à votre situation."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Repas et aide alimentaire",
+      "entries": [
+        {
+          "id": "restaurant-social-leperdit-le-fourneau",
+          "title": "Restaurant social Leperdit — Le Fourneau",
+          "description": "Petit déjeuner ou déjeuner gratuit pour les bénéficiaires majeurs, sur inscription.",
+          "last_verified": "2026-12-01",
+          "address": "5 rue Clémence-Royer, Rennes",
+          "phone": "0230215234",
+          "website": "https://aides.metropole.rennes.fr/aide-aux-sans-abris/",
+          "hours": "",
+          "how_to_access": "Appelez pour l’inscription et le service du jour."
+        },
+        {
+          "id": "restos-bus",
+          "title": "Restos Bus",
+          "description": "Repas chaud gratuit en soirée sans inscription, certains jours.",
+          "last_verified": "2026-12-01",
+          "address": "Place de la Communauté, Rennes",
+          "phone": "",
+          "website": "https://aides.metropole.rennes.fr/aide-aux-sans-abris/",
+          "hours": "Lundi et mercredi 19 h–21 h 45",
+          "how_to_access": "Vérifiez le Guide solidaire Rennes avant de vous déplacer."
+        },
+        {
+          "id": "soliguide-repas-et-services-proches",
+          "title": "Soliguide — repas et services proches",
+          "description": "Annuaire solidaire avec horaires mis à jour pour repas, colis alimentaires, douches, vêtements et permanences.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://soliguide.fr/",
+          "hours": "",
+          "how_to_access": "Recherchez la ville et vérifiez la date de mise à jour avant le déplacement."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Associations et aide de proximité",
+      "entries": [
+        {
+          "id": "croix-rouge-francaise-aides-materielles",
+          "title": "Croix-Rouge française — aides matérielles",
+          "description": "Les unités locales peuvent proposer alimentation, vêtements, hygiène, accueil et orientation selon les disponibilités.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.croix-rouge.fr/aides-materielles",
+          "hours": "",
+          "how_to_access": "Utilisez l’annuaire du site pour joindre l’unité locale et confirmer l’accès."
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Douches, laverie et hygiène",
+      "entries": [
+        {
+          "id": "bains-douches-saint-georges",
+          "title": "Bains-douches Saint-Georges",
+          "description": "Douches municipales accessibles le matin hors vacances scolaires.",
+          "last_verified": "2026-12-01",
+          "address": "Passage Jeanne Chauveau, 2 rue de l’Hôtel-Dieu, Rennes",
+          "phone": "",
+          "website": "https://aides.metropole.rennes.fr/aide-aux-sans-abris/",
+          "hours": "Matin, hors vacances scolaires",
+          "how_to_access": "Consultez le guide solidaire actuel pour les horaires précis."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Vêtements",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Soins de santé",
+      "entries": [
+        {
+          "id": "pass-du-chu-pontchaillou",
+          "title": "PASS du CHU Pontchaillou",
+          "description": "Accès aux soins et aux droits pour personnes en situation de précarité; le guide municipal indique aussi des permanences dans les accueils de jour.",
+          "last_verified": "2026-12-01",
+          "address": "2 rue Henri-Le-Guilloux, Rennes",
+          "phone": "",
+          "website": "https://aides.metropole.rennes.fr/aide-aux-sans-abris/",
+          "hours": "",
+          "how_to_access": "Présentez-vous au CHU ou demandez à un accueil de jour de confirmer la permanence."
+        },
+        {
+          "id": "assurance-maladie-acces-aux-soins",
+          "title": "Assurance Maladie — accès aux soins",
+          "description": "Informations officielles sur la couverture maladie, la complémentaire santé solidaire et les démarches d’accès aux soins.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3646",
+          "website": "https://www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins",
+          "hours": "",
+          "how_to_access": "Appelez le 3646 ou demandez un accompagnement dans une PASS hospitalière."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Santé mentale et addictions",
+      "entries": [
+        {
+          "id": "3114-prevention-du-suicide",
+          "title": "3114 — prévention du suicide",
+          "description": "Écoute confidentielle par des professionnels pour une personne en souffrance ou son entourage.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3114",
+          "website": "https://3114.fr/",
+          "hours": "24 h/24",
+          "how_to_access": "Appelez le 3114; en danger immédiat, appelez le 112 ou le 15."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Accueil de jour et équipements publics",
+      "entries": [
+        {
+          "id": "accueil-de-jour-le-puzzle",
+          "title": "Accueil de jour Le Puzzle",
+          "description": "Accueil pour adultes sans domicile fixe avec repos, accompagnement, douche et laverie.",
+          "last_verified": "2026-12-01",
+          "address": "Rennes",
+          "phone": "",
+          "website": "https://aides.metropole.rennes.fr/organisations/lieu-daccueil-de-jour-le-puzzle/",
+          "hours": "",
+          "how_to_access": "Consultez la fiche de la Métropole pour l’adresse et les horaires actualisés."
+        }
+      ]
+    },
+    {
+      "id": "phone-internet",
+      "title": "Téléphone, recharge et internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestations et accompagnement social",
+      "entries": [
+        {
+          "id": "mes-droits-sociaux",
+          "title": "Mes droits sociaux",
+          "description": "Simulateur public pour vérifier les aides sociales possibles et accéder aux démarches officielles.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mesdroitssociaux.gouv.fr/",
+          "hours": "",
+          "how_to_access": "Utilisez le simulateur gratuitement; ne payez aucun intermédiaire."
+        },
+        {
+          "id": "caf-aides-au-logement-et-minima-sociaux",
+          "title": "CAF — aides au logement et minima sociaux",
+          "description": "Informations et demandes pour les aides gérées par la CAF, selon la situation et les ressources.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3230",
+          "website": "https://www.caf.fr/allocataires/aides-et-demarches/droits-et-prestations",
+          "hours": "",
+          "how_to_access": "Créez ou consultez votre dossier; un travailleur social peut aider à réunir les justificatifs."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Emploi et insertion",
+      "entries": [
+        {
+          "id": "france-travail",
+          "title": "France Travail",
+          "description": "Inscription comme demandeur d’emploi, offres, accompagnement et démarches d’allocation chômage.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3949",
+          "website": "https://www.francetravail.fr/candidat/",
+          "hours": "",
+          "how_to_access": "L’inscription est gratuite. Demandez un rendez-vous si vous n’avez pas d’accès internet stable."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Aide juridique",
+      "entries": [
+        {
+          "id": "point-justice-conseil-juridique-gratuit",
+          "title": "Point-justice — conseil juridique gratuit",
+          "description": "Service officiel pour obtenir une information juridique gratuite et trouver le Point-justice le plus proche.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3039",
+          "website": "https://www.justice.fr/actu/point-justice",
+          "hours": "",
+          "how_to_access": "Appelez le 3039 pour connaître l’adresse et les horaires du Point-justice le plus proche."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents et identité",
+      "entries": [
+        {
+          "id": "domiciliation-sans-domicile-stable",
+          "title": "Domiciliation sans domicile stable",
+          "description": "La domiciliation permet de recevoir du courrier et d’ouvrir ou maintenir des droits lorsque l’on n’a pas d’adresse stable.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.service-public.fr/particuliers/vosdroits/F17317",
+          "hours": "",
+          "how_to_access": "Demandez au CCAS ou à un organisme agréé; un lien avec la commune peut être demandé."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Domiciliation postale",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Consigne et bagagerie",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Sécurité et violences",
+      "entries": [
+        {
+          "id": "3919-violences-faites-aux-femmes",
+          "title": "3919 — violences faites aux femmes",
+          "description": "Écoute, information et orientation pour les femmes victimes de violences et leur entourage. Ce n’est pas un numéro d’intervention d’urgence.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3919",
+          "website": "https://arretonslesviolences.gouv.fr/besoin-d-aide",
+          "hours": "24 h/24, 7 j/7",
+          "how_to_access": "En danger immédiat, appelez le 112 ou le 17."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Aides spécialisées",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Aide aux anciens combattants",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Aide avec un animal",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Autres ressources utiles",
+      "entries": []
+    }
+  ]
+}

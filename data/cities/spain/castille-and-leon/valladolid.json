@@ -1,0 +1,322 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "ES",
+    "country_name": "Spain",
+    "country_local_name": "España",
+    "country_slug": "spain",
+    "region_code": "55",
+    "region_name": "Castille and León",
+    "region_slug": "castille-and-leon",
+    "city_name": "Valladolid",
+    "city_slug": "valladolid"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Valladolid - No Home Help",
+    "description": "Contactos verificados en Valladolid para alojamiento, comida, salud, prestaciones, empleo y apoyo especializado."
+  },
+  "page": {
+    "heading": "Valladolid — ayuda para personas sin hogar",
+    "last_verified": "2026-12-01",
+    "urgent": "Peligro inmediato, emergencia médica grave, incendio o violencia en curso: llama al 112.",
+    "notice": "Las plazas, horarios y requisitos pueden cambiar. Llama antes de desplazarte cuando sea posible. Ningún recurso garantiza plaza, prestación o empleo.",
+    "intro": "Si el primer alojamiento está completo, pide otras opciones a servicios sociales y prueba las alternativas de esta guía. Explica si hay menores, embarazo, discapacidad, enfermedad, violencia o animales.",
+    "footer": "No Home Help es independiente de las administraciones y entidades citadas. Informa si algún dato ha cambiado."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergencias y primera orientación",
+      "entries": [
+        {
+          "id": "112-emergencias",
+          "title": "112 — emergencias",
+          "description": "Número único para una emergencia médica grave, incendio, delito o peligro inmediato.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "112",
+          "website": "https://www.112.es/",
+          "hours": "24 horas",
+          "how_to_access": "Indica la ubicación exacta y qué está ocurriendo."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Alojamiento y acceso a vivienda",
+      "entries": [
+        {
+          "id": "albergue-municipal-de-valladolid",
+          "title": "Albergue Municipal de Valladolid",
+          "description": "Alojamiento para personas sin domicilio o transeúntes, con higiene y acompañamiento; dispone de plazas de emergencia.",
+          "last_verified": "2026-12-01",
+          "address": "Paseo de Extremadura 9, 47009 Valladolid",
+          "phone": "983426006",
+          "website": "https://valladolid.es/es/ayuntamiento/organizacion-administrativa/areas/area-personas-mayores-familia-servicios-sociales/utilidad/hacemos/programa-indomiciliados-transeuntes",
+          "hours": "24 horas; entrada máxima publicada 22:00",
+          "how_to_access": "La vía ordinaria requiere valoración de Primera Acogida; en emergencia pregunta directamente por plaza disponible."
+        },
+        {
+          "id": "primera-acogida-para-personas-sin-hogar",
+          "title": "Primera Acogida para personas sin hogar",
+          "description": "Entrevista social para autorizar y organizar el acceso al albergue, comedor y acompañamiento.",
+          "last_verified": "2026-12-01",
+          "address": "Calle Arzobispo José Delicado 8, Valladolid",
+          "phone": "983344343",
+          "website": "https://www.valladolid.es/es/temas/donde-estamos/albergue-municipal.ficheros/930825-TRIPTICOPROGRAMAPSH.pdf",
+          "hours": "Entrevistas publicadas 9:30–10:45",
+          "how_to_access": "Acude con la documentación disponible; una urgencia puede valorarse aunque falten informes previos."
+        },
+        {
+          "id": "pensiones-de-emergencia",
+          "title": "Pensiones de emergencia",
+          "description": "El programa municipal puede utilizar pensiones en situaciones específicas, especialmente durante olas de frío.",
+          "last_verified": "2026-12-01",
+          "address": "Valladolid",
+          "phone": "983344343",
+          "website": "https://valladolid.es/es/ayuntamiento/organizacion-administrativa/areas/area-personas-mayores-familia-servicios-sociales/utilidad/hacemos/programa-indomiciliados-transeuntes",
+          "hours": "Según necesidad y disponibilidad",
+          "how_to_access": "Solicita valoración en Primera Acogida o en el albergue durante una emergencia."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Comida y ayuda alimentaria",
+      "entries": [
+        {
+          "id": "comedor-social-de-valladolid",
+          "title": "Comedor Social de Valladolid",
+          "description": "Comida y cena todos los días para personas sin recursos, tras valoración social; se contemplan accesos breves de emergencia.",
+          "last_verified": "2026-12-01",
+          "address": "Calle Arzobispo José Delicado 8, 47014 Valladolid",
+          "phone": "983344343",
+          "website": "https://valladolid.es/es/ayuntamiento/organizacion-administrativa/areas/area-personas-mayores-familia-servicios-sociales/utilidad/hacemos/programa-indomiciliados-transeuntes",
+          "hours": "Todos los días",
+          "how_to_access": "Pide entrevista de Primera Acogida y confirma el turno de comida."
+        },
+        {
+          "id": "cruz-roja-ayuda-basica-y-orientacion",
+          "title": "Cruz Roja — ayuda básica y orientación",
+          "description": "La red local puede ofrecer alimentos, higiene, ropa, atención social y derivaciones según disponibilidad.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "900221122",
+          "website": "https://www2.cruzroja.es/donde-estamos",
+          "hours": "",
+          "how_to_access": "Busca la oficina local y llama para confirmar el servicio y sus requisitos."
+        },
+        {
+          "id": "caritas-red-de-acogida-y-apoyo",
+          "title": "Cáritas — red de acogida y apoyo",
+          "description": "Las Cáritas diocesanas y parroquiales ofrecen acogida, orientación y ayuda básica según valoración y recursos.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.caritas.es/que-hacemos/donde-estamos/",
+          "hours": "",
+          "how_to_access": "Localiza la Cáritas diocesana y pregunta por el punto de acogida más cercano."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Entidades sociales y religiosas",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención sanitaria",
+      "entries": [
+        {
+          "id": "centros-de-salud-y-tarjeta-sanitaria",
+          "title": "Centros de salud y tarjeta sanitaria",
+          "description": "Información oficial del Sistema Nacional de Salud y acceso a los servicios sanitarios de la comunidad autónoma.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.sanidad.gob.es/organizacion/sns/home.htm",
+          "hours": "",
+          "how_to_access": "Para urgencia vital llama al 112; para atención ordinaria acude al centro de salud correspondiente."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "024-linea-de-atencion-a-la-conducta-suicida",
+          "title": "024 — línea de atención a la conducta suicida",
+          "description": "Atención confidencial para personas con pensamientos suicidas y familiares o allegados.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "024",
+          "website": "https://www.sanidad.gob.es/linea024/home.htm",
+          "hours": "24 horas",
+          "how_to_access": "Llama al 024; si hay peligro inmediato, llama al 112."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Centros de día y espacios públicos",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y apoyo social",
+      "entries": [
+        {
+          "id": "ingreso-minimo-vital",
+          "title": "Ingreso Mínimo Vital",
+          "description": "Prestación de la Seguridad Social para hogares que cumplen los requisitos de vulnerabilidad económica.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "020",
+          "website": "https://www.seg-social.es/wps/portal/wss/internet/Trabajadores/PrestacionesPensionesTrabajadores/65850d68-8d06-4645-bde7-05374ee42ac7",
+          "hours": "",
+          "how_to_access": "Solicita por los canales oficiales o pide apoyo a servicios sociales; la solicitud es gratuita."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Empleo e inserción",
+      "entries": [
+        {
+          "id": "insercion-laboral-del-programa-municipal",
+          "title": "Inserción laboral del programa municipal",
+          "description": "Información, asesoramiento y acompañamiento en búsqueda de empleo para personas usuarias del programa de personas sin hogar.",
+          "last_verified": "2026-12-01",
+          "address": "Calle Arzobispo José Delicado 8, Valladolid",
+          "phone": "983344343",
+          "website": "https://valladolid.es/es/ayuntamiento/organizacion-administrativa/areas/area-personas-mayores-familia-servicios-sociales/utilidad/hacemos/programa-indomiciliados-transeuntes",
+          "hours": "",
+          "how_to_access": "Solicita la orientación laboral durante la entrevista social."
+        },
+        {
+          "id": "sepe-empleo-y-prestaciones",
+          "title": "SEPE — empleo y prestaciones",
+          "description": "Información sobre prestaciones por desempleo, inscripción y acceso a servicios públicos de empleo.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "060",
+          "website": "https://www.sepe.es/HomeSepe/es/personas.html",
+          "hours": "",
+          "how_to_access": "Consulta el servicio autonómico de empleo para la inscripción y el SEPE para prestaciones."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Asistencia jurídica",
+      "entries": [
+        {
+          "id": "asistencia-juridica-gratuita",
+          "title": "Asistencia jurídica gratuita",
+          "description": "Información oficial sobre abogado y procurador gratuitos para quienes cumplan los requisitos económicos y legales.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mjusticia.gob.es/es/ciudadania/tramites/asistencia-juridica-gratuita",
+          "hours": "",
+          "how_to_access": "Consulta el Colegio de Abogados de la provincia o el juzgado para tramitar la solicitud."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificación",
+      "entries": [
+        {
+          "id": "padron-y-domicilio-sin-vivienda-estable",
+          "title": "Padrón y domicilio sin vivienda estable",
+          "description": "El empadronamiento permite acceder a derechos y servicios; servicios sociales municipales deben valorar los casos sin domicilio fijo.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.boe.es/buscar/doc.php?id=BOE-A-2020-4784",
+          "hours": "",
+          "how_to_access": "Pide cita en el ayuntamiento o solicita apoyo al trabajador social municipal."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Consigna y equipaje",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Seguridad y violencia",
+      "entries": [
+        {
+          "id": "016-violencia-contra-las-mujeres",
+          "title": "016 — violencia contra las mujeres",
+          "description": "Información, asesoramiento jurídico y atención psicosocial inmediata por teléfono, WhatsApp y otros canales.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "016",
+          "website": "https://violenciagenero.igualdad.gob.es/informacionUtil/recursos/telefono016/",
+          "hours": "24 horas",
+          "how_to_access": "No deja rastro en la factura; borra el registro de llamadas si es necesario. En peligro llama al 112."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Apoyo a veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}

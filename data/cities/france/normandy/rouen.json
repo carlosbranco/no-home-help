@@ -1,0 +1,379 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "fr",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "FR",
+    "country_name": "France",
+    "country_local_name": "France",
+    "country_slug": "france",
+    "region_code": "28",
+    "region_name": "Normandy",
+    "region_slug": "normandy",
+    "city_name": "Rouen",
+    "city_slug": "rouen"
+  },
+  "seo": {
+    "title": "Aide aux personnes sans abri à Rouen - No Home Help",
+    "description": "Contacts vérifiés à Rouen pour l’hébergement, les repas, les soins, les droits, l’emploi et les aides spécialisées."
+  },
+  "page": {
+    "heading": "Rouen — aide aux personnes sans abri",
+    "last_verified": "2026-12-01",
+    "urgent": "Danger immédiat, urgence médicale grave, incendie ou violence en cours : appelez le 112. Pour une mise à l’abri, appelez le 115.",
+    "notice": "Les places, horaires et conditions peuvent changer. Appelez avant de vous déplacer si possible. Aucun service ne garantit une place, une prestation ou un emploi.",
+    "intro": "Si le premier hébergement est complet, rappelez le 115 et essayez les autres accueils indiqués. Signalez les enfants, la grossesse, un handicap, un problème de santé, des violences ou la présence d’un animal.",
+    "footer": "No Home Help est indépendant des administrations et des organismes cités. Signalez toute information devenue incorrecte."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Urgences et première orientation",
+      "entries": [
+        {
+          "id": "112-et-15-urgences",
+          "title": "112 et 15 — urgences",
+          "description": "Le 112 coordonne les urgences; le 15 est le SAMU pour une urgence médicale. Ces numéros ne remplacent pas le 115 pour une demande d’hébergement.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "112 / 15",
+          "website": "https://www.service-public.fr/particuliers/actualites/A15841",
+          "hours": "24 h/24",
+          "how_to_access": "Donnez l’adresse exacte, l’état de la personne et le danger présent."
+        },
+        {
+          "id": "115-urgence-sociale-et-hebergement",
+          "title": "115 — urgence sociale et hébergement",
+          "description": "Numéro gratuit pour demander une mise à l’abri et connaître les places disponibles dans le département.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "115",
+          "website": "https://www.service-public.fr/particuliers/vosdroits/F38535",
+          "hours": "24 h/24",
+          "how_to_access": "Appelez de nouveau si aucune place n’est disponible et signalez toute vulnérabilité."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Hébergement et accès au logement",
+      "entries": [
+        {
+          "id": "115-siao-de-seine-maritime",
+          "title": "115 — SIAO de Seine-Maritime",
+          "description": "Évaluation et orientation vers les places d’hébergement d’urgence disponibles dans l’agglomération.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "115",
+          "website": "https://rouen.fr/un-abri-pour-nuit",
+          "hours": "24 h/24",
+          "how_to_access": "Appelez et demandez plusieurs solutions; rappelez si la situation change ou s’aggrave."
+        },
+        {
+          "id": "carrefour-des-solidarites",
+          "title": "Carrefour des Solidarités",
+          "description": "Service d’accueil et d’orientation pour les demandes d’hébergement, de logement et d’accès aux droits.",
+          "last_verified": "2026-12-01",
+          "address": "7 boulevard du 11 Novembre, Le Petit-Quevilly",
+          "phone": "",
+          "website": "https://rouen.fr/un-abri-pour-nuit",
+          "hours": "Lun–ven 9 h–12 h et 14 h–17 h, fermé jeudi après-midi",
+          "how_to_access": "Présentez-vous pendant l’accueil ou appelez le CCAS de Rouen pour confirmer."
+        },
+        {
+          "id": "plan-grand-froid-mise-a-l-abri",
+          "title": "Plan Grand Froid — mise à l’abri",
+          "description": "En période de très basses températures, des places supplémentaires peuvent ouvrir; l’orientation se fait par le 115.",
+          "last_verified": "2026-12-01",
+          "address": "Rouen",
+          "phone": "115",
+          "website": "https://rouen.fr/index.php/fr/accueil-de-jour",
+          "hours": "Selon activation",
+          "how_to_access": "Appelez le 115 pour savoir si le dispositif est activé et où se présenter."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Repas et aide alimentaire",
+      "entries": [
+        {
+          "id": "la-chaloupe-repas-social",
+          "title": "La Chaloupe — repas social",
+          "description": "Accueil de jour avec repas chaud sur inscription pour personnes sans domicile ayant des problèmes de santé.",
+          "last_verified": "2026-12-01",
+          "address": "1 place Saint-Vivien, 76000 Rouen",
+          "phone": "0235719069",
+          "website": "https://rouen.fr/index.php/fr/accueil-de-jour",
+          "hours": "Lun, mer, jeu, ven 9 h 30–17 h; mar 11 h 30–17 h",
+          "how_to_access": "Appelez pour l’inscription au restaurant social et les conditions du jour."
+        },
+        {
+          "id": "soliguide-repas-et-services-proches",
+          "title": "Soliguide — repas et services proches",
+          "description": "Annuaire solidaire avec horaires mis à jour pour repas, colis alimentaires, douches, vêtements et permanences.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://soliguide.fr/",
+          "hours": "",
+          "how_to_access": "Recherchez la ville et vérifiez la date de mise à jour avant le déplacement."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Associations et aide de proximité",
+      "entries": [
+        {
+          "id": "croix-rouge-francaise-aides-materielles",
+          "title": "Croix-Rouge française — aides matérielles",
+          "description": "Les unités locales peuvent proposer alimentation, vêtements, hygiène, accueil et orientation selon les disponibilités.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.croix-rouge.fr/aides-materielles",
+          "hours": "",
+          "how_to_access": "Utilisez l’annuaire du site pour joindre l’unité locale et confirmer l’accès."
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Douches, laverie et hygiène",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Vêtements",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Soins de santé",
+      "entries": [
+        {
+          "id": "assurance-maladie-acces-aux-soins",
+          "title": "Assurance Maladie — accès aux soins",
+          "description": "Informations officielles sur la couverture maladie, la complémentaire santé solidaire et les démarches d’accès aux soins.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3646",
+          "website": "https://www.ameli.fr/assure/droits-demarches/difficultes-acces-droits-soins",
+          "hours": "",
+          "how_to_access": "Appelez le 3646 ou demandez un accompagnement dans une PASS hospitalière."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Santé mentale et addictions",
+      "entries": [
+        {
+          "id": "3114-prevention-du-suicide",
+          "title": "3114 — prévention du suicide",
+          "description": "Écoute confidentielle par des professionnels pour une personne en souffrance ou son entourage.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3114",
+          "website": "https://3114.fr/",
+          "hours": "24 h/24",
+          "how_to_access": "Appelez le 3114; en danger immédiat, appelez le 112 ou le 15."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Accueil de jour et équipements publics",
+      "entries": [
+        {
+          "id": "la-chaloupe-accueil-de-jour",
+          "title": "La Chaloupe — accueil de jour",
+          "description": "Repos, accompagnement social, démarches de droits et demandes d’hébergement pour personnes sans domicile ayant des problèmes de santé.",
+          "last_verified": "2026-12-01",
+          "address": "1 place Saint-Vivien, Rouen",
+          "phone": "0235719069",
+          "website": "https://rouen.fr/index.php/fr/accueil-de-jour",
+          "hours": "Voir horaires publiés",
+          "how_to_access": "Accueil en journée; appelez avant le déplacement."
+        },
+        {
+          "id": "epheta-accueil-de-jour",
+          "title": "Epheta — accueil de jour",
+          "description": "Petit déjeuner, écoute, conseil et aide aux démarches.",
+          "last_verified": "2026-12-01",
+          "address": "134 avenue du 14 Juillet, Sotteville-lès-Rouen",
+          "phone": "0232083916",
+          "website": "https://rouen.fr/un-abri-pour-nuit",
+          "hours": "Accueil libre le matin en semaine; rendez-vous l’après-midi",
+          "how_to_access": "Appelez pour confirmer l’ouverture et l’accompagnement disponible."
+        }
+      ]
+    },
+    {
+      "id": "phone-internet",
+      "title": "Téléphone, recharge et internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestations et accompagnement social",
+      "entries": [
+        {
+          "id": "ccas-de-rouen",
+          "title": "CCAS de Rouen",
+          "description": "Accueil social, accès aux droits et orientation vers les dispositifs municipaux et associatifs.",
+          "last_verified": "2026-12-01",
+          "address": "2 rue de Germont, 76000 Rouen",
+          "phone": "0235079810",
+          "website": "https://rouen.fr/fr/urgencesociale",
+          "hours": "",
+          "how_to_access": "Appelez ou consultez le guide d’urgence sociale avant de vous déplacer."
+        },
+        {
+          "id": "mes-droits-sociaux",
+          "title": "Mes droits sociaux",
+          "description": "Simulateur public pour vérifier les aides sociales possibles et accéder aux démarches officielles.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mesdroitssociaux.gouv.fr/",
+          "hours": "",
+          "how_to_access": "Utilisez le simulateur gratuitement; ne payez aucun intermédiaire."
+        },
+        {
+          "id": "caf-aides-au-logement-et-minima-sociaux",
+          "title": "CAF — aides au logement et minima sociaux",
+          "description": "Informations et demandes pour les aides gérées par la CAF, selon la situation et les ressources.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3230",
+          "website": "https://www.caf.fr/allocataires/aides-et-demarches/droits-et-prestations",
+          "hours": "",
+          "how_to_access": "Créez ou consultez votre dossier; un travailleur social peut aider à réunir les justificatifs."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Emploi et insertion",
+      "entries": [
+        {
+          "id": "la-case-depart",
+          "title": "La Case Départ",
+          "description": "Accompagnement vers l’emploi et le logement pour personnes en difficulté.",
+          "last_verified": "2026-12-01",
+          "address": "3C rue de Bapeaume, Rouen",
+          "phone": "0626638533",
+          "website": "https://rouen.fr/un-abri-pour-nuit",
+          "hours": "Lun–ven 9 h–17 h, jeudi matin seulement",
+          "how_to_access": "Appelez pour confirmer l’accueil ou prendre rendez-vous."
+        },
+        {
+          "id": "france-travail",
+          "title": "France Travail",
+          "description": "Inscription comme demandeur d’emploi, offres, accompagnement et démarches d’allocation chômage.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3949",
+          "website": "https://www.francetravail.fr/candidat/",
+          "hours": "",
+          "how_to_access": "L’inscription est gratuite. Demandez un rendez-vous si vous n’avez pas d’accès internet stable."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Aide juridique",
+      "entries": [
+        {
+          "id": "point-justice-conseil-juridique-gratuit",
+          "title": "Point-justice — conseil juridique gratuit",
+          "description": "Service officiel pour obtenir une information juridique gratuite et trouver le Point-justice le plus proche.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3039",
+          "website": "https://www.justice.fr/actu/point-justice",
+          "hours": "",
+          "how_to_access": "Appelez le 3039 pour connaître l’adresse et les horaires du Point-justice le plus proche."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents et identité",
+      "entries": [
+        {
+          "id": "domiciliation-sans-domicile-stable",
+          "title": "Domiciliation sans domicile stable",
+          "description": "La domiciliation permet de recevoir du courrier et d’ouvrir ou maintenir des droits lorsque l’on n’a pas d’adresse stable.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.service-public.fr/particuliers/vosdroits/F17317",
+          "hours": "",
+          "how_to_access": "Demandez au CCAS ou à un organisme agréé; un lien avec la commune peut être demandé."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Domiciliation postale",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Consigne et bagagerie",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Sécurité et violences",
+      "entries": [
+        {
+          "id": "3919-violences-faites-aux-femmes",
+          "title": "3919 — violences faites aux femmes",
+          "description": "Écoute, information et orientation pour les femmes victimes de violences et leur entourage. Ce n’est pas un numéro d’intervention d’urgence.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3919",
+          "website": "https://arretonslesviolences.gouv.fr/besoin-d-aide",
+          "hours": "24 h/24, 7 j/7",
+          "how_to_access": "En danger immédiat, appelez le 112 ou le 17."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Aides spécialisées",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Aide aux anciens combattants",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Aide avec un animal",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Autres ressources utiles",
+      "entries": []
+    }
+  ]
+}
