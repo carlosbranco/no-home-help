@@ -1,0 +1,380 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "fr",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "CA",
+    "country_name": "Canada",
+    "country_local_name": "Canada",
+    "country_slug": "canada",
+    "region_code": "10",
+    "region_name": "Québec",
+    "region_slug": "quebec",
+    "city_name": "Longueuil",
+    "city_slug": "longueuil"
+  },
+  "seo": {
+    "title": "Aide aux personnes sans abri à Longueuil - No Home Help",
+    "description": "Contacts vérifiés à Longueuil pour l’hébergement d’urgence, les repas, la santé, les prestations, l’emploi et l’aide juridique."
+  },
+  "page": {
+    "heading": "Aide aux personnes sans abri à Longueuil",
+    "last_verified": "2026-12-01",
+    "urgent": "Danger immédiat, blessure grave, surdose, incendie ou crime en cours : appelez le 911 au Canada, le 112 ou le 15 en France. Pour l’hébergement en France, appelez le 115.",
+    "notice": "Les places, repas et rendez-vous peuvent être complets ou changer. Appelez avant de vous déplacer si possible. Aucune fiche ne garantit une place, un logement, un traitement, une prestation ou un emploi.",
+    "intro": "Si le premier service est complet, essayez les autres refuges et services de proximité ci-dessous. Précisez qui a besoin d’aide et les besoins urgents de santé, sécurité, accessibilité, famille, animal ou langue. Demandez la prochaine option sûre.",
+    "footer": "No Home Help est indépendant des administrations et organismes cités. Les informations ont été vérifiées auprès de sources publiques ou des organismes; signalez tout changement."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Aide d’urgence et orientation",
+      "entries": [
+        {
+          "id": "911-urgence",
+          "title": "911 — urgence",
+          "description": "Appelez en cas de danger immédiat, blessure grave, surdose, incendie ou crime en cours.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "911",
+          "website": "https://www.quebec.ca/",
+          "hours": "24 h sur 24",
+          "how_to_access": "Appelez le 911 et donnez l’adresse exacte ou l’intersection la plus proche."
+        },
+        {
+          "id": "211-quebec",
+          "title": "211 — ressources communautaires",
+          "description": "Service gratuit pour chercher des refuges, repas, vêtements, aide au logement et autres ressources communautaires actuelles.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "211",
+          "website": "https://www.211qc.ca/",
+          "hours": "Tous les jours",
+          "how_to_access": "Appelez le 211 ou utilisez la recherche en ligne; demandez plusieurs options si une ressource est complète."
+        },
+        {
+          "id": "info-social-811",
+          "title": "Info-Social 811",
+          "description": "Un intervenant psychosocial peut évaluer une situation non urgente, conseiller et orienter vers un service du réseau.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "811",
+          "website": "https://www.quebec.ca/sante/trouver-une-ressource/info-social-811",
+          "hours": "24 h sur 24",
+          "how_to_access": "Composez le 811 et choisissez Info-Social. Pour un danger immédiat, appelez le 911."
+        },
+        {
+          "id": "longueuil-itinerance",
+          "title": "Ville de Longueuil — ressources en itinérance",
+          "description": "La page municipale réunit les mesures et organismes partenaires, dont plusieurs solutions d’hébergement d’urgence.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "311",
+          "website": "https://www.longueuil.quebec/fr/services/developpement-social/lutte-litinerance",
+          "hours": "",
+          "how_to_access": "Appelez le 311 ou consultez la page; demandez une option de remplacement si la première ressource est complète."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Hébergement et accès au logement",
+      "entries": [
+        {
+          "id": "abri-rive-sud",
+          "title": "Abri de la Rive-Sud",
+          "description": "Hébergement d’urgence et de dépannage pour adultes de 18 ans ou plus, avec évaluation et accompagnement.",
+          "last_verified": "2026-12-01",
+          "address": "459, chemin du Coteau-Rouge, Longueuil, QC",
+          "phone": "4506467809",
+          "website": "https://www.abri-rive-sud.org/",
+          "hours": "24 h sur 24",
+          "how_to_access": "Appelez avant de vous déplacer pour confirmer l’admission et la place."
+        },
+        {
+          "id": "halte-du-coin",
+          "title": "La Halte du Coin",
+          "description": "Ressource à bas seuil offrant une halte et des places d’urgence aux personnes en situation d’itinérance.",
+          "last_verified": "2026-12-01",
+          "address": "Longueuil, QC",
+          "phone": "",
+          "website": "https://www.longueuil.quebec/fr/services/developpement-social/lutte-litinerance",
+          "hours": "",
+          "how_to_access": "Passez par le 211 ou le 311 pour confirmer l’adresse d’admission, les critères et les places du jour."
+        },
+        {
+          "id": "halo-maison-paix",
+          "title": "HALO / Maison de la Paix — hébergement",
+          "description": "Hébergement et accompagnement psychosocial cités par la Ville parmi les réponses locales à l’itinérance.",
+          "last_verified": "2026-12-01",
+          "address": "Longueuil, QC",
+          "phone": "4506740059",
+          "website": "https://maisondelapaix.org/",
+          "hours": "",
+          "how_to_access": "Appelez pour connaître le programme adapté et les conditions d’admission."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Alimentation",
+      "entries": [
+        {
+          "id": "repas-abri-rive-sud",
+          "title": "Abri de la Rive-Sud — repas liés à l’hébergement",
+          "description": "Repas et services essentiels pour les personnes admises au refuge.",
+          "last_verified": "2026-12-01",
+          "address": "459, chemin du Coteau-Rouge, Longueuil, QC",
+          "phone": "4506467809",
+          "website": "https://www.abri-rive-sud.org/",
+          "hours": "",
+          "how_to_access": "Demandez si un repas ou une orientation est possible sans admission au refuge."
+        },
+        {
+          "id": "moisson-rive-sud",
+          "title": "Moisson Rive-Sud — trouver de l’aide alimentaire",
+          "description": "Réseau régional de dépannage alimentaire et d’organismes partenaires.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "4506411895",
+          "website": "https://moissonrivesud.org/",
+          "hours": "",
+          "how_to_access": "Utilisez le répertoire ou appelez pour connaître le point de service correspondant à votre secteur."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Aide communautaire et religieuse",
+      "entries": [
+        {
+          "id": "macadam-sud",
+          "title": "Macadam Sud — travail de rue et soutien jeunesse",
+          "description": "Travail de rue, écoute, accompagnement et références pour les jeunes et jeunes adultes de l’agglomération.",
+          "last_verified": "2026-12-01",
+          "address": "Longueuil, QC",
+          "phone": "4506779021",
+          "website": "https://macadamsud.org/",
+          "hours": "",
+          "how_to_access": "Appelez ou consultez les points de contact; en danger immédiat, appelez le 911."
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Douches, lessive et hygiène",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Vêtements",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Soins de santé",
+      "entries": [
+        {
+          "id": "ciusss-monteregie-centre",
+          "title": "Info-Santé et services du CISSS de la Montérégie",
+          "description": "Accès aux services de santé et psychosociaux de la région; le 811 aide à choisir le bon point de service.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "811",
+          "website": "https://www.santemonteregie.qc.ca/services",
+          "hours": "",
+          "how_to_access": "Appelez le 811 pour être orienté; utilisez le 911 en urgence."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Santé mentale et dépendances",
+      "entries": [
+        {
+          "id": "988-crise-suicidaire",
+          "title": "988 — crise suicidaire",
+          "description": "Soutien immédiat par téléphone ou texto en français ou en anglais.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "988",
+          "website": "https://988.ca/fr",
+          "hours": "24 h sur 24",
+          "how_to_access": "Appelez ou textez le 988. Appelez le 911 si la vie est en danger immédiat."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Toilettes et accueils de jour",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Téléphone, recharge et internet",
+      "entries": [
+        {
+          "id": "bibliotheques-longueuil",
+          "title": "Bibliothèques de Longueuil — internet",
+          "description": "Wi-Fi, postes informatiques et espace public selon les heures de chaque bibliothèque.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.longueuil.quebec/fr/bibliotheques",
+          "hours": "",
+          "how_to_access": "Vérifiez la succursale et demandez les conditions d’utilisation des ordinateurs."
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestations et aide sociale",
+      "entries": [
+        {
+          "id": "aide-sociale-quebec",
+          "title": "Aide sociale et solidarité sociale",
+          "description": "Aide financière provinciale pour les personnes admissibles ayant de faibles ressources; un agent peut expliquer les documents et démarches.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "18777672677",
+          "website": "https://www.quebec.ca/famille-et-soutien-aux-personnes/programmes-assistance-sociale-aide-financiere",
+          "hours": "",
+          "how_to_access": "Consultez les critères ou appelez Services Québec; dites si vous êtes sans adresse stable ou sans toutes vos pièces."
+        },
+        {
+          "id": "chercheur-prestations-canada",
+          "title": "Chercheur de prestations du Canada",
+          "description": "Questionnaire officiel pour repérer des prestations fédérales, provinciales ou territoriales qui peuvent correspondre à la situation.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.canada.ca/fr/services/prestations/chercheur.html",
+          "hours": "",
+          "how_to_access": "Utilisez le questionnaire gratuit; ne payez jamais un intermédiaire pour déposer une demande."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Emploi",
+      "entries": [
+        {
+          "id": "quebec-emploi",
+          "title": "Québec emploi et aide à l’emploi",
+          "description": "Portail officiel d’offres et services d’aide à l’emploi de Services Québec.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "18776454506",
+          "website": "https://www.quebec.ca/emploi/trouver-emploi-stage",
+          "hours": "",
+          "how_to_access": "Cherchez les offres ou appelez Services Québec pour trouver un bureau et un accompagnement."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Aide juridique",
+      "entries": [
+        {
+          "id": "aide-juridique-quebec",
+          "title": "Commission des services juridiques — aide juridique",
+          "description": "Information et recherche du bureau d’aide juridique le plus proche pour les personnes financièrement admissibles.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.csj.qc.ca/commission-des-services-juridiques/aide-juridique/quest-ce-que-laide-juridique",
+          "hours": "",
+          "how_to_access": "Vérifiez l’admissibilité et communiquez avec le bureau de votre secteur avant de vous déplacer."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents et identité",
+      "entries": [
+        {
+          "id": "numero-assurance-sociale",
+          "title": "Numéro d’assurance sociale",
+          "description": "Service Canada explique comment demander, remplacer ou confirmer un NAS.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "18002067218",
+          "website": "https://www.canada.ca/fr/emploi-developpement-social/services/numero-assurance-sociale/demande.html",
+          "hours": "",
+          "how_to_access": "La demande est gratuite. Protégez le numéro et ne le communiquez qu’aux organismes qui en ont légalement besoin."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Adresse postale",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Consigne",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Sécurité et violence conjugale",
+      "entries": [
+        {
+          "id": "sos-violence-conjugale",
+          "title": "SOS violence conjugale",
+          "description": "Information, soutien et orientation vers une maison d’hébergement pour les personnes touchées par la violence conjugale.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "18003639010",
+          "website": "https://sosviolenceconjugale.ca/fr",
+          "hours": "24 h sur 24",
+          "how_to_access": "Appelez ou textez le 438-601-1211; en danger immédiat, appelez le 911."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Soutien spécialisé",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Soutien aux anciens combattants",
+      "entries": [
+        {
+          "id": "anciens-combattants-canada",
+          "title": "Anciens Combattants Canada",
+          "description": "Aide concernant les prestations, la santé mentale, le logement et les services destinés aux vétérans et à leur famille.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "18665222122",
+          "website": "https://www.veterans.gc.ca/fr/contactez-nous",
+          "hours": "",
+          "how_to_access": "Appelez et indiquez que vous risquez l’itinérance ou êtes sans logement afin d’être orienté."
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "title": "Aide avec les animaux",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Autres ressources utiles",
+      "entries": []
+    }
+  ]
+}

@@ -1,0 +1,334 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "fr",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "FR",
+    "country_name": "France",
+    "country_local_name": "France",
+    "country_slug": "france",
+    "region_code": "52",
+    "region_name": "Pays de la Loire",
+    "region_slug": "pays-de-la-loire",
+    "city_name": "Nantes",
+    "city_slug": "nantes"
+  },
+  "seo": {
+    "title": "Aide aux personnes sans abri à Nantes - No Home Help",
+    "description": "Contacts vérifiés à Nantes pour l’hébergement d’urgence, les repas, la santé, les prestations, l’emploi et l’aide juridique."
+  },
+  "page": {
+    "heading": "Aide aux personnes sans abri à Nantes",
+    "last_verified": "2026-12-01",
+    "urgent": "Danger immédiat, blessure grave, surdose, incendie ou crime en cours : appelez le 911 au Canada, le 112 ou le 15 en France. Pour l’hébergement en France, appelez le 115.",
+    "notice": "Les places, repas et rendez-vous peuvent être complets ou changer. Appelez avant de vous déplacer si possible. Aucune fiche ne garantit une place, un logement, un traitement, une prestation ou un emploi.",
+    "intro": "Si le premier service est complet, essayez les autres refuges et services de proximité ci-dessous. Précisez qui a besoin d’aide et les besoins urgents de santé, sécurité, accessibilité, famille, animal ou langue. Demandez la prochaine option sûre.",
+    "footer": "No Home Help est indépendant des administrations et organismes cités. Les informations ont été vérifiées auprès de sources publiques ou des organismes; signalez tout changement."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Aide d’urgence et orientation",
+      "entries": [
+        {
+          "id": "112-15-urgences",
+          "title": "112 / 15 — urgences",
+          "description": "Appelez le 112 ou le 15 pour une urgence médicale grave; le 112 couvre aussi les urgences générales.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "112",
+          "website": "https://www.service-public.fr/particuliers/actualites/A15841",
+          "hours": "24 h sur 24",
+          "how_to_access": "Donnez l’adresse exacte et décrivez le danger. Le 15 est le SAMU."
+        },
+        {
+          "id": "115-nantes",
+          "title": "115 — Samu social de Loire-Atlantique",
+          "description": "Numéro gratuit pour demander un hébergement, un conseil social ou le passage du Samu social.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "115",
+          "website": "https://metropole.nantes.fr/mes-services-mon-quotidien/urgence-sociale-ou-dormir",
+          "hours": "24 h sur 24",
+          "how_to_access": "Appelez chaque fois que nécessaire; précisez la composition du ménage et demandez une autre option si aucune place immédiate."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Hébergement et accès au logement",
+      "entries": [
+        {
+          "id": "ovives-5ponts",
+          "title": "Ôvives 5Ponts — salle de repos de nuit",
+          "description": "Halte de nuit mixte pour personnes majeures sans abri.",
+          "last_verified": "2026-12-01",
+          "address": "12 allée Nicole Girard-Mangin, Nantes",
+          "phone": "",
+          "website": "https://metropole.nantes.fr/mes-services-mon-quotidien/urgence-sociale-ou-dormir",
+          "hours": "Soir et nuit; horaires détaillés sur la page municipale",
+          "how_to_access": "Présentez-vous selon les horaires publiés ou appelez le 115 pour confirmer."
+        },
+        {
+          "id": "tannerie",
+          "title": "CHRS AMETIS — La Tannerie",
+          "description": "Centre d’hébergement d’urgence et de continuité accessible sur orientation du 115.",
+          "last_verified": "2026-12-01",
+          "address": "10 rue de la Tannerie, Nantes",
+          "phone": "",
+          "website": "https://metropole.nantes.fr/mes-services-mon-quotidien/urgence-sociale-ou-dormir",
+          "hours": "",
+          "how_to_access": "Appelez le 115; ne vous déplacez pas sans confirmer l’orientation."
+        },
+        {
+          "id": "boutinerie",
+          "title": "CHU La Boutinerie",
+          "description": "Hébergement d’urgence de l’association Trajet, sur orientation du 115.",
+          "last_verified": "2026-12-01",
+          "address": "2 rue Georges-Boutin, Rezé",
+          "phone": "",
+          "website": "https://metropole.nantes.fr/mes-services-mon-quotidien/urgence-sociale-ou-dormir",
+          "hours": "",
+          "how_to_access": "Appelez le 115 pour l’évaluation et la place."
+        },
+        {
+          "id": "foyer-saint-martin",
+          "title": "Foyer Saint-Martin — halte de nuit pour femmes",
+          "description": "Accueil de nuit pour femmes sans abri, ouvert tous les jours selon les horaires publiés.",
+          "last_verified": "2026-12-01",
+          "address": "16 boulevard Maréchal Juin, Nantes",
+          "phone": "",
+          "website": "https://metropole.nantes.fr/mes-services-mon-quotidien/urgence-sociale-ou-dormir",
+          "hours": "Tous les jours 18:00–09:00",
+          "how_to_access": "Appelez le 115 ou confirmez l’accès avant de vous déplacer."
+        },
+        {
+          "id": "lazare-colocations",
+          "title": "Les colocations Lazare",
+          "description": "Habitat partagé solidaire non mixte pour femmes ou hommes, sur candidature et accompagnement.",
+          "last_verified": "2026-12-01",
+          "address": "3 rue d’Aguesseau et 3 rue du Refuge, Nantes",
+          "phone": "",
+          "website": "https://metropole.nantes.fr/mes-services-mon-quotidien/urgence-sociale-ou-dormir",
+          "hours": "",
+          "how_to_access": "Utilisez la candidature indiquée par la Métropole; ce n’est pas une place garantie pour le soir même."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Alimentation",
+      "entries": [
+        {
+          "id": "5ponts-alimentation",
+          "title": "5Ponts — repas et services essentiels",
+          "description": "Site social réunissant restauration, accueil de jour, hygiène et accompagnement.",
+          "last_verified": "2026-12-01",
+          "address": "12 allée Nicole Girard-Mangin, Nantes",
+          "phone": "",
+          "website": "https://www.5ponts-nantes.eu/",
+          "hours": "",
+          "how_to_access": "Vérifiez les horaires du restaurant social et de l’accueil de jour."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Aide communautaire et religieuse",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Douches, lessive et hygiène",
+      "entries": [
+        {
+          "id": "5ponts-hygiene",
+          "title": "5Ponts — douches, laverie et accueil de jour",
+          "description": "Accès à l’hygiène et à des services de jour pour personnes sans domicile.",
+          "last_verified": "2026-12-01",
+          "address": "12 allée Nicole Girard-Mangin, Nantes",
+          "phone": "",
+          "website": "https://www.5ponts-nantes.eu/",
+          "hours": "",
+          "how_to_access": "Appelez ou consultez le programme actuel avant de vous déplacer."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Vêtements",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Soins de santé",
+      "entries": []
+    },
+    {
+      "id": "mental-health",
+      "title": "Santé mentale et dépendances",
+      "entries": [
+        {
+          "id": "3114-prevention-suicide",
+          "title": "3114 — prévention du suicide",
+          "description": "Écoute et évaluation par des professionnels pour toute personne en souffrance ou inquiète pour un proche.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3114",
+          "website": "https://3114.fr/",
+          "hours": "24 h sur 24",
+          "how_to_access": "Appelez gratuitement. En danger immédiat, appelez le 112 ou le 15."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Toilettes et accueils de jour",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Téléphone, recharge et internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestations et aide sociale",
+      "entries": [
+        {
+          "id": "caf-rsa-et-aides",
+          "title": "CAF — RSA et aides",
+          "description": "Information et demande de RSA, aide au logement et autres prestations selon la situation.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3230",
+          "website": "https://www.caf.fr/allocataires/aides-et-demarches",
+          "hours": "",
+          "how_to_access": "Utilisez le simulateur ou contactez la CAF; demandez de l’aide à un CCAS ou France Services si vous n’avez pas d’accès numérique."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Emploi",
+      "entries": [
+        {
+          "id": "france-travail",
+          "title": "France Travail",
+          "description": "Inscription, offres d’emploi, accompagnement et orientation vers la formation.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3949",
+          "website": "https://www.francetravail.fr/",
+          "hours": "",
+          "how_to_access": "Inscrivez-vous en ligne ou appelez; un espace France Services peut aider aux démarches numériques."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Aide juridique",
+      "entries": [
+        {
+          "id": "point-justice",
+          "title": "Point-justice — information juridique gratuite",
+          "description": "Permanences juridiques gratuites et confidentielles; l’annuaire officiel permet de trouver le lieu le plus proche.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3039",
+          "website": "https://www.justice.fr/recherche/annuaires",
+          "hours": "",
+          "how_to_access": "Appelez le 3039 ou recherchez un Point-justice; confirmez si un rendez-vous est nécessaire."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents et identité",
+      "entries": [
+        {
+          "id": "domiciliation-ccas",
+          "title": "Domiciliation administrative",
+          "description": "Une personne sans domicile stable peut demander une adresse administrative auprès d’un CCAS ou d’un organisme agréé pour recevoir du courrier et ouvrir des droits.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.service-public.fr/particuliers/vosdroits/F17317",
+          "hours": "",
+          "how_to_access": "Demandez au CCAS les critères, les pièces possibles et le délai; un refus doit être motivé."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Adresse postale",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Consigne",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Sécurité et violence conjugale",
+      "entries": [
+        {
+          "id": "3919-violences-femmes-info",
+          "title": "3919 — Violences Femmes Info",
+          "description": "Écoute et orientation pour les femmes victimes de violences et leur entourage.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3919",
+          "website": "https://arretonslesviolences.gouv.fr/besoin-d-aide",
+          "hours": "24 h sur 24",
+          "how_to_access": "Appelez le 3919; utilisez le tchat officiel si parler est dangereux. Appelez le 112 en urgence."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Soutien spécialisé",
+      "entries": [
+        {
+          "id": "solidarites-femmes-44",
+          "title": "Solidarité Femmes Loire-Atlantique",
+          "description": "Écoute, mise à l’abri et accompagnement pour femmes seules ou avec enfants victimes de violences.",
+          "last_verified": "2026-12-01",
+          "address": "23 rue Jeanne d’Arc, Nantes",
+          "phone": "0240121240",
+          "website": "https://solidaritefemmes-la.fr/",
+          "hours": "",
+          "how_to_access": "Appelez pour une évaluation; composez le 112 en danger immédiat."
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Soutien aux anciens combattants",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Aide avec les animaux",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Autres ressources utiles",
+      "entries": []
+    }
+  ]
+}

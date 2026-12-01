@@ -1,0 +1,323 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "et",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "EE",
+    "country_name": "Estonia",
+    "country_local_name": "Eesti",
+    "country_slug": "estonia",
+    "region_code": "01",
+    "region_name": "Harjumaa",
+    "region_slug": "harjumaa",
+    "city_name": "Tallinn",
+    "city_slug": "tallinn"
+  },
+  "seo": {
+    "title": "Abi kodutuse korral Tallinnas - No Home Help",
+    "description": "Kontrollitud Tallinna kontaktid öömaja, toidu, tervishoiu, toetuste, töö ja õigusabi jaoks."
+  },
+  "page": {
+    "heading": "Abi kodutuse korral Tallinnas",
+    "last_verified": "2026-12-01",
+    "urgent": "Vahetu ohu, raske vigastuse, üledoosi, tulekahju või käimasoleva kuriteo korral helista 112.",
+    "notice": "Kohad ja lahtiolekuajad võivad muutuda. Võimaluse korral helista enne minekut. Kirje ei taga voodikohta, eluaset, ravi, toetust ega tööd.",
+    "intro": "Kui esimene koht on täis, proovi teisi allpool toodud varjupaiku ja abiteenuseid. Selgita, kes abi vajab, ning kiireloomulisi tervise-, turvalisuse-, ligipääsetavuse-, pere-, looma- või keelevajadusi.",
+    "footer": "No Home Help on asutustest ja teenusepakkujatest sõltumatu. Andmed kontrolliti ametlikest või teenusepakkujate allikatest; palun teata muudatustest."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Hädaabi ja suunamine",
+      "entries": [
+        {
+          "id": "112-hadaabi",
+          "title": "112 — hädaabi",
+          "description": "Kiirabi, politsei ja pääste vahetu ohu korral.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "112",
+          "website": "https://www.112.ee/et/juhend/hadaabinumber-112",
+          "hours": "24 tundi",
+          "how_to_access": "Helista ja ütle täpne asukoht ning mis juhtus."
+        },
+        {
+          "id": "tallinn-infotelefon",
+          "title": "Tallinna abitelefon",
+          "description": "Linna ööpäevaringne infoliin, mis suunab sobiva linnateenuse juurde.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "14410 / 6619860",
+          "website": "https://www.tallinn.ee/eng/abinumbrid",
+          "hours": "24 tundi",
+          "how_to_access": "Helista ja küsi kodutute öömaja, sotsiaalabi või kriisiabi kohta."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Varjupaik ja eluasemeabi",
+      "entries": [
+        {
+          "id": "akadeemia-oomaja",
+          "title": "Akadeemia tee öömaja",
+          "description": "Tallinna Sotsiaaltöö Keskuse vältimatu sotsiaalabi öömaja täiskasvanutele.",
+          "last_verified": "2026-12-01",
+          "address": "Akadeemia tee 34, Tallinn",
+          "phone": "6660880",
+          "website": "https://swcenter.ee/",
+          "hours": "",
+          "how_to_access": "Helista Tallinna Sotsiaaltöö Keskusele või linna infotelefonile ja kinnita vastuvõtu aeg."
+        },
+        {
+          "id": "merelahe-oomaja",
+          "title": "Merelahe tee öömaja",
+          "description": "Ajutine ööbimiskoht abivajajatele Tallinna varjupaigasüsteemis.",
+          "last_verified": "2026-12-01",
+          "address": "Merelahe tee 4, Tallinn",
+          "phone": "6660880",
+          "website": "https://swcenter.ee/",
+          "hours": "",
+          "how_to_access": "Küsi keskuse käest tänast vastuvõttu ja vabu kohti."
+        },
+        {
+          "id": "suur-sojamae-oomaja",
+          "title": "Suur-Sõjamäe öömaja",
+          "description": "Vältimatu sotsiaalabi öömaja; teenuse kasutamine ja vabad kohad tuleb kinnitada.",
+          "last_verified": "2026-12-01",
+          "address": "Suur-Sõjamäe 6A, Tallinn",
+          "phone": "6660880",
+          "website": "https://swcenter.ee/",
+          "hours": "",
+          "how_to_access": "Helista enne minekut või palu linna infotelefonil suunata."
+        },
+        {
+          "id": "kauge-varjupaik",
+          "title": "Kauge tänava varjupaik",
+          "description": "Ööpäevaringne varjupaigateenus inimestele, kes vajavad rohkem hooldust ja kõrvalabi.",
+          "last_verified": "2026-12-01",
+          "address": "Kauge 4, Tallinn",
+          "phone": "6660880",
+          "website": "https://swcenter.ee/",
+          "hours": "24 tundi",
+          "how_to_access": "Võta ühendust Tallinna Sotsiaaltöö Keskuse või linnaosa sotsiaalhoolekandega hindamiseks."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Toit",
+      "entries": [
+        {
+          "id": "toitlustamine-abivajajatele",
+          "title": "Tallinna toiduabi abivajajatele",
+          "description": "Linnaosad ja päevakeskused korraldavad abivajajatele toitlustamist.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "14410",
+          "website": "https://www.tallinn.ee/eng/Teenus-Catering-for-needy-people",
+          "hours": "",
+          "how_to_access": "Helista ja küsi oma asukohale lähimat tänast söögikohta ja tingimusi."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Kogukondlik ja usuline abi",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Dušš, pesupesemine ja hügieen",
+      "entries": [
+        {
+          "id": "paevakeskus-kodututele",
+          "title": "Tallinna Sotsiaaltöö Keskuse päevakeskus",
+          "description": "Päevane tugi, pesemisvõimalus, nõustamine ja suunamine teistele teenustele.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "6660880",
+          "website": "https://swcenter.ee/",
+          "hours": "",
+          "how_to_access": "Helista, et kinnitada asukoht, lahtiolek ja duši kasutamise kord."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Riided",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Tervishoid",
+      "entries": [
+        {
+          "id": "perearsti-noustamisliin",
+          "title": "Perearsti nõuandeliin",
+          "description": "Meditsiiniline nõuanne olukorras, mis ei vaja kiirabi.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "1220",
+          "website": "https://www.1220.ee/",
+          "hours": "24 tundi eesti keeles",
+          "how_to_access": "Helista 1220; eluohtliku olukorra puhul 112."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Vaimne tervis ja sõltuvused",
+      "entries": [
+        {
+          "id": "eluliin",
+          "title": "Eluliin — emotsionaalse toe telefon",
+          "description": "Emotsionaalne tugi kriisis või suitsiidimõtete korral.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "6558088",
+          "website": "https://www.eluliin.ee/",
+          "hours": "",
+          "how_to_access": "Helista; vahetu ohu korral helista 112."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Avalikud tualetid ja päevakeskused",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Telefoni laadimine ja internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Toetused ja sotsiaalabi",
+      "entries": [
+        {
+          "id": "linnaosa-sotsiaalhoolekanne",
+          "title": "Linnaosa sotsiaalhoolekanne",
+          "description": "Sotsiaaltöötaja hindab vältimatu abi, toimetulekutoetuse, eluaseme- ja muude teenuste vajadust.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "6457440",
+          "website": "https://www.tallinn.ee/en/tallinn-welfare-and-health-care-department",
+          "hours": "",
+          "how_to_access": "Võta esmalt ühendust oma linnaosa sotsiaalhoolekande osakonnaga; ütle, kui sul pole sissekirjutust või dokumente."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Töö",
+      "entries": [
+        {
+          "id": "tootukassa",
+          "title": "Eesti Töötukassa",
+          "description": "Tööotsingu, töötuna registreerimise, koolituse ja toetuste ametlik teenus.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "7773000",
+          "website": "https://www.tootukassa.ee/et",
+          "hours": "",
+          "how_to_access": "Registreeru e-teeninduses või võta ühendust Tallinna bürooga; teenindaja saab selgitada alternatiive e-ID puudumisel."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Õigusabi",
+      "entries": [
+        {
+          "id": "hugo-oigusabi",
+          "title": "Riigi toetatud õigusabi",
+          "description": "Õigusnõu ja info riigi õigusabi võimaluste kohta.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.just.ee/oigusabi",
+          "hours": "",
+          "how_to_access": "Kontrolli tingimusi ja küsi abi avalduse täitmisel."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Dokumendid ja isikutunnistus",
+      "entries": [
+        {
+          "id": "ppa-dokumendid",
+          "title": "Politsei- ja Piirivalveamet — isikut tõendavad dokumendid",
+          "description": "ID-kaardi ja passi taotlemine või asendamine.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "6123000",
+          "website": "https://www.politsei.ee/et",
+          "hours": "",
+          "how_to_access": "Küsi, mida teha kadunud dokumendi, foto või riigilõivu raskuse korral."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Postiaadress",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Hoiustamine",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Turvalisus ja lähisuhtevägivald",
+      "entries": [
+        {
+          "id": "ohvriabi-116006",
+          "title": "Ohvriabi kriisitelefon",
+          "description": "Abi vägivalla, kuriteo või trauma korral, sh suunamine turvalisse teenusesse.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "116006",
+          "website": "https://sotsiaalkindlustusamet.ee/ohvriabi",
+          "hours": "24 tundi",
+          "how_to_access": "Helista tasuta; vahetu ohu korral helista 112."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Eritoetus",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Veteranide tugi",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Abi lemmikloomadega",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Muud kasulikud teenused",
+      "entries": []
+    }
+  ]
+}

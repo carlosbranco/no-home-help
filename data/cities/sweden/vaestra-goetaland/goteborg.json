@@ -1,0 +1,332 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "sv",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "SE",
+    "country_name": "Sweden",
+    "country_local_name": "Sverige",
+    "country_slug": "sweden",
+    "region_code": "28",
+    "region_name": "Västra Götaland",
+    "region_slug": "vaestra-goetaland",
+    "city_name": "Göteborg",
+    "city_slug": "goteborg"
+  },
+  "seo": {
+    "title": "Hjälp vid hemlöshet i Göteborg - No Home Help",
+    "description": "Kontrollerade kontaktvägar i Göteborg för akutboende, mat, vård, bidrag, arbete och juridisk hjälp."
+  },
+  "page": {
+    "heading": "Hjälp vid hemlöshet i Göteborg",
+    "last_verified": "2026-12-01",
+    "urgent": "Ring 112 vid omedelbar fara, allvarlig skada, överdos, brand eller pågående brott.",
+    "notice": "Platser och öppettider kan ändras. Ring innan du reser om möjligt. En listning garanterar inte plats, bostad, behandling, bidrag eller arbete.",
+    "intro": "Om den första platsen är full, prova de andra alternativen för boende och uppsökande stöd. Beskriv vem som behöver hjälp och akuta behov kring hälsa, säkerhet, tillgänglighet, familj, djur eller språk.",
+    "footer": "No Home Help är fristående från myndigheter och utförare. Uppgifterna kontrollerades hos myndighet eller utförare; rapportera gärna ändringar."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Akut hjälp och vägledning",
+      "entries": [
+        {
+          "id": "112-akut",
+          "title": "112 — akut",
+          "description": "Ring vid omedelbar fara, allvarlig skada, brand, överdos eller pågående brott.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "112",
+          "website": "https://www.sosalarm.se/112-och-andra-viktiga-nummer/112/",
+          "hours": "Dygnet runt",
+          "how_to_access": "Ring 112 och ange exakt plats och vad som har hänt."
+        },
+        {
+          "id": "socialjouren",
+          "title": "Socialjouren Göteborg",
+          "description": "Akut socialt stöd kvällar, nätter och helger vid hemlöshet, våld, missbruk eller akut ekonomiskt behov.",
+          "last_verified": "2026-12-01",
+          "address": "Stora Badhusgatan 14, Göteborg",
+          "phone": "0313658700",
+          "website": "https://goteborg.se/socialjouren",
+          "hours": "Dygnet runt",
+          "how_to_access": "Ring och beskriv det akuta behovet. Ring 112 vid omedelbar fara."
+        },
+        {
+          "id": "uppsokarenheten",
+          "title": "Uppsökarenheten — akut hemlös",
+          "description": "Uppsökande stöd, boendevägledning och kontakt med vård och frivilligorganisationer för personer utan tak över huvudet.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "020200303",
+          "website": "https://goteborg.se/uppsokarenheten",
+          "hours": "Mån–fre 07–24; lör–sön 07–16",
+          "how_to_access": "Ring gratis och beskriv var du befinner dig och vad du behöver."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Akutboende och vägen till bostad",
+      "entries": [
+        {
+          "id": "socialkontor-akut-boende",
+          "title": "Socialtjänsten — ansökan om akut boende",
+          "description": "Socialkontoret tar emot ansökan, utreder behov och beslutar om akut boende med stöd.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "0313650000",
+          "website": "https://goteborg.se/uppsokarenheten",
+          "hours": "",
+          "how_to_access": "Kontakta ditt socialkontor dagtid; ring Socialjouren utanför kontorstid."
+        },
+        {
+          "id": "nattvilan",
+          "title": "Nattvilan — akut övernattning",
+          "description": "Övernattning utan biståndsbeslut samt mötesplats med stöd att kontakta socialtjänst och uppsökare.",
+          "last_verified": "2026-12-01",
+          "address": "Göteborg",
+          "phone": "0733682893",
+          "website": "https://goteborg.se/uppsokarenheten",
+          "hours": "Telefon 16:30–09:00; mötesplats från 16:00",
+          "how_to_access": "Ring under angiven tid och fråga om plats och exakt adress."
+        },
+        {
+          "id": "station-nord",
+          "title": "Station Nord — EU-medborgare och papperslösa",
+          "description": "Övernattningsplatser för EU-medborgare och personer utan papper när ordinarie bistånd inte är möjligt.",
+          "last_verified": "2026-12-01",
+          "address": "Göteborg",
+          "phone": "",
+          "website": "https://goteborg.se/uppsokarenheten",
+          "hours": "",
+          "how_to_access": "Kontakta Uppsökarenheten eller Socialjouren för aktuell väg in och platsinformation."
+        },
+        {
+          "id": "raddningsmissionen-akut",
+          "title": "Räddningsmissionen — boende och stöd",
+          "description": "Ideell aktör som samarbetar med staden kring platser som i vissa fall inte kräver biståndsbeslut.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "0317121200",
+          "website": "https://raddningsmissionen.se/",
+          "hours": "",
+          "how_to_access": "Ring och fråga om aktuell verksamhet, målgrupp och plats."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Mat",
+      "entries": [
+        {
+          "id": "stadsmissionen-matcentral",
+          "title": "Göteborgs Stadsmission — mat och stöd",
+          "description": "Matcentral, mötesplatser och socialt stöd för personer i ekonomisk utsatthet.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "0317553600",
+          "website": "https://www.stadsmissionen.org/fa-stod/mat/",
+          "hours": "",
+          "how_to_access": "Kontrollera vilken verksamhet du kan använda och om registrering krävs."
+        },
+        {
+          "id": "raddningsmissionen-frukost",
+          "title": "Räddningsmissionen — mötesplats och frukost",
+          "description": "Mötesplatser för människor i hemlöshet med gratis frukost, fika och stöd.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://raddningsmissionen.se/",
+          "hours": "",
+          "how_to_access": "Kontrollera adress och dagens öppettider innan du åker."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Ideellt och religiöst stöd",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Dusch, tvätt och hygien",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Kläder",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Hälso- och sjukvård",
+      "entries": [
+        {
+          "id": "1177-vardradgivning",
+          "title": "1177 Vårdguiden",
+          "description": "Sjukvårdsrådgivning och vägledning till rätt vård.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "1177",
+          "website": "https://www.1177.se/",
+          "hours": "Dygnet runt",
+          "how_to_access": "Ring 1177 för icke livshotande besvär; ring 112 i en nödsituation."
+        },
+        {
+          "id": "vardcentral-hemlosa",
+          "title": "Vårdcentral för hemlösa",
+          "description": "Specialiserad vårdcentral för akut hemlösa utan fast vårdcentralskontakt; tidsbokade besök.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://goteborg.se/uppsokarenheten",
+          "hours": "",
+          "how_to_access": "Ring Uppsökarenheten för vägledning och tidsbokning; ring 112 i en nödsituation."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Psykisk hälsa och beroende",
+      "entries": [
+        {
+          "id": "mind-sjalvmordslinjen",
+          "title": "Mind Självmordslinjen",
+          "description": "Anonymt stöd för personer med självmordstankar och närstående via telefon och chatt.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "90101",
+          "website": "https://mind.se/hitta-hjalp/sjalvmordslinjen/",
+          "hours": "Dygnet runt",
+          "how_to_access": "Ring 90 101 eller använd chatten. Ring 112 vid omedelbar fara."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Offentliga toaletter och dagverksamhet",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Telefonladdning och internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Bidrag och socialt stöd",
+      "entries": [
+        {
+          "id": "forsakringskassan",
+          "title": "Försäkringskassan",
+          "description": "Information och ansökan om statliga ersättningar och bidrag.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "0771524524",
+          "website": "https://www.forsakringskassan.se/privatperson",
+          "hours": "",
+          "how_to_access": "Ring eller besök ett servicekontor; be om hjälp om du saknar e-legitimation eller fast adress."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Arbete",
+      "entries": [
+        {
+          "id": "arbetsformedlingen",
+          "title": "Arbetsförmedlingen",
+          "description": "Registrering som arbetssökande, platsbank, stöd och information om utbildning.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "0771600000",
+          "website": "https://arbetsformedlingen.se/for-arbetssokande",
+          "hours": "",
+          "how_to_access": "Skriv in dig på nätet eller ring. Statens servicecenter kan hjälpa med digitala ärenden."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Juridisk hjälp",
+      "entries": [
+        {
+          "id": "rattsguide-och-rattshjalp",
+          "title": "Rättshjälpsmyndigheten",
+          "description": "Officiell information om rådgivning och statlig rättshjälp för den som inte kan betala juridiskt biträde.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "060139040",
+          "website": "https://www.rattshjalp.se/",
+          "hours": "",
+          "how_to_access": "Kontrollera villkoren och fråga först en jurist om rådgivning enligt rättshjälpslagen."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Handlingar och identitet",
+      "entries": []
+    },
+    {
+      "id": "mail",
+      "title": "Postadress",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Förvaring",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Trygghet och våld i nära relation",
+      "entries": [
+        {
+          "id": "kvinnofridslinjen",
+          "title": "Kvinnofridslinjen",
+          "description": "Nationell stödtelefon för den som utsatts för hot eller våld i nära relation eller sexuellt våld.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "116016",
+          "website": "https://kvinnofridslinjen.se/",
+          "hours": "Dygnet runt",
+          "how_to_access": "Ring gratis och anonymt. Ring 112 vid omedelbar fara."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Särskilt stöd",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Stöd för veteraner",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Hjälp med husdjur",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Övriga resurser",
+      "entries": []
+    }
+  ]
+}

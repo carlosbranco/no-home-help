@@ -1,0 +1,322 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "fr",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "FR",
+    "country_name": "France",
+    "country_local_name": "France",
+    "country_slug": "france",
+    "region_code": "93",
+    "region_name": "Provence-Alpes-Côte d’Azur",
+    "region_slug": "provence-alpes-cote-d-azur",
+    "city_name": "Nice",
+    "city_slug": "nice"
+  },
+  "seo": {
+    "title": "Aide aux personnes sans abri à Nice - No Home Help",
+    "description": "Contacts vérifiés à Nice pour l’hébergement d’urgence, les repas, la santé, les prestations, l’emploi et l’aide juridique."
+  },
+  "page": {
+    "heading": "Aide aux personnes sans abri à Nice",
+    "last_verified": "2026-12-01",
+    "urgent": "Danger immédiat, blessure grave, surdose, incendie ou crime en cours : appelez le 911 au Canada, le 112 ou le 15 en France. Pour l’hébergement en France, appelez le 115.",
+    "notice": "Les places, repas et rendez-vous peuvent être complets ou changer. Appelez avant de vous déplacer si possible. Aucune fiche ne garantit une place, un logement, un traitement, une prestation ou un emploi.",
+    "intro": "Si le premier service est complet, essayez les autres refuges et services de proximité ci-dessous. Précisez qui a besoin d’aide et les besoins urgents de santé, sécurité, accessibilité, famille, animal ou langue. Demandez la prochaine option sûre.",
+    "footer": "No Home Help est indépendant des administrations et organismes cités. Les informations ont été vérifiées auprès de sources publiques ou des organismes; signalez tout changement."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Aide d’urgence et orientation",
+      "entries": [
+        {
+          "id": "112-15-urgences",
+          "title": "112 / 15 — urgences",
+          "description": "Appelez le 112 ou le 15 pour une urgence médicale grave; le 112 couvre aussi les urgences générales.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "112",
+          "website": "https://www.service-public.fr/particuliers/actualites/A15841",
+          "hours": "24 h sur 24",
+          "how_to_access": "Donnez l’adresse exacte et décrivez le danger. Le 15 est le SAMU."
+        },
+        {
+          "id": "115-nice",
+          "title": "115 — urgence sociale",
+          "description": "Numéro gratuit pour écoute, conseil, signalement et orientation vers l’hébergement d’urgence.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "115",
+          "website": "https://www.nice.fr/social/aides-durgence/",
+          "hours": "24 h sur 24",
+          "how_to_access": "Appelez et décrivez la situation; rappelez si nécessaire et demandez une autre option en cas de refus faute de place."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Hébergement et accès au logement",
+      "entries": [
+        {
+          "id": "trachel",
+          "title": "Centre d’hébergement d’urgence Trachel",
+          "description": "Mise à l’abri immédiate pour personnes majeures sans domicile; accueils distincts pour hommes et femmes.",
+          "last_verified": "2026-12-01",
+          "address": "33–35 rue Trachel, 06000 Nice",
+          "phone": "0489982014 / 0497135344",
+          "website": "https://www.nice.fr/lieux/centre-dhebergement-durgence-genevieve-de-gaulle-anthonioz-trachel/",
+          "hours": "Tous les jours 17:00–09:00; accueil de jour hivernal certains jours",
+          "how_to_access": "Accès direct selon les informations de la Ville; appelez pour confirmer la place."
+        },
+        {
+          "id": "el-nouzah",
+          "title": "Centre d’hébergement d’urgence El Nouzah",
+          "description": "Centre municipal d’hébergement d’urgence pour personnes sans abri ou en détresse.",
+          "last_verified": "2026-12-01",
+          "address": "17 rue El Nouzah, 06100 Nice",
+          "phone": "",
+          "website": "https://www.nice.fr/social/aides-durgence/",
+          "hours": "",
+          "how_to_access": "Appelez le 115 ou le CCAS pour confirmer le public accueilli et les places."
+        },
+        {
+          "id": "bruno-dulouloz",
+          "title": "Halte de nuit Bruno Dulouloz",
+          "description": "Halte de nuit de la Fondation de Nice, accessible sur orientation.",
+          "last_verified": "2026-12-01",
+          "address": "3 et 8 rue Balatchano, 06300 Nice",
+          "phone": "0493891799",
+          "website": "https://www.nice.fr/ressources/guide-repertoire-de-laide-en-sante-mentale/",
+          "hours": "Tous les jours 17:00–08:00",
+          "how_to_access": "Demandez une orientation au 115 ou à un travailleur social avant de vous déplacer."
+        },
+        {
+          "id": "hebergement-temporaire-ccas",
+          "title": "CCAS — hébergement temporaire",
+          "description": "Solution transitoire de moins de six mois pour personnes défavorisées en urgence, sur candidature d’un travailleur social.",
+          "last_verified": "2026-12-01",
+          "address": "CCAS, 4 place Pierre Gautier, Nice",
+          "phone": "0493135175",
+          "website": "https://www.nice.fr/demarches/acceder-a-un-hebergement-temporaire/",
+          "hours": "",
+          "how_to_access": "Demandez une évaluation à un travailleur social du CCAS; ce dispositif n’est pas un accueil direct pour ce soir."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Alimentation",
+      "entries": [
+        {
+          "id": "accueil-jour-ccas-nice",
+          "title": "CCAS de Nice — accueil de jour et aide essentielle",
+          "description": "Le CCAS oriente vers repas, hygiène, hébergement et accompagnement social.",
+          "last_verified": "2026-12-01",
+          "address": "4 place Pierre Gautier, Nice",
+          "phone": "0493135100",
+          "website": "https://www.nice.fr/social/aides-durgence/",
+          "hours": "",
+          "how_to_access": "Appelez pour connaître le point d’accueil et les horaires adaptés."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Aide communautaire et religieuse",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Douches, lessive et hygiène",
+      "entries": [
+        {
+          "id": "fondation-nice-accueil-jour",
+          "title": "Fondation de Nice — accueils de jour",
+          "description": "Accueils, hygiène, accompagnement et orientation pour personnes en grande précarité.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "0493805599",
+          "website": "https://www.fondationdenice.org/",
+          "hours": "",
+          "how_to_access": "Appelez pour l’adresse et les horaires du service correspondant."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Vêtements",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Soins de santé",
+      "entries": []
+    },
+    {
+      "id": "mental-health",
+      "title": "Santé mentale et dépendances",
+      "entries": [
+        {
+          "id": "3114-prevention-suicide",
+          "title": "3114 — prévention du suicide",
+          "description": "Écoute et évaluation par des professionnels pour toute personne en souffrance ou inquiète pour un proche.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3114",
+          "website": "https://3114.fr/",
+          "hours": "24 h sur 24",
+          "how_to_access": "Appelez gratuitement. En danger immédiat, appelez le 112 ou le 15."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Toilettes et accueils de jour",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Téléphone, recharge et internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestations et aide sociale",
+      "entries": [
+        {
+          "id": "caf-rsa-et-aides",
+          "title": "CAF — RSA et aides",
+          "description": "Information et demande de RSA, aide au logement et autres prestations selon la situation.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3230",
+          "website": "https://www.caf.fr/allocataires/aides-et-demarches",
+          "hours": "",
+          "how_to_access": "Utilisez le simulateur ou contactez la CAF; demandez de l’aide à un CCAS ou France Services si vous n’avez pas d’accès numérique."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Emploi",
+      "entries": [
+        {
+          "id": "france-travail",
+          "title": "France Travail",
+          "description": "Inscription, offres d’emploi, accompagnement et orientation vers la formation.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3949",
+          "website": "https://www.francetravail.fr/",
+          "hours": "",
+          "how_to_access": "Inscrivez-vous en ligne ou appelez; un espace France Services peut aider aux démarches numériques."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Aide juridique",
+      "entries": [
+        {
+          "id": "point-justice",
+          "title": "Point-justice — information juridique gratuite",
+          "description": "Permanences juridiques gratuites et confidentielles; l’annuaire officiel permet de trouver le lieu le plus proche.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3039",
+          "website": "https://www.justice.fr/recherche/annuaires",
+          "hours": "",
+          "how_to_access": "Appelez le 3039 ou recherchez un Point-justice; confirmez si un rendez-vous est nécessaire."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents et identité",
+      "entries": [
+        {
+          "id": "domiciliation-ccas",
+          "title": "Domiciliation administrative",
+          "description": "Une personne sans domicile stable peut demander une adresse administrative auprès d’un CCAS ou d’un organisme agréé pour recevoir du courrier et ouvrir des droits.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.service-public.fr/particuliers/vosdroits/F17317",
+          "hours": "",
+          "how_to_access": "Demandez au CCAS les critères, les pièces possibles et le délai; un refus doit être motivé."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Adresse postale",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Consigne",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Sécurité et violence conjugale",
+      "entries": [
+        {
+          "id": "3919-violences-femmes-info",
+          "title": "3919 — Violences Femmes Info",
+          "description": "Écoute et orientation pour les femmes victimes de violences et leur entourage.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "3919",
+          "website": "https://arretonslesviolences.gouv.fr/besoin-d-aide",
+          "hours": "24 h sur 24",
+          "how_to_access": "Appelez le 3919; utilisez le tchat officiel si parler est dangereux. Appelez le 112 en urgence."
+        },
+        {
+          "id": "maison-accueil-victimes-nice",
+          "title": "Maison pour l’Accueil des Victimes",
+          "description": "Accueil, information et orientation des personnes victimes de violences ou d’infractions.",
+          "last_verified": "2026-12-01",
+          "address": "6 rue Gubernatis, 06000 Nice",
+          "phone": "",
+          "website": "https://www.nice.fr/social/aides-durgence/",
+          "hours": "",
+          "how_to_access": "Appelez le 112 en danger immédiat; sinon contactez la Maison pour connaître les permanences."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Soutien spécialisé",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Soutien aux anciens combattants",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Aide avec les animaux",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Autres ressources utiles",
+      "entries": []
+    }
+  ]
+}

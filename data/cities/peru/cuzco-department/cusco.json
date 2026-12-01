@@ -1,0 +1,366 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "PE",
+    "country_name": "Peru",
+    "country_local_name": "Perú",
+    "country_slug": "peru",
+    "region_code": "08",
+    "region_name": "Cusco",
+    "region_slug": "cuzco-department",
+    "city_name": "Cusco",
+    "city_slug": "cusco"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Cusco - No Home Help",
+    "description": "Contactos verificados en Cusco para albergue, comida, salud, prestaciones, empleo, ayuda legal y apoyo especializado."
+  },
+  "page": {
+    "heading": "Ayuda para personas sin hogar en Cusco",
+    "last_verified": "2026-12-01",
+    "urgent": "Si hay peligro inmediato, una lesión grave, sobredosis, incendio o delito en curso, llama al número de emergencias indicado abajo.",
+    "notice": "Las plazas, comidas y citas pueden agotarse o cambiar. Llama antes de desplazarte cuando sea posible. Ninguna ficha garantiza plaza, vivienda, tratamiento, prestación, pago o empleo.",
+    "intro": "Si el primer recurso está lleno, prueba las demás opciones de albergue y atención de calle. Explica quién necesita ayuda y cualquier necesidad urgente de salud, seguridad, accesibilidad, familia, animales o idioma. Pregunta por la siguiente opción segura.",
+    "footer": "No Home Help es independiente de las instituciones y organizaciones citadas. La información se verificó en fuentes oficiales o del proveedor; informa cualquier cambio."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergencias y orientación",
+      "entries": [
+        {
+          "id": "policia-105",
+          "title": "Policía Nacional — 105",
+          "description": "Para delitos, violencia o peligro inmediato.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "105",
+          "website": "https://www.gob.pe/pnp",
+          "hours": "24 horas",
+          "how_to_access": "Llama e indica ubicación y situación."
+        },
+        {
+          "id": "samu-106",
+          "title": "SAMU — 106",
+          "description": "Atención médica prehospitalaria para urgencias y emergencias.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "106",
+          "website": "https://www.gob.pe/1013",
+          "hours": "24 horas",
+          "how_to_access": "Llama e indica ubicación, síntomas y riesgos."
+        },
+        {
+          "id": "bomberos-116",
+          "title": "Bomberos — 116",
+          "description": "Incendios, rescates y otras emergencias.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "116",
+          "website": "https://www.gob.pe/cuerpo-general-de-bomberos-voluntarios-del-peru",
+          "hours": "24 horas",
+          "how_to_access": "Llama y da una referencia clara del lugar."
+        },
+        {
+          "id": "municipalidad-cusco-servicios-sociales",
+          "title": "Municipalidad Provincial del Cusco — servicios sociales",
+          "description": "Punto municipal para pedir evaluación social y orientación hacia servicios locales.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "084240006",
+          "website": "https://www.cusco.gob.pe/",
+          "hours": "",
+          "how_to_access": "Llama o acude a atención ciudadana y explica que no tienes un lugar seguro donde dormir."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Albergue y acceso a vivienda",
+      "entries": [
+        {
+          "id": "beneficencia-cusco-almudena",
+          "title": "Sociedad de Beneficencia del Cusco — apoyo residencial",
+          "description": "La Beneficencia administra centros de acogida y protección para población vulnerable, incluidas personas mayores y mujeres en riesgo.",
+          "last_verified": "2026-12-01",
+          "address": "Plazoleta de la Almudena, Cusco",
+          "phone": "084227152",
+          "website": "https://www.beneficenciacusco.com/",
+          "hours": "",
+          "how_to_access": "Llama para explicar edad, situación y necesidad; confirma qué centro puede evaluar el caso."
+        },
+        {
+          "id": "inabif-cusco",
+          "title": "INABIF Cusco — centros de acogida",
+          "description": "Protección para niñas, niños, adolescentes, personas mayores y otras personas en abandono o alto riesgo, mediante evaluación y derivación.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "1810",
+          "website": "https://www.gob.pe/inabif",
+          "hours": "",
+          "how_to_access": "Llama al 1810 y pide el servicio correspondiente en Cusco; no es un albergue general de acceso directo."
+        },
+        {
+          "id": "caritas-cusco",
+          "title": "Cáritas Cusco — acogida y orientación",
+          "description": "Red diocesana de apoyo social que puede orientar a alimentos, salud, abrigo y recursos de acogida disponibles.",
+          "last_verified": "2026-12-01",
+          "address": "Cusco",
+          "phone": "084223616",
+          "website": "https://caritascusco.org/",
+          "hours": "",
+          "how_to_access": "Llama para confirmar la ayuda actual y la oficina o parroquia adecuada."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Alimentación",
+      "entries": [
+        {
+          "id": "caritas-cusco-alimentos",
+          "title": "Cáritas Cusco — ayuda alimentaria",
+          "description": "Programas y red parroquial de ayuda humanitaria para personas y familias vulnerables.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "084223616",
+          "website": "https://caritascusco.org/",
+          "hours": "",
+          "how_to_access": "Consulta disponibilidad, criterios y lugar de entrega antes de desplazarte."
+        },
+        {
+          "id": "municipalidad-cusco-asistencia",
+          "title": "Municipalidad del Cusco — asistencia social",
+          "description": "La Gerencia de Desarrollo Humano y Social puede evaluar necesidades urgentes y derivar a programas locales.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "084240006",
+          "website": "https://www.cusco.gob.pe/",
+          "hours": "",
+          "how_to_access": "Pide una entrevista con trabajo social y explica si no tienes documentos o domicilio."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Ayuda comunitaria y religiosa",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención de salud",
+      "entries": [
+        {
+          "id": "linea-113",
+          "title": "Línea 113 Salud",
+          "description": "Orientación sobre salud, establecimientos y apoyo psicológico; la opción 5 ofrece salud mental.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "113",
+          "website": "https://www.gob.pe/555-recibir-informacion-y-orientacion-en-salud",
+          "hours": "24 horas",
+          "how_to_access": "Llama gratis y elige la opción correspondiente. Para ambulancia usa 106."
+        },
+        {
+          "id": "sis-gratuito",
+          "title": "Seguro Integral de Salud",
+          "description": "Información sobre afiliación al SIS Gratuito o SIS Para Todos y cobertura en la red pública.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "113",
+          "website": "https://www.gob.pe/130",
+          "hours": "",
+          "how_to_access": "Consulta tu afiliación y pide orientación si no tienes DNI físico o domicilio estable."
+        },
+        {
+          "id": "geresa-cusco",
+          "title": "GERESA Cusco — red pública de salud",
+          "description": "Información de establecimientos, campañas y servicios de salud de la región.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.gob.pe/regioncusco-geresa",
+          "hours": "",
+          "how_to_access": "Usa el buscador de establecimientos o llama a Línea 113; en emergencia usa 106."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "salud-mental-comunitaria-cusco",
+          "title": "Centros de Salud Mental Comunitaria — Cusco",
+          "description": "Atención ambulatoria de salud mental y adicciones mediante la red del Ministerio de Salud.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "113",
+          "website": "https://www.gob.pe/saludmentalparatodos",
+          "hours": "",
+          "how_to_access": "Consulta en Línea 113 por el centro más cercano y sus horarios."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Baños y centros de día",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y apoyo social",
+      "entries": []
+    },
+    {
+      "id": "employment",
+      "title": "Empleo",
+      "entries": [
+        {
+          "id": "centro-empleo-peru",
+          "title": "Centro de Empleo",
+          "description": "Servicios gratuitos del Ministerio de Trabajo: bolsa de trabajo, certificado único laboral y orientación.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.empleosperu.gob.pe/",
+          "hours": "",
+          "how_to_access": "Usa el portal o consulta la Gerencia Regional de Trabajo de Cusco; no pagues por postular."
+        },
+        {
+          "id": "gerencia-trabajo-cusco",
+          "title": "Gerencia Regional de Trabajo Cusco",
+          "description": "Orientación laboral, bolsa de trabajo y servicios del Centro de Empleo regional.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "",
+          "website": "https://www.gob.pe/regioncusco",
+          "hours": "",
+          "how_to_access": "Consulta atención del Centro de Empleo y lleva los documentos disponibles."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Asistencia legal",
+      "entries": [
+        {
+          "id": "alegra-defensa-publica",
+          "title": "ALEGRA y Defensa Pública",
+          "description": "Asesoría legal gratuita y defensa pública para personas que cumplen los requisitos.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "1884",
+          "website": "https://www.gob.pe/562-obtener-asesoria-legal-gratuita-defensa-publica",
+          "hours": "",
+          "how_to_access": "Llama al Fono ALEGRA 1884 o busca la sede de Defensa Pública en Cusco."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificación",
+      "entries": [
+        {
+          "id": "reniec-dni",
+          "title": "RENIEC — DNI",
+          "description": "Información sobre DNI, duplicados, gratuidad en campañas y oficinas de atención.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "080011040",
+          "website": "https://www.gob.pe/reniec",
+          "hours": "",
+          "how_to_access": "Pregunta por campañas gratuitas o apoyo para población vulnerable antes de pagar."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Consigna",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Seguridad y violencia doméstica",
+      "entries": [
+        {
+          "id": "linea-100",
+          "title": "Línea 100",
+          "description": "Orientación, consejería y derivación ante violencia familiar o sexual.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "100",
+          "website": "https://www.gob.pe/51970-red-de-servicios",
+          "hours": "24 horas",
+          "how_to_access": "Llama gratis. En peligro inmediato llama al 105."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": [
+        {
+          "id": "inabif",
+          "title": "INABIF — protección para población vulnerable",
+          "description": "Programas de protección para niñas, niños, adolescentes, personas mayores y otras personas en abandono o riesgo.",
+          "last_verified": "2026-12-01",
+          "address": "",
+          "phone": "1810",
+          "website": "https://www.gob.pe/inabif",
+          "hours": "",
+          "how_to_access": "Llama a la línea 1810 o consulta la oficina local para una evaluación."
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Apoyo para veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}
