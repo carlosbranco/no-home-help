@@ -1,0 +1,311 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es-PE",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "PE",
+    "country_name": "Peru",
+    "country_local_name": "Perú",
+    "country_slug": "peru",
+    "region_code": "20",
+    "region_name": "Piura",
+    "region_slug": "piura",
+    "city_name": "Piura",
+    "city_slug": "piura"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Piura - No Home Help",
+    "description": "Contactos verificados en Piura para albergue, comida, salud, prestaciones, empleo, documentos y derechos."
+  },
+  "page": {
+    "heading": "Piura — ayuda para personas sin hogar",
+    "last_verified": "2026-12-04",
+    "urgent": "Si hay peligro inmediato, lesión grave, violencia o incendio, usa los números de emergencia que aparecen abajo.",
+    "notice": "Las plazas, horarios y requisitos pueden cambiar. Llama antes cuando sea posible. Ninguna ficha garantiza cama, comida, prestación, tratamiento o empleo.",
+    "intro": "Si la primera opción está llena, pide otra puerta de entrada y la siguiente alternativa segura. Explica necesidades de salud, violencia, discapacidad, edad avanzada, menores o animales.",
+    "footer": "No Home Help es independiente de los servicios citados. Informa cualquier cambio mediante el enlace de corrección."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergencias y orientación inmediata",
+      "entries": [
+        {
+          "id": "policia-105",
+          "title": "Policía Nacional — 105",
+          "description": "Para delitos, violencia o peligro inmediato. Indica la ubicación y una referencia clara.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "105",
+          "website": "https://www.gob.pe/pnp",
+          "hours": "24 horas",
+          "how_to_access": ""
+        },
+        {
+          "id": "samu-106",
+          "title": "SAMU — 106",
+          "description": "Atención médica prehospitalaria donde el servicio está operativo. Si no conecta, pide ayuda a Serenazgo, Policía o al hospital público más cercano.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "106",
+          "website": "https://www.gob.pe/1013",
+          "hours": "24 horas",
+          "how_to_access": ""
+        },
+        {
+          "id": "bomberos-116",
+          "title": "Bomberos — 116",
+          "description": "Incendios, rescates y otras emergencias.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "116",
+          "website": "https://www.gob.pe/cuerpo-general-de-bomberos-voluntarios-del-peru",
+          "hours": "24 horas",
+          "how_to_access": ""
+        },
+        {
+          "id": "serenazgo-piura",
+          "title": "Serenazgo Piura",
+          "description": "Apoyo municipal ante riesgo en el espacio público. Para delito o violencia usa 105; para incendio 116.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "980 900 384",
+          "website": "https://www.gob.pe/institucion/munipiura/contacto-y-numeros-de-emergencias",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Albergue y atención de calle",
+      "entries": []
+    },
+    {
+      "id": "food",
+      "title": "Comida y ayuda alimentaria",
+      "entries": [
+        {
+          "id": "comedor-social-beneficencia-piura",
+          "title": "Comedor Social — Beneficencia de Piura",
+          "description": "Almuerzo gratuito para población vulnerable, sujeto a evaluación y capacidad. Confirma horario, registro y disponibilidad actual.",
+          "last_verified": "2026-12-04",
+          "address": "Calle Lima 878, Piura",
+          "phone": "073 328112",
+          "website": "https://sbpiura.gob.pe/",
+          "hours": "Atención institucional: lunes a viernes, 8:00–16:00",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Ayuda comunitaria y religiosa",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa y abrigo",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención de salud",
+      "entries": [
+        {
+          "id": "linea-113-salud",
+          "title": "Línea 113 Salud",
+          "description": "Orientación gratuita sobre salud, establecimientos, SIS y apoyo psicológico. Para emergencia médica intenta 106.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "113",
+          "website": "https://www.gob.pe/555-linea-113-salud-recibir-orientacion-e-informacion-en-salud",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "linea-113-opcion-5",
+          "title": "Línea 113, opción 5 — salud mental",
+          "description": "Orientación psicológica gratuita. En peligro inmediato llama al 105 o solicita ambulancia por 106.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "113 opción 5",
+          "website": "https://www.gob.pe/555-linea-113-salud-recibir-orientacion-e-informacion-en-salud",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Instalaciones públicas y centros de día",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y apoyo social",
+      "entries": [
+        {
+          "id": "sisfoh",
+          "title": "SISFOH — clasificación socioeconómica",
+          "description": "La Unidad Local de Empadronamiento municipal recibe solicitudes. El trámite no garantiza un programa; si no tienes domicilio estable, pide orientación antes de presentar datos.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "",
+          "website": "https://www.gob.pe/445-sistema-de-focalizacion-de-hogares-sisfoh-consultar-la-clasificacion-socioeconomica-de-mi-hogar",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "desarrollo-inclusion-social-piura",
+          "title": "Gerencia de Desarrollo e Inclusión Social",
+          "description": "Orientación sobre SISFOH, programas sociales y apoyo a población vulnerable. Explica si no tienes domicilio o documentos antes de iniciar un trámite.",
+          "last_verified": "2026-12-04",
+          "address": "Jr. Ayacucho 377, Centro Cívico, Piura",
+          "phone": "913 448 923",
+          "website": "https://www.gob.pe/institucion/munipiura/organizacion",
+          "hours": "Lunes a viernes, 8:00–15:00",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Empleo y formación",
+      "entries": [
+        {
+          "id": "centro-de-empleo-mtpe",
+          "title": "Centro de Empleo del MTPE",
+          "description": "Vacantes, certificado laboral y orientación gratuita. No pagues por una plaza ni entregues el DNI original.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "0800 16872",
+          "website": "https://www.empleosperu.gob.pe/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ayuda jurídica y derechos",
+      "entries": [
+        {
+          "id": "defensoria-del-pueblo",
+          "title": "Defensoría del Pueblo",
+          "description": "Orientación y quejas por vulneración de derechos o barreras en servicios públicos. La llamada es gratuita.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "0800 15170",
+          "website": "https://www.defensoria.gob.pe/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificación",
+      "entries": [
+        {
+          "id": "reniec",
+          "title": "RENIEC — DNI y registro civil",
+          "description": "Consulta oficinas, duplicados y trámites de identificación. Pide orientación social si no puedes pagar o careces de documentos base.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "",
+          "website": "https://www.gob.pe/reniec",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Guardar pertenencias",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Seguridad y violencia de género",
+      "entries": [
+        {
+          "id": "linea-100",
+          "title": "Línea 100 — violencia familiar y sexual",
+          "description": "Orientación, contención y derivación. En peligro inmediato llama al 105.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "100",
+          "website": "https://www.gob.pe/479-denunciar-violencia-familiar-y-sexual-linea-100",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Apoyo a veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": [
+        {
+          "id": "programa-complementacion-alimentaria-piura",
+          "title": "Programa de Complementación Alimentaria",
+          "description": "La Municipalidad administra comedores y otras modalidades del PCA. Pide a Desarrollo e Inclusión Social el comedor reconocido más cercano y sus requisitos.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "913 448 923",
+          "website": "https://www.gob.pe/11779-ministerio-de-desarrollo-e-inclusi-n-social-programa-de-complementaci-n-alimentaria-pca",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    }
+  ]
+}

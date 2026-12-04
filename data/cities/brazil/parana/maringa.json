@@ -1,0 +1,299 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "pt-BR",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "country_local_name": "Brasil",
+    "country_slug": "brazil",
+    "region_code": "18",
+    "region_name": "Paraná",
+    "region_slug": "parana",
+    "city_name": "Maringá",
+    "city_slug": "maringa"
+  },
+  "seo": {
+    "title": "Ajuda para pessoas sem moradia em Maringá - No Home Help",
+    "description": "Contatos verificados em Maringá para acolhimento, alimentação, saúde, benefícios, emprego, documentos e direitos."
+  },
+  "page": {
+    "heading": "Maringá — ajuda para pessoas sem moradia",
+    "last_verified": "2026-12-04",
+    "urgent": "Em perigo imediato, lesão grave, violência ou incêndio, use os números de emergência abaixo.",
+    "notice": "Vagas, horários e critérios podem mudar. Ligue antes quando possível. Nenhuma ficha garante cama, refeição, benefício, tratamento ou emprego.",
+    "intro": "Se a primeira opção estiver lotada, peça outra porta de entrada e a próxima alternativa segura. Informe problemas de saúde, violência, deficiência, idade avançada, crianças ou animais.",
+    "footer": "No Home Help é independente das entidades listadas. Informe qualquer alteração pelo link de correção."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergência e orientação imediata",
+      "entries": [
+        {
+          "id": "samu-192",
+          "title": "SAMU — emergência médica",
+          "description": "Ligue em caso de inconsciência, falta de ar, dor forte no peito, convulsão, sangramento grave, overdose ou outra urgência médica.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "192",
+          "website": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192",
+          "hours": "24 horas",
+          "how_to_access": ""
+        },
+        {
+          "id": "policia-e-bombeiros",
+          "title": "Polícia Militar e Bombeiros",
+          "description": "Polícia Militar: 190. Bombeiros: 193. Use para violência, crime em andamento, incêndio, resgate ou perigo físico imediato.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "190 / 193",
+          "website": "https://www.gov.br/pt-br/servicos/acionar-emergencia-policial",
+          "hours": "24 horas",
+          "how_to_access": ""
+        },
+        {
+          "id": "abordagem-social-maringa",
+          "title": "Serviço Especializado em Abordagem Social",
+          "description": "Equipe municipal de rua. Solicite atendimento pelo canal da Prefeitura e informe localização, condição de saúde e riscos; a abordagem não garante vaga imediata.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "",
+          "website": "https://sapl.cmm.pr.gov.br/media/sapl/public/documentoacessorio/2023/27442/req_8-2023.pdf",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Acolhimento e atendimento de rua",
+      "entries": [
+        {
+          "id": "centro-pop-maringa",
+          "title": "Centro POP Maringá",
+          "description": "Atendimento especializado para pessoas em situação de rua, com orientação e encaminhamento à rede de acolhimento.",
+          "last_verified": "2026-12-04",
+          "address": "Rua Tenente Afonso Pinheiro Camargo 321, Vila Progresso, Maringá",
+          "phone": "(44) 3127-6721",
+          "website": "https://sapl.cmm.pr.gov.br/media/sapl/public/documentoacessorio/2023/27442/req_8-2023.pdf",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "acolhimento-institucional-maringa",
+          "title": "Acolhimento institucional — encaminhamento",
+          "description": "A rede municipal oferece acolhimento mediante avaliação e disponibilidade. Comece pelo Centro POP ou Abordagem Social e peça outra opção se estiver lotado.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "(44) 3127-6721",
+          "website": "https://sapl.cmm.pr.gov.br/media/sapl/public/documentoacessorio/2023/27442/req_8-2023.pdf",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Alimentação",
+      "entries": []
+    },
+    {
+      "id": "community",
+      "title": "Ajuda comunitária e religiosa",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Banho, lavanderia e higiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Roupas e agasalhos",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atendimento de saúde",
+      "entries": [
+        {
+          "id": "disque-saude-136",
+          "title": "Disque Saúde — 136",
+          "description": "Orientação sobre o SUS, unidades e programas de saúde. Uma emergência médica deve ser encaminhada ao SAMU pelo 192.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "136",
+          "website": "https://www.gov.br/saude/pt-br/canais-de-atendimento/ouvsus",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Saúde mental e dependência",
+      "entries": [
+        {
+          "id": "cvv-188",
+          "title": "CVV — apoio emocional",
+          "description": "Escuta sigilosa e gratuita para sofrimento emocional e prevenção do suicídio. Em risco imediato, ligue 192 ou 190.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "188",
+          "website": "https://cvv.org.br/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Equipamentos públicos e centros de dia",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Telefone, carregamento e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Benefícios e assistência social",
+      "entries": [
+        {
+          "id": "cadastro-unico",
+          "title": "Cadastro Único",
+          "description": "Cadastro usado por programas sociais. Pessoas em situação de rua têm procedimentos específicos; procure CRAS, Centro POP ou posto municipal. O cadastro não garante benefício automático.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "",
+          "website": "https://www.gov.br/mds/pt-br/acoes-e-programas/cadastro-unico/Cadastro-unico",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Emprego e qualificação",
+      "entries": [
+        {
+          "id": "sine-e-emprega-brasil",
+          "title": "SINE e Emprega Brasil",
+          "description": "Vagas, orientação e intermediação de emprego gratuitas. Não pague por promessa de vaga e confirme empregador, salário, endereço e horário.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "",
+          "website": "https://www.gov.br/trabalho-e-emprego/pt-br/servicos/trabalhador/buscar-emprego-no-sine",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ajuda jurídica e direitos",
+      "entries": [
+        {
+          "id": "defensoria-publica",
+          "title": "Defensoria Pública",
+          "description": "Assistência jurídica gratuita para quem não pode pagar advogado. Procure a Defensoria do estado e explique se está sem documentos ou endereço.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "",
+          "website": "https://www.anadep.org.br/wtk/pagina/defensorias_nacionais",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificação",
+      "entries": [
+        {
+          "id": "carteira-de-identidade-nacional",
+          "title": "Carteira de Identidade Nacional",
+          "description": "Informações oficiais sobre emissão da identidade. Centro POP, CRAS e Defensoria podem ajudar a reunir certidões e encaminhar pedidos.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "",
+          "website": "https://www.gov.br/pt-br/servicos/obter-carteira-de-identidade-nacional",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Endereço para correspondência",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Guarda de pertences",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Segurança e violência contra a mulher",
+      "entries": [
+        {
+          "id": "disque-100",
+          "title": "Disque 100 — direitos humanos",
+          "description": "Denuncie violência, discriminação, retirada de pertences ou outras violações. Para perigo imediato, use 190 ou 192.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "100",
+          "website": "https://www.gov.br/mdh/pt-br/ondh/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        },
+        {
+          "id": "ligue-180",
+          "title": "Ligue 180 — violência contra a mulher",
+          "description": "Orientação nacional e encaminhamento para a rede de proteção. Em perigo imediato, ligue 190.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "180",
+          "website": "https://www.gov.br/mulheres/pt-br/ligue180",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoio especializado",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Apoio a veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ajuda com animais",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Outros recursos úteis",
+      "entries": []
+    }
+  ]
+}

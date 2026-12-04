@@ -1,0 +1,288 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es-MX",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "country_local_name": "México",
+    "country_slug": "mexico",
+    "region_code": "28",
+    "region_name": "Tamaulipas",
+    "region_slug": "tamaulipas",
+    "city_name": "Matamoros",
+    "city_slug": "matamoros"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Matamoros - No Home Help",
+    "description": "Contactos verificados en Matamoros para albergue, comida, salud, prestaciones, empleo, documentos y derechos."
+  },
+  "page": {
+    "heading": "Matamoros — ayuda para personas sin hogar",
+    "last_verified": "2026-12-04",
+    "urgent": "Si hay peligro inmediato, lesión grave, violencia o incendio, usa los números de emergencia que aparecen abajo.",
+    "notice": "Las plazas, horarios y requisitos pueden cambiar. Llama antes cuando sea posible. Ninguna ficha garantiza cama, comida, prestación, tratamiento o empleo.",
+    "intro": "Si la primera opción está llena, pide otra puerta de entrada y la siguiente alternativa segura. Explica necesidades de salud, violencia, discapacidad, edad avanzada, menores o animales.",
+    "footer": "No Home Help es independiente de los servicios citados. Informa cualquier cambio mediante el enlace de corrección."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergencias y orientación inmediata",
+      "entries": [
+        {
+          "id": "emergencias-911",
+          "title": "911 — emergencias",
+          "description": "Llama por una urgencia médica, violencia, incendio, accidente o peligro inmediato. Da primero la ubicación exacta y un punto de referencia.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "911",
+          "website": "https://www.gob.mx/911",
+          "hours": "24 horas",
+          "how_to_access": "La llamada es gratuita."
+        },
+        {
+          "id": "proteccion-civil-matamoros",
+          "title": "Protección Civil — personas expuestas",
+          "description": "Reporta una persona en riesgo por frío u otra emergencia. Las brigadas pueden valorar y ofrecer traslado cuando el albergue temporal está activado.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "868 812 0003",
+          "website": "https://matamoros.gob.mx/gobierno-de-matamoros-implementa-operativo/",
+          "hours": "Durante operativos; 911 para emergencia inmediata",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Albergue y atención de calle",
+      "entries": [
+        {
+          "id": "alberca-chavez-temporal",
+          "title": "Alberca Chávez — albergue temporal",
+          "description": "Refugio activado durante episodios de frío, con espacio para dormir, alimentos, bebidas calientes y valoración básica. No es un albergue permanente: confirma que esté abierto.",
+          "last_verified": "2026-12-04",
+          "address": "Centro Deportivo Ing. Eduardo Chávez, Matamoros",
+          "phone": "868 812 0003",
+          "website": "https://matamoros.gob.mx/acciones-de-atencion-por-temporada-invernal/",
+          "hours": "",
+          "how_to_access": "Llama antes para confirmar apertura y traslado."
+        },
+        {
+          "id": "casa-del-migrante-san-juan-diego",
+          "title": "Casa del Migrante San Juan Diego y San Francisco",
+          "description": "Alojamiento y orientación para personas migrantes, sujeto a perfil y cupo. Confirma por teléfono antes de desplazarte.",
+          "last_verified": "2026-12-04",
+          "address": "Matamoros, Tamaulipas",
+          "phone": "868 822 4689",
+          "website": "https://help.unhcr.org/mexico/wp-content/uploads/sites/22/2025/09/2025_Ficha-MATAMOROS_Septiembre2025.pdf",
+          "hours": "Lunes a viernes, 8:00–18:00",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Comida y ayuda alimentaria",
+      "entries": []
+    },
+    {
+      "id": "community",
+      "title": "Ayuda comunitaria y religiosa",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa y abrigo",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención de salud",
+      "entries": [
+        {
+          "id": "imss-bienestar",
+          "title": "IMSS-Bienestar — atención pública de salud",
+          "description": "Orienta y presta atención en unidades públicas a personas sin seguridad social. Una urgencia se atiende primero; para localizar una unidad pide orientación telefónica o consulta el directorio oficial.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "800 298 1150",
+          "website": "https://www.imssbienestar.gob.mx/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "linea-de-la-vida",
+          "title": "Línea de la Vida",
+          "description": "Orientación gratuita y confidencial para crisis emocional, riesgo suicida y consumo de alcohol u otras drogas. Si el peligro es inmediato o hay sobredosis, llama al 911.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "800 911 2000",
+          "website": "https://www.gob.mx/conasama/articulos/linea-de-la-vida-800-911-2000",
+          "hours": "24 horas, todos los días",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Instalaciones públicas y centros de día",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y apoyo social",
+      "entries": [
+        {
+          "id": "programas-para-el-bienestar",
+          "title": "Programas para el Bienestar",
+          "description": "Portal oficial para consultar apoyos sociales y reglas vigentes. Registrarse o pedir información no garantiza un pago inmediato; no pagues a intermediarios.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "",
+          "website": "https://programasparaelbienestar.gob.mx/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Empleo y formación",
+      "entries": [
+        {
+          "id": "servicio-nacional-de-empleo",
+          "title": "Servicio Nacional de Empleo",
+          "description": "Orientación laboral, vinculación con vacantes y centros de empleo. El servicio es gratuito: nunca pagues por una vacante ni entregues documentos originales.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "800 841 2020",
+          "website": "https://www.gob.mx/stps/es/acciones-y-programas/servicio-nacional-de-empleo-99031",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ayuda jurídica y derechos",
+      "entries": [
+        {
+          "id": "instituto-federal-de-defensoria-publica",
+          "title": "Instituto Federal de Defensoría Pública",
+          "description": "Asesoría y representación jurídica federal gratuita. Explica si no tienes identificación, domicilio o dinero para un abogado.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "800 224 2426",
+          "website": "https://www.ifdp.cjf.gob.mx/",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "comision-nacional-derechos-humanos",
+          "title": "Comisión Nacional de los Derechos Humanos",
+          "description": "Recibe orientación y quejas por posibles violaciones de derechos humanos. En peligro inmediato usa primero el 911.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "800 715 2000",
+          "website": "https://www.cndh.org.mx/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificación",
+      "entries": [
+        {
+          "id": "consulta-curp",
+          "title": "CURP — consulta e impresión",
+          "description": "Consulta e imprime gratuitamente la CURP. Si tus datos son incorrectos o no puedes completar el trámite, pide apoyo en Registro Civil o en el DIF.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "",
+          "website": "https://www.gob.mx/curp/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Guardar pertenencias",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Seguridad y violencia de género",
+      "entries": []
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": [
+        {
+          "id": "acnur-mexico",
+          "title": "ACNUR México — personas refugiadas y migrantes",
+          "description": "Información sobre asilo, protección y organizaciones de ayuda. Los teléfonos y WhatsApp oficiales atienden dudas sin cobrar.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "800 226 8769",
+          "website": "https://help.unhcr.org/mexico/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Apoyo a veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}

@@ -1,0 +1,300 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es-CO",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "CO",
+    "country_name": "Colombia",
+    "country_local_name": "Colombia",
+    "country_slug": "colombia",
+    "region_code": "28",
+    "region_name": "Tolima Department",
+    "region_slug": "tolima-department",
+    "city_name": "Ibagué",
+    "city_slug": "ibague"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Ibagué - No Home Help",
+    "description": "Contactos verificados en Ibagué para albergue, comida, salud, prestaciones, empleo, documentos y derechos."
+  },
+  "page": {
+    "heading": "Ibagué — ayuda para personas sin hogar",
+    "last_verified": "2026-12-04",
+    "urgent": "Si hay peligro inmediato, lesión grave, violencia o incendio, usa los números de emergencia que aparecen abajo.",
+    "notice": "Las plazas, horarios y requisitos pueden cambiar. Llama antes cuando sea posible. Ninguna ficha garantiza cama, comida, prestación, tratamiento o empleo.",
+    "intro": "Si la primera opción está llena, pide otra puerta de entrada y la siguiente alternativa segura. Explica necesidades de salud, violencia, discapacidad, edad avanzada, menores o animales.",
+    "footer": "No Home Help es independiente de los servicios citados. Informa cualquier cambio mediante el enlace de corrección."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergencias y orientación inmediata",
+      "entries": [
+        {
+          "id": "emergencias-123",
+          "title": "123 — línea de emergencias",
+          "description": "Llama ante peligro inmediato, violencia, lesión grave, incendio o emergencia médica. Indica primero la ubicación exacta.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "123",
+          "website": "https://www.policia.gov.co/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Albergue y atención de calle",
+      "entries": [
+        {
+          "id": "hogar-de-paso-habitante-de-calle",
+          "title": "Hogar de paso para habitante de calle",
+          "description": "Recurso incluido en el directorio municipal. La información de dirección es histórica: llama a la Alcaldía para confirmar operador, acceso y cupo actual antes de ir.",
+          "last_verified": "2026-12-04",
+          "address": "Avenida Primera 27-98, Ibagué",
+          "phone": "",
+          "website": "https://www.ibague.gov.co/portal/seccion/noticias/index.php?idnt=4220",
+          "hours": "",
+          "how_to_access": "Confirma primero con la Secretaría de Familia y Desarrollo Social."
+        },
+        {
+          "id": "hogar-de-paso-mujer",
+          "title": "Hogar de paso para mujer habitante de calle",
+          "description": "Opción específica para mujeres incluida en el directorio municipal. Confirma que siga operativa y cómo se hace la derivación.",
+          "last_verified": "2026-12-04",
+          "address": "Carrera 4B 38-14B, barrio Magisterio, Ibagué",
+          "phone": "",
+          "website": "https://www.ibague.gov.co/portal/seccion/noticias/index.php?idnt=4220",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Comida y ayuda alimentaria",
+      "entries": [
+        {
+          "id": "aguapanelazo-ibague",
+          "title": "Aguapanelazo Ibagué",
+          "description": "Organización comunitaria citada por la Alcaldía entre las opciones de apoyo. Confirma por teléfono o mediante la Alcaldía si hay entrega de comida ese día.",
+          "last_verified": "2026-12-04",
+          "address": "Calle 9 #1-32, Ibagué",
+          "phone": "",
+          "website": "https://www.ibague.gov.co/portal/seccion/noticias/index.php?idnt=4220",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Ayuda comunitaria y religiosa",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa y abrigo",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención de salud",
+      "entries": [
+        {
+          "id": "linea-nacional-salud-192",
+          "title": "Línea nacional de salud — 192",
+          "description": "Información y orientación del sector salud. Para una emergencia grave usa el 123 y pide ambulancia.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "192",
+          "website": "https://www.minsalud.gov.co/atencion/Paginas/canales-de-atencion.aspx",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "linea-nacional-106",
+          "title": "Línea 106 — orientación en salud mental",
+          "description": "Orientación telefónica en salud mental. Si la línea no conecta en tu territorio, llama al 192 o al 123 en una crisis inmediata.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "106",
+          "website": "https://www.minsalud.gov.co/salud/publica/SMental/Paginas/linea-106.aspx",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "linea-naranja-ibague",
+          "title": "Línea Naranja “Yo te escucho”",
+          "description": "Apoyo telefónico local para crisis emocionales. En peligro inmediato llama al 123.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "317 701 2061",
+          "website": "https://ibague.gov.co/portal/noticias/22251-alcaldia-de-ibague-ofrece-apoyo-vital-a-traves-de-la-linea-yo-te-escucho-para-at",
+          "hours": "24 horas, todos los días",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Instalaciones públicas y centros de día",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y apoyo social",
+      "entries": [
+        {
+          "id": "sisben",
+          "title": "Sisbén — encuesta y actualización",
+          "description": "Consulta la oficina municipal para encuesta o actualización. El trámite es gratuito y la clasificación no entrega dinero por sí sola. Si vives en la calle, pide la ruta específica y no inventes una dirección.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "",
+          "website": "https://www.sisben.gov.co/",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "prosperidad-social",
+          "title": "Prosperidad Social",
+          "description": "Información oficial sobre programas y pagos. Desconfía de quien cobre por inscripción, “puntaje” o cupo.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "",
+          "website": "https://prosperidadsocial.gov.co/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Empleo y formación",
+      "entries": [
+        {
+          "id": "servicio-publico-de-empleo",
+          "title": "Servicio Público de Empleo",
+          "description": "Buscador oficial de centros de empleo, vacantes y orientación laboral gratuita. No pagues por una vacante.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "",
+          "website": "https://www.serviciodeempleo.gov.co/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ayuda jurídica y derechos",
+      "entries": [
+        {
+          "id": "defensoria-del-pueblo",
+          "title": "Defensoría del Pueblo",
+          "description": "Orientación y protección de derechos. Pide la regional de tu departamento y explica si careces de documentos o domicilio.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "01 8000 914 814",
+          "website": "https://www.defensoria.gov.co/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificación",
+      "entries": [
+        {
+          "id": "registraduria-identificacion",
+          "title": "Registraduría — identificación",
+          "description": "Información sobre cédula y registro civil. Pregunta por exención o apoyo si no puedes pagar duplicados.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "",
+          "website": "https://www.registraduria.gov.co/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Guardar pertenencias",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Seguridad y violencia de género",
+      "entries": [
+        {
+          "id": "linea-155",
+          "title": "Línea 155 — violencia contra las mujeres",
+          "description": "Orientación nacional para mujeres víctimas de violencia. En peligro inmediato llama al 123.",
+          "last_verified": "2026-12-04",
+          "address": "",
+          "phone": "155",
+          "website": "https://www.policia.gov.co/noticia/policia-nacional-da-conocer-ruta-proteccion-para-mujeres-victimas-violencia-intrafamiliar",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Apoyo a veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}
