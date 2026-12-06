@@ -1,0 +1,311 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es-CL",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "CL",
+    "country_name": "Chile",
+    "country_local_name": "Chile",
+    "country_slug": "chile",
+    "region_code": "03",
+    "region_name": "Antofagasta",
+    "region_slug": "antofagasta",
+    "city_name": "Antofagasta",
+    "city_slug": "antofagasta"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Antofagasta - No Home Help",
+    "description": "Contactos verificados en Antofagasta para albergue, comida, salud, prestaciones, empleo, documentos y derechos."
+  },
+  "page": {
+    "heading": "Antofagasta — ayuda para personas sin hogar",
+    "last_verified": "2026-12-06",
+    "urgent": "Si hay peligro inmediato, lesión grave, violencia o incendio, usa los números de emergencia que aparecen abajo.",
+    "notice": "Las plazas, horarios y requisitos pueden cambiar. Llama antes cuando sea posible. Ninguna ficha garantiza cama, comida, prestación, tratamiento o empleo.",
+    "intro": "Si la primera opción está llena, pide otra puerta de entrada y la siguiente alternativa segura. Explica necesidades de salud, violencia, discapacidad, edad avanzada, menores o animales.",
+    "footer": "No Home Help es independiente de los servicios citados. Informa cualquier cambio mediante el enlace de corrección."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergencias y orientación inmediata",
+      "entries": [
+        {
+          "id": "samu-131",
+          "title": "SAMU — urgencia médica",
+          "description": "Ambulancia para una urgencia médica grave o riesgo vital.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "131",
+          "website": "https://www.samu.cl/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        },
+        {
+          "id": "bomberos-carabineros",
+          "title": "Bomberos y Carabineros",
+          "description": "Bomberos atiende incendios y rescates; Carabineros responde a delitos o peligro inmediato.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "132 / 133",
+          "website": "https://www.chileatiende.gob.cl/fichas/139663/1/pdf",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Albergue y atención de calle",
+      "entries": [
+        {
+          "id": "albergue-protege-covadonga",
+          "title": "Albergue Protege — Covadonga",
+          "description": "Alojamiento temporal y cuidados básicos. El directorio oficial publica 20 plazas; confirma operación y cupo porque los dispositivos pueden ser estacionales.",
+          "last_verified": "2026-12-06",
+          "address": "Covadonga 961, Antofagasta",
+          "phone": "",
+          "website": "https://codigoazul.ministeriodesarrollosocial.gob.cl/albergues",
+          "hours": "24 horas durante su período operativo",
+          "how_to_access": "Consulta el directorio y Fono Calle antes de ir."
+        },
+        {
+          "id": "fono-calle-antofagasta",
+          "title": "Fono Calle y listado oficial de albergues",
+          "description": "Orientación del Ministerio para albergues, centros temporales y rutas sociales vigentes en Antofagasta. No garantiza plaza.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "800 104 777",
+          "website": "https://www.midesof.gob.cl/personas-en-situacion-de-calle/",
+          "hours": "",
+          "how_to_access": "Llama, elige la opción Calle y pregunta por el recurso abierto hoy y la forma de ingreso."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Comida y ayuda alimentaria",
+      "entries": [
+        {
+          "id": "caritas-chile",
+          "title": "Cáritas Chile — red local",
+          "description": "Orientación hacia parroquias y programas diocesanos. Confirma por teléfono o en la diócesis qué alimentos o ayuda material están disponibles.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "",
+          "website": "https://caritaschile.org/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Ayuda comunitaria y religiosa",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa y abrigo",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención de salud",
+      "entries": [
+        {
+          "id": "salud-responde",
+          "title": "Salud Responde",
+          "description": "Orientación sanitaria, información de la red pública y apoyo para decidir dónde consultar. Usa el 131 en una urgencia vital.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "600 360 7777",
+          "website": "https://saludresponde.minsal.cl/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "fono-senda",
+          "title": "SENDA — alcohol y otras drogas",
+          "description": "Orientación confidencial sobre consumo de alcohol y otras drogas y acceso a tratamiento.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "1412",
+          "website": "https://www.senda.gob.cl/orientacion/",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "linea-4141",
+          "title": "Línea *4141 — prevención del suicidio",
+          "description": "Atención telefónica para crisis de salud mental asociada al suicidio. Si hay peligro inmediato, llama al 131 o 133.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "*4141",
+          "website": "https://www.minsal.cl/saludablemente/linea-prevencion-del-suicidio/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Instalaciones públicas y centros de día",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y apoyo social",
+      "entries": [
+        {
+          "id": "registro-social-hogares",
+          "title": "Registro Social de Hogares",
+          "description": "Registro oficial usado para prestaciones; contempla un anexo para personas en situación de calle. Solicita ingreso o actualización en el municipio.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "",
+          "website": "https://www.registrosocial.gob.cl/",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "chileatiende",
+          "title": "ChileAtiende — prestaciones del Estado",
+          "description": "Información oficial sobre bonos, pensiones, documentos y trámites públicos. No pagues a terceros por un trámite estatal gratuito.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "101",
+          "website": "https://www.chileatiende.gob.cl/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Empleo y formación",
+      "entries": [
+        {
+          "id": "sence",
+          "title": "SENCE — capacitación y empleo",
+          "description": "Información sobre cursos, subsidios y programas de capacitación laboral. Consulta también la OMIL de la comuna.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "600 712 0028",
+          "website": "https://sence.gob.cl/personas",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ayuda jurídica y derechos",
+      "entries": [
+        {
+          "id": "cajta",
+          "title": "Corporación de Asistencia Judicial de Tarapacá y Antofagasta",
+          "description": "Orientación jurídica gratuita y eventual patrocinio para quienes cumplen los requisitos.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "",
+          "website": "https://www.cajta.cl/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificación",
+      "entries": [
+        {
+          "id": "registro-civil",
+          "title": "Registro Civil — cédula de identidad",
+          "description": "Información sobre obtención, renovación y bloqueo de la cédula. Pide orientación social si no puedes pagar o te faltan antecedentes.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "600 370 2000",
+          "website": "https://www.registrocivil.cl/principal/servicios-en-linea",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Guardar pertenencias",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Seguridad y violencia de género",
+      "entries": [
+        {
+          "id": "1455-violencia-genero",
+          "title": "1455 — orientación en violencias de género",
+          "description": "Orientación para mujeres que viven o han vivido violencia. En peligro inmediato llama al 133.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "1455",
+          "website": "https://www.sernameg.gob.cl/?page_id=26815",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Apoyo a veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}

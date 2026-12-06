@@ -1,0 +1,301 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es-PY",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "PY",
+    "country_name": "Paraguay",
+    "country_local_name": "Paraguay",
+    "country_slug": "paraguay",
+    "region_code": "01",
+    "region_name": "Alto Paraná Department",
+    "region_slug": "alto-parana-department",
+    "city_name": "Ciudad del Este",
+    "city_slug": "ciudad-del-este"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Ciudad del Este - No Home Help",
+    "description": "Contactos verificados en Ciudad del Este para albergue, comida, salud, prestaciones, empleo, documentos y derechos."
+  },
+  "page": {
+    "heading": "Ciudad del Este — ayuda para personas sin hogar",
+    "last_verified": "2026-12-06",
+    "urgent": "Si hay peligro inmediato, lesión grave, violencia o incendio, usa los números de emergencia que aparecen abajo.",
+    "notice": "Las plazas, horarios y requisitos pueden cambiar. Llama antes cuando sea posible. Ninguna ficha garantiza cama, comida, prestación, tratamiento o empleo.",
+    "intro": "Si la primera opción está llena, pide otra puerta de entrada y la siguiente alternativa segura. Explica necesidades de salud, violencia, discapacidad, edad avanzada, menores o animales.",
+    "footer": "No Home Help es independiente de los servicios citados. Informa cualquier cambio mediante el enlace de corrección."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergencias y orientación inmediata",
+      "entries": [
+        {
+          "id": "policia-911",
+          "title": "Policía Nacional — 911",
+          "description": "Llama ante peligro inmediato, violencia, incendio o delito en curso. Indica primero la ubicación exacta.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "911",
+          "website": "https://www.policianacional.gov.py/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        },
+        {
+          "id": "seme-141",
+          "title": "SEME — emergencia médica",
+          "description": "Servicio de emergencias médicas extrahospitalarias. Describe la ubicación, síntomas y riesgos.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "141",
+          "website": "https://www.mspbs.gov.py/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Albergue y atención de calle",
+      "entries": [
+        {
+          "id": "albergue-municipal-cde",
+          "title": "Albergue temporal municipal",
+          "description": "Refugio con camas, alimentación, abrigo e higiene que se activa durante frío intenso. No debe suponerse abierto todo el año.",
+          "last_verified": "2026-12-06",
+          "address": "Escuela Municipal de Oficios, frente a la Terminal, barrio Obrero, Ciudad del Este",
+          "phone": "0986 937 891",
+          "website": "https://mcde.gov.py/post/municipalidad-de-ciudad-del-este-brinda-refugio-a-personas-en-situacion-de-calle-ante-el-crudo-frio",
+          "hours": "",
+          "how_to_access": "Llama para confirmar activación, cupo y traslado."
+        },
+        {
+          "id": "hogar-cristo-rey",
+          "title": "Hogar Cristo Rey — derivación de larga estancia",
+          "description": "Recurso en Caaguazú al que el operativo municipal puede derivar voluntariamente para alojamiento estable, alimentación y acompañamiento. No es ingreso directo.",
+          "last_verified": "2026-12-06",
+          "address": "Departamento de Caaguazú; traslado desde Ciudad del Este mediante evaluación",
+          "phone": "0986 937 891",
+          "website": "https://www.abc.com.py/este/2026/06/17/conoce-a-alguien-durmiendo-en-la-calle-este-es-el-numero-para-pedir-asistencia-en-ciudad-del-este/",
+          "hours": "",
+          "how_to_access": "Pide evaluación al equipo del albergue municipal; no viajes sin derivación confirmada."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Comida y ayuda alimentaria",
+      "entries": [
+        {
+          "id": "caritas-paraguay",
+          "title": "Pastoral Social / Cáritas Paraguay",
+          "description": "La red diocesana ofrece apoyos que cambian según la sede y las donaciones. Confirma comida, ropa o derivación antes de ir.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "",
+          "website": "https://www.pastoralsocial.org.py/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Ayuda comunitaria y religiosa",
+      "entries": [
+        {
+          "id": "cruz-roja-paraguaya",
+          "title": "Cruz Roja Paraguaya",
+          "description": "Orientación humanitaria, salud comunitaria y respuesta ante emergencias. Consulta la filial de Alto Paraná y los servicios disponibles.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "",
+          "website": "https://www.cruzroja.org.py/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa y abrigo",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención de salud",
+      "entries": [
+        {
+          "id": "ministerio-salud",
+          "title": "Ministerio de Salud Pública",
+          "description": "Información sobre hospitales, centros de salud y programas públicos. En una emergencia médica llama al 141.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mspbs.gov.py/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "salud-mental-mspbs",
+          "title": "Red de Salud Mental",
+          "description": "Consulta la red pública de salud mental y adicciones. Si existe peligro inmediato, llama al 141 o 911.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mspbs.gov.py/dependencias/portal/adjunto/0f4a1d-DirectoriodeSaludMental.pdf",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Instalaciones públicas y centros de día",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y apoyo social",
+      "entries": [
+        {
+          "id": "ministerio-desarrollo-social",
+          "title": "Ministerio de Desarrollo Social",
+          "description": "Información y acceso a programas sociales nacionales. La admisión depende de requisitos y disponibilidad.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mds.gov.py/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Empleo y formación",
+      "entries": [
+        {
+          "id": "mtess-empleo",
+          "title": "Ministerio de Trabajo, Empleo y Seguridad Social",
+          "description": "Servicios públicos de empleo, orientación, capacitación y vacantes. No pagues por promesas de trabajo.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mtess.gov.py/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ayuda jurídica y derechos",
+      "entries": [
+        {
+          "id": "defensa-publica",
+          "title": "Ministerio de la Defensa Pública",
+          "description": "Defensa y asistencia jurídica pública dentro de sus competencias y requisitos.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mdp.gov.py/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificación",
+      "entries": [
+        {
+          "id": "identificaciones",
+          "title": "Departamento de Identificaciones",
+          "description": "Información para obtener o reponer la cédula de identidad. Pide orientación social si careces de documentos de respaldo.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "",
+          "website": "https://www.policianacional.gov.py/identificaciones/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Guardar pertenencias",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Seguridad y violencia de género",
+      "entries": [
+        {
+          "id": "sos-mujer-137",
+          "title": "SOS Mujer — 137",
+          "description": "Orientación y contención para mujeres en situación de violencia. En peligro inmediato llama al 911.",
+          "last_verified": "2026-12-06",
+          "address": "",
+          "phone": "137",
+          "website": "https://mujer.gov.py/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Apoyo a veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}
