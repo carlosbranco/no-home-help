@@ -1,0 +1,302 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es-MX",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "country_local_name": "México",
+    "country_slug": "mexico",
+    "region_code": "28",
+    "region_name": "Tamaulipas",
+    "region_slug": "tamaulipas",
+    "city_name": "Nuevo Laredo",
+    "city_slug": "nuevo-laredo"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Nuevo Laredo - No Home Help",
+    "description": "Contactos verificados en Nuevo Laredo para albergue, comida, salud, prestaciones, empleo, documentos y derechos."
+  },
+  "page": {
+    "heading": "Nuevo Laredo — ayuda para personas sin hogar",
+    "last_verified": "2026-12-07",
+    "urgent": "Si hay peligro inmediato, lesión grave, violencia o incendio, usa los números de emergencia que aparecen abajo.",
+    "notice": "Las plazas, horarios y requisitos pueden cambiar. Llama antes cuando sea posible. Ninguna ficha garantiza cama, comida, prestación, tratamiento o empleo.",
+    "intro": "Si la primera opción está llena, pide otra puerta de entrada y la siguiente alternativa segura. Explica necesidades de salud, violencia, discapacidad, edad avanzada, menores o animales.",
+    "footer": "No Home Help es independiente de los servicios citados. Informa cualquier cambio mediante el enlace de corrección."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergencias y orientación inmediata",
+      "entries": [
+        {
+          "id": "emergencias-911",
+          "title": "911 — emergencias",
+          "description": "Llama por una urgencia médica, violencia, incendio, accidente o peligro inmediato. Da primero la ubicación exacta y un punto de referencia.",
+          "last_verified": "2026-12-07",
+          "address": "",
+          "phone": "911",
+          "website": "https://www.gob.mx/911",
+          "hours": "24 horas",
+          "how_to_access": "La llamada es gratuita."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Albergue y atención de calle",
+      "entries": [
+        {
+          "id": "casa-migrante-nazareth",
+          "title": "Casa del Migrante Nazareth",
+          "description": "Alojamiento, apoyo psicosocial y orientación para personas migrantes. Sujeto a perfil, normas y cupo; no garantiza admisión por llegada directa.",
+          "last_verified": "2026-12-07",
+          "address": "Francisco I. Madero 350, colonia Viveros, Nuevo Laredo",
+          "phone": "",
+          "website": "https://www.simn-global.org/centros-scalabrinianos/centro/casa-del-migrante-nazareth/",
+          "hours": "",
+          "how_to_access": "Contacta la casa o el Instituto Tamaulipeco para confirmar ingreso."
+        },
+        {
+          "id": "albergue-municipal",
+          "title": "Albergue municipal de Nuevo Laredo",
+          "description": "Refugio de la red municipal citado en el directorio de servicios para movilidad humana. Operación y acceso pueden cambiar; confirma antes de ir.",
+          "last_verified": "2026-12-07",
+          "address": "",
+          "phone": "",
+          "website": "https://mexico.iom.int/sites/g/files/tmzbdl1686/files/documents/2024-10/ficha-nuevo-laredo-sept-2024.pdf",
+          "hours": "",
+          "how_to_access": "Pregunta al Instituto Tamaulipeco para los Migrantes o al DIF por dirección, requisitos y plaza del día."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Comida y ayuda alimentaria",
+      "entries": [
+        {
+          "id": "bancos-alimentos-mexico",
+          "title": "Red de Bancos de Alimentos de México",
+          "description": "Directorio nacional de bancos de alimentos. La entrega, requisitos y cobertura dependen de cada sede; confirma antes de desplazarte.",
+          "last_verified": "2026-12-07",
+          "address": "",
+          "phone": "",
+          "website": "https://bamx.org.mx/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Ayuda comunitaria y religiosa",
+      "entries": [
+        {
+          "id": "caritas-mexicana",
+          "title": "Cáritas Mexicana — red local",
+          "description": "Busca la Cáritas diocesana o parroquia más cercana y pregunta por comida, ropa, medicamentos o canalización disponibles ese día.",
+          "last_verified": "2026-12-07",
+          "address": "",
+          "phone": "",
+          "website": "https://caritasmexicana.org/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa y abrigo",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención de salud",
+      "entries": [
+        {
+          "id": "imss-bienestar",
+          "title": "IMSS-Bienestar — atención pública de salud",
+          "description": "Orienta y presta atención en unidades públicas a personas sin seguridad social. En una emergencia grave llama primero al 911.",
+          "last_verified": "2026-12-07",
+          "address": "",
+          "phone": "800 298 1150",
+          "website": "https://www.imssbienestar.gob.mx/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "linea-de-la-vida",
+          "title": "Línea de la Vida",
+          "description": "Orientación gratuita y confidencial para crisis emocional, riesgo suicida y consumo de alcohol u otras drogas. Si el peligro es inmediato o hay sobredosis, llama al 911.",
+          "last_verified": "2026-12-07",
+          "address": "",
+          "phone": "800 911 2000",
+          "website": "https://www.gob.mx/conasama/articulos/linea-de-la-vida-800-911-2000",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Instalaciones públicas y centros de día",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y apoyo social",
+      "entries": [
+        {
+          "id": "programas-bienestar",
+          "title": "Programas para el Bienestar",
+          "description": "Portal oficial para consultar apoyos sociales y reglas vigentes. No pagues a intermediarios; la inscripción no garantiza un pago inmediato.",
+          "last_verified": "2026-12-07",
+          "address": "",
+          "phone": "",
+          "website": "https://programasparaelbienestar.gob.mx/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Empleo y formación",
+      "entries": [
+        {
+          "id": "servicio-nacional-empleo",
+          "title": "Servicio Nacional de Empleo",
+          "description": "Orientación laboral, vinculación con vacantes y centros de empleo. El servicio es gratuito: nunca pagues por una vacante.",
+          "last_verified": "2026-12-07",
+          "address": "",
+          "phone": "800 841 2020",
+          "website": "https://www.gob.mx/stps/es/acciones-y-programas/servicio-nacional-de-empleo-99031",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ayuda jurídica y derechos",
+      "entries": [
+        {
+          "id": "defensoria-publica-federal",
+          "title": "Instituto Federal de Defensoría Pública",
+          "description": "Asesoría y representación jurídica federal gratuita. Explica si no tienes identificación, domicilio o dinero para un abogado.",
+          "last_verified": "2026-12-07",
+          "address": "",
+          "phone": "800 224 2426",
+          "website": "https://ifdp.oaj.gob.mx/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificación",
+      "entries": [
+        {
+          "id": "consulta-curp",
+          "title": "CURP — consulta e impresión",
+          "description": "Consulta e imprime gratuitamente la CURP. Si los datos son incorrectos o no puedes completar el trámite, pide apoyo en Registro Civil o DIF.",
+          "last_verified": "2026-12-07",
+          "address": "",
+          "phone": "",
+          "website": "https://www.gob.mx/curp/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Guardar pertenencias",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Seguridad y violencia de género",
+      "entries": [
+        {
+          "id": "violencia-mujeres-911",
+          "title": "Violencia contra las mujeres — 911",
+          "description": "En peligro inmediato llama al 911. Para orientación y servicios locales, pide al DIF o al instituto estatal de las mujeres la ruta vigente y un refugio seguro.",
+          "last_verified": "2026-12-07",
+          "address": "",
+          "phone": "911",
+          "website": "https://www.gob.mx/inmujeres/acciones-y-programas/vida-sin-violencia",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": [
+        {
+          "id": "instituto-migrantes",
+          "title": "Instituto Tamaulipeco para los Migrantes — Nuevo Laredo",
+          "description": "Orientación, trámites y canalización para personas migrantes. No es albergue, pero puede indicar la opción disponible y segura.",
+          "last_verified": "2026-12-07",
+          "address": "Jalisco 1901, colonia Madero, Nuevo Laredo",
+          "phone": "867 712 1979 / 867 712 4001 / 867 712 4836",
+          "website": "https://mexico.iom.int/sites/g/files/tmzbdl1686/files/documents/2024-10/ficha-nuevo-laredo-sept-2024.pdf",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Apoyo a veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}
