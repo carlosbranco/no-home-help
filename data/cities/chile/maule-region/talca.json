@@ -1,0 +1,323 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es-CL",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "CL",
+    "country_name": "Chile",
+    "country_local_name": "Chile",
+    "country_slug": "chile",
+    "region_code": "11",
+    "region_name": "Maule Region",
+    "region_slug": "maule-region",
+    "city_name": "Talca",
+    "city_slug": "talca"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Talca - No Home Help",
+    "description": "Contactos verificados en Talca para albergue, comida, salud, prestaciones, empleo, documentos y derechos."
+  },
+  "page": {
+    "heading": "Talca — ayuda para personas sin hogar",
+    "last_verified": "2026-12-08",
+    "urgent": "Si hay peligro inmediato, lesión grave, violencia o incendio, usa los números de emergencia que aparecen abajo.",
+    "notice": "Las plazas, horarios y requisitos pueden cambiar. Llama antes cuando sea posible. Ninguna ficha garantiza cama, comida, prestación, tratamiento o empleo.",
+    "intro": "Si la primera opción está llena, pide otra puerta de entrada y la siguiente alternativa segura. Explica necesidades de salud, violencia, discapacidad, edad avanzada, menores o animales.",
+    "footer": "No Home Help es independiente de los servicios citados. Informa cualquier cambio mediante el enlace de corrección."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergencias y orientación inmediata",
+      "entries": [
+        {
+          "id": "samu-131",
+          "title": "SAMU — emergencia médica",
+          "description": "Llama por una urgencia médica grave, pérdida de conciencia, dificultad para respirar, sobredosis o lesión seria.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "131",
+          "website": "https://www.samu.cl/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        },
+        {
+          "id": "carabineros-bomberos",
+          "title": "Carabineros y Bomberos",
+          "description": "Carabineros: 133. Bomberos: 132. Usa estos números para violencia, delito en curso, incendio, rescate o peligro inmediato.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "133 / 132",
+          "website": "https://www.chileatiende.gob.cl/fichas/139663/1/pdf",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Albergue y atención de calle",
+      "entries": [
+        {
+          "id": "albergue-talca",
+          "title": "Albergue de Talca — Plan Protege Calle",
+          "description": "Alojamiento invernal para personas adultas, con cupos limitados. La temporada 2026 fue anunciada hasta mediados de septiembre; confirma si sigue activo.",
+          "last_verified": "2026-12-08",
+          "address": "1 Sur 248, Talca",
+          "phone": "+56 9 6120 0602",
+          "website": "https://www.talca.cl/?p=26802",
+          "hours": "",
+          "how_to_access": "Llama antes de ir; fuera de temporada pide al municipio la alternativa vigente."
+        },
+        {
+          "id": "ruta-calle-talca",
+          "title": "Ruta Calle y central municipal",
+          "description": "Equipo de calle con alimentación, abrigo y derivación. Sirve para localizar la opción nocturna disponible, pero no es una cama adicional.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "+56 9 7140 3944",
+          "website": "https://www.talca.cl/?page_id=24373",
+          "hours": "Central de atención 24 horas",
+          "how_to_access": "Entrega ubicación exacta y necesidades de salud o movilidad."
+        },
+        {
+          "id": "fono-calle",
+          "title": "Fono Calle",
+          "description": "Canal nacional para informar sobre una persona en calle y consultar dispositivos del Plan Protege. La activación y los cupos varían.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "800 104 777, opción 0",
+          "website": "https://www.gob.cl/noticias/plan-protege-invierno-2026-lanzamiento-programas-canales-ayuda-alerta-codigo-azul/",
+          "hours": "",
+          "how_to_access": "Pregunta expresamente por la alternativa de pernocta activa en Talca."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Comida y ayuda alimentaria",
+      "entries": [
+        {
+          "id": "caritas-chile",
+          "title": "Cáritas Chile — red local",
+          "description": "Consulta la diócesis local por comedores, alimentos, ropa o derivaciones. La ayuda disponible cambia según recursos y horario.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://caritaschile.org/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Ayuda comunitaria y religiosa",
+      "entries": [
+        {
+          "id": "hogar-de-cristo",
+          "title": "Hogar de Cristo",
+          "description": "La red mantiene programas para personas en pobreza y situación de calle. Busca la sede regional y confirma el dispositivo adecuado antes de desplazarte.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.hogardecristo.cl/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa y abrigo",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención de salud",
+      "entries": [
+        {
+          "id": "salud-responde",
+          "title": "Salud Responde",
+          "description": "Orientación sanitaria, ubicación de centros y consejo profesional. Una emergencia vital debe ir al SAMU 131.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "600 360 7777",
+          "website": "https://saludresponde.minsal.cl/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "senda-1412",
+          "title": "SENDA 1412 — alcohol y otras drogas",
+          "description": "Orientación gratuita sobre consumo de alcohol y drogas, tratamiento y apoyo familiar.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "1412",
+          "website": "https://www.senda.gob.cl/orientacion/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        },
+        {
+          "id": "linea-4141",
+          "title": "Línea *4141 — prevención del suicidio",
+          "description": "Atención telefónica de prevención del suicidio. Si existe una urgencia médica o peligro inmediato, llama al 131 o 133.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "*4141",
+          "website": "https://www.minsal.cl/saludablemente/linea-prevencion-del-suicidio/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Instalaciones públicas y centros de día",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y apoyo social",
+      "entries": [
+        {
+          "id": "registro-social-hogares",
+          "title": "Registro Social de Hogares",
+          "description": "Información y trámites para acceder a beneficios sociales. Pide apoyo municipal si no tienes ClaveÚnica, teléfono o domicilio estable.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.registrosocial.gob.cl/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Empleo y formación",
+      "entries": [
+        {
+          "id": "sence",
+          "title": "SENCE — empleo y capacitación",
+          "description": "Bolsa Nacional de Empleo, orientación y cursos. Los servicios oficiales son gratuitos.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://sence.gob.cl/personas",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ayuda jurídica y derechos",
+      "entries": [
+        {
+          "id": "corporacion-asistencia-judicial",
+          "title": "Corporación de Asistencia Judicial",
+          "description": "Orientación y representación jurídica gratuita según requisitos. Explica si no tienes documentos, domicilio o medios de contacto.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.cajbiobio.cl/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificación",
+      "entries": [
+        {
+          "id": "registro-civil",
+          "title": "Registro Civil",
+          "description": "Información sobre cédula, certificados y otros documentos. La municipalidad o un programa de calle puede apoyar si faltan antecedentes.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.registrocivil.cl/principal/servicios-en-linea",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Guardar pertenencias",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Seguridad y violencia de género",
+      "entries": [
+        {
+          "id": "sernameg-1455",
+          "title": "Orientación en violencias de género — 1455",
+          "description": "Orientación para mujeres que viven violencia. En peligro inmediato llama a Carabineros al 133.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "1455",
+          "website": "https://www.sernameg.gob.cl/?page_id=26815",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Apoyo a veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}
