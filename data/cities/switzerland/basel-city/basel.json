@@ -1,0 +1,301 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "de-CH",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "CH",
+    "country_name": "Switzerland",
+    "country_local_name": "Schweiz",
+    "country_slug": "switzerland",
+    "region_code": "BS",
+    "region_name": "Basel-City",
+    "region_slug": "basel-city",
+    "city_name": "Basel",
+    "city_slug": "basel"
+  },
+  "seo": {
+    "title": "Hilfe für obdachlose Menschen in Basel - No Home Help",
+    "description": "Geprüfte Kontakte in Basel für Notunterkunft, Essen, Gesundheit, Sozialhilfe, Arbeit, Dokumente und Rechte."
+  },
+  "page": {
+    "heading": "Basel — Hilfe bei Obdachlosigkeit",
+    "last_verified": "2026-12-08",
+    "urgent": "Bei unmittelbarer Gefahr, schwerer Verletzung, Gewalt oder Feuer nutzen Sie die Notrufnummern unten.",
+    "notice": "Plätze, Öffnungszeiten und Bedingungen können sich ändern. Rufen Sie möglichst vorher an. Kein Eintrag garantiert einen Schlafplatz, eine Mahlzeit, Leistung, Behandlung oder Arbeit.",
+    "intro": "Wenn die erste Stelle voll ist, fragen Sie nach einer weiteren Anlaufstelle und der nächsten sicheren Alternative. Nennen Sie Gesundheitsprobleme, Gewalt, Behinderung, hohes Alter, Kinder oder Tiere.",
+    "footer": "No Home Help ist unabhängig von den aufgeführten Stellen. Änderungen können über den Korrektur-Link gemeldet werden."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Notruf und Vermittlung",
+      "entries": [
+        {
+          "id": "112-144-notfall",
+          "title": "112 / 144 — Notruf und medizinischer Notfall",
+          "description": "112 verbindet mit den Notdiensten; 144 ist der Sanitätsnotruf. Nennen Sie zuerst den genauen Standort.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "112 / 144",
+          "website": "https://www.ch.ch/de/reisen-und-auswandern/ferien-in-der-schweiz/gefahren-und-notfalle/",
+          "hours": "24 Stunden",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Notunterkunft und Wohnhilfe",
+      "entries": [
+        {
+          "id": "notschlafstelle-frauen",
+          "title": "Notschlafstelle für Frauen",
+          "description": "Kantonale Notunterkunft für Frauen mit 18 Plätzen. Aufnahme ohne Voranmeldung, aber nur bei freien Plätzen; Wohnsitzregeln und Kosten beachten.",
+          "last_verified": "2026-12-08",
+          "address": "Mittlere Strasse 37, 4056 Basel",
+          "phone": "+41 61 267 49 39",
+          "website": "https://www.bs.ch/en/node/31199",
+          "hours": "Mo–Sa 20:00–08:00; So 20:00–09:00; Eintritt bis 24:00",
+          "how_to_access": ""
+        },
+        {
+          "id": "notschlafstelle-maenner",
+          "title": "Notschlafstelle für Männer",
+          "description": "Kantonale Notunterkunft für Männer mit Mehrbettzimmern, Dusche und Wäsche. Aufnahme ohne Voranmeldung bei freien Plätzen.",
+          "last_verified": "2026-12-08",
+          "address": "Alemannengasse 1, 4058 Basel",
+          "phone": "+41 61 681 18 19",
+          "website": "https://www.bs.ch/en/node/31199",
+          "hours": "Mo–Sa 20:00–08:00; So 20:00–09:00; Eintritt bis 24:00",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Essen",
+      "entries": [
+        {
+          "id": "caritas-schweiz",
+          "title": "Caritas Schweiz — lokale Hilfe",
+          "description": "Fragen Sie nach Lebensmittelhilfe, Beratung oder einer lokalen Stelle. Angebot und Voraussetzungen unterscheiden sich je nach Region.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.caritas.ch/de/",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "gassenkueche-basel",
+          "title": "Gassenküche Basel",
+          "description": "Kostenloses Frühstück, günstiges warmes Abendessen und kostenloser Sonntagsbrunch für Menschen in Not. Es wird kein Nachweis über den Grund des Besuchs verlangt.",
+          "last_verified": "2026-12-08",
+          "address": "Markgräflerstrasse 14a, 4057 Basel",
+          "phone": "061 691 16 78",
+          "website": "https://www.gassenkueche-basel.ch/",
+          "hours": "Mo–Fr 07:30–09:15 und 17:15–19:15; So 09:30–11:00",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Community and religious help",
+      "entries": [
+        {
+          "id": "heilsarmee-schweiz",
+          "title": "Heilsarmee Schweiz",
+          "description": "Soziale Beratung und lokale Hilfsangebote. Erkundigen Sie sich vor dem Weg über das aktuelle Angebot.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://heilsarmee.ch/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Duschen, Wäsche und Hygiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Clothing",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Gesundheit",
+      "entries": []
+    },
+    {
+      "id": "mental-health",
+      "title": "Mental health and addiction",
+      "entries": [
+        {
+          "id": "dargebotene-hand-143",
+          "title": "143 — Die Dargebotene Hand",
+          "description": "Vertrauliche Hilfe bei seelischer Krise und Einsamkeit. Bei unmittelbarer Gefahr 112 oder 144 anrufen.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "143",
+          "website": "https://www.143.ch/",
+          "hours": "24 Stunden",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Public toilets and day facilities",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Phone charging and internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Sozialleistungen und Beratung",
+      "entries": [
+        {
+          "id": "sozialhilfe-basel",
+          "title": "Sozialhilfe Basel-Stadt",
+          "description": "Finanzielle Unterstützung und persönliche Beratung werden nach der individuellen Situation geprüft. Auch Menschen ohne geregelten Aufenthalt können in einer Notlage vorsprechen.",
+          "last_verified": "2026-12-08",
+          "address": "Klybeckstrasse 15, 4057 Basel",
+          "phone": "+41 61 267 02 00",
+          "website": "https://www.bs.ch/wsu/sozialhilfe/finanzielle-unterstuetzung-und-persoenliche-beratung",
+          "hours": "Mo–Fr 08:30–12:00",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Arbeit",
+      "entries": [
+        {
+          "id": "job-room",
+          "title": "Job-Room",
+          "description": "Offizielles Stellenportal der öffentlichen Arbeitsvermittlung. Zahlen Sie nie für ein Stellenangebot.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.job-room.ch/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Rechtsberatung",
+      "entries": [
+        {
+          "id": "opferhilfe-schweiz",
+          "title": "Opferhilfe Schweiz",
+          "description": "Kostenlose und vertrauliche Beratung nach Gewalt, Drohung oder Ausbeutung; vermittelt bei Bedarf Schutz.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.opferhilfe-schweiz.ch/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents and identification",
+      "entries": [
+        {
+          "id": "ausweis-schweiz",
+          "title": "Pass oder Identitätskarte",
+          "description": "Offizielle Information zu Antrag und Ersatz. Melden Sie einen Verlust und fragen Sie nach Lösungen ohne feste Adresse.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.ch.ch/de/ausweise-und-dokumente/pass-und-identitatskarte/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Mailing address",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Storage",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Schutz und häusliche Gewalt",
+      "entries": [
+        {
+          "id": "polizei-117",
+          "title": "117 — Polizei",
+          "description": "Bei Gewalt, Bedrohung oder unmittelbarer Gefahr. Für medizinische Notfälle 144.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "117",
+          "website": "https://www.ch.ch/de/reisen-und-auswandern/ferien-in-der-schweiz/gefahren-und-notfalle/",
+          "hours": "24 Stunden",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Specialist support",
+      "entries": [
+        {
+          "id": "rotes-kreuz-migration",
+          "title": "Schweizerisches Rotes Kreuz — Migration",
+          "description": "Informationen und Unterstützung für Migrantinnen, Migranten und Geflüchtete; Leistungen unterscheiden sich kantonal.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.redcross.ch/de/unser-engagement/unsere-schwerpunkte/migration-und-flucht/ankommen-und-integration-in-der-schweiz",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Veterans support",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Help for people with pets",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Weitere Hilfen",
+      "entries": []
+    }
+  ]
+}

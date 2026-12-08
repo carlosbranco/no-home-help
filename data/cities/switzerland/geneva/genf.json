@@ -1,0 +1,312 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "fr-CH",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "CH",
+    "country_name": "Switzerland",
+    "country_local_name": "Suisse",
+    "country_slug": "switzerland",
+    "region_code": "GE",
+    "region_name": "Geneva",
+    "region_slug": "geneva",
+    "city_name": "Genève",
+    "city_slug": "genf"
+  },
+  "seo": {
+    "title": "Aide aux personnes sans abri à Genève - No Home Help",
+    "description": "Contacts vérifiés à Genève pour hébergement, repas, santé, prestations, emploi, documents et droits."
+  },
+  "page": {
+    "heading": "Genève — aide aux personnes sans abri",
+    "last_verified": "2026-12-08",
+    "urgent": "En cas de danger immédiat, de blessure grave, de violence ou d'incendie, utilisez les numéros d'urgence ci-dessous.",
+    "notice": "Les places, horaires et critères peuvent changer. Appelez avant de vous déplacer. Aucune fiche ne garantit un lit, un repas, une prestation, un traitement ou un emploi.",
+    "intro": "Si la première option est complète, demandez une autre porte d'entrée et la prochaine solution sûre. Signalez toute urgence de santé, violence, handicap, âge avancé, enfant ou animal.",
+    "footer": "No Home Help est indépendant des services cités. Signalez tout changement par le lien de correction."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Urgence et première orientation",
+      "entries": [
+        {
+          "id": "112-144-urgences",
+          "title": "112 / 144 — urgences",
+          "description": "Le 112 met en relation avec les secours; le 144 est l'urgence médicale. Donnez d'abord votre localisation exacte.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "112 / 144",
+          "website": "https://www.ch.ch/fr/securite-et-droit/dangers-et-urgences/",
+          "hours": "24 h/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Hébergement et accueils de jour",
+      "entries": [
+        {
+          "id": "hebergement-urgence-geneve",
+          "title": "Hébergement d'urgence de la Ville de Genève",
+          "description": "La ligne municipale attribue les places disponibles dans le dispositif d'urgence. Le nombre de lits est limité et l'appel ne garantit pas une place.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "0800 22 22 10",
+          "website": "https://www.geneve.ch/document/feuillet-lieux-accueil-urgence-geneve-2024",
+          "hours": "Lun–ven 10:30–20:00; sam–dim 15:00–20:00",
+          "how_to_access": "Appelez le jour même et demandez le lieu d'accueil disponible."
+        },
+        {
+          "id": "club-social-rive-gauche",
+          "title": "Club social rive gauche — porte d'entrée",
+          "description": "Accueil social, repas, hygiène, orientation et accès au dispositif d'hébergement. Ce n'est pas un lit garanti.",
+          "last_verified": "2026-12-08",
+          "address": "Rue Hugo-de-Senger 4, Genève",
+          "phone": "0800 22 22 10",
+          "website": "https://www.geneve.ch/document/feuillet-lieux-accueil-urgence-geneve-2024",
+          "hours": "",
+          "how_to_access": "Présentez-vous ou appelez pendant les horaires d'attribution des places."
+        },
+        {
+          "id": "le-care",
+          "title": "Le CARÉ — accueil et orientation",
+          "description": "Accueil de jour et orientation pour personnes en grande précarité; peut aider à chercher une solution sûre. Confirmez les possibilités de nuit.",
+          "last_verified": "2026-12-08",
+          "address": "Rue du Grand-Bureau 13, Genève",
+          "phone": "",
+          "website": "https://www.geneve.ch/document/feuillet-lieux-accueil-urgence-geneve-2024",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Repas et aide alimentaire",
+      "entries": [
+        {
+          "id": "caritas-suisse",
+          "title": "Caritas Suisse — aide locale",
+          "description": "Demandez l'aide alimentaire, l'orientation sociale ou l'adresse régionale. Les prestations et critères varient.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.caritas.ch/fr/",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "refettorio-geneva",
+          "title": "Refettorio Geneva et repas d'urgence",
+          "description": "Le guide municipal recense les distributions de repas, dont Refettorio Geneva. Vérifiez l'horaire du jour.",
+          "last_verified": "2026-12-08",
+          "address": "Rue de Lyon 120, Genève",
+          "phone": "",
+          "website": "https://www.geneve.ch/document/feuillet-lieux-accueil-urgence-geneve-2024",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Douches, vêtements et aide associative",
+      "entries": [
+        {
+          "id": "armee-du-salut-suisse",
+          "title": "Armée du Salut Suisse",
+          "description": "Aide sociale et services locaux. Vérifiez l'offre et les horaires avant de vous déplacer.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://armeedusalut.ch/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Showers, laundry and hygiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Clothing",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Santé et santé mentale",
+      "entries": []
+    },
+    {
+      "id": "mental-health",
+      "title": "Mental health and addiction",
+      "entries": [
+        {
+          "id": "la-main-tendue-143",
+          "title": "143 — La Main Tendue",
+          "description": "Écoute confidentielle en cas de détresse, crise ou solitude. En danger immédiat, appelez le 112 ou le 144.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "143",
+          "website": "https://www.143.ch/fr/",
+          "hours": "24 h/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Public toilets and day facilities",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Phone charging and internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestations et accompagnement social",
+      "entries": [
+        {
+          "id": "aide-sociale-geneve",
+          "title": "Aide sociale à Genève",
+          "description": "L'Hospice général gère l'aide sociale et financière publique. La demande et les conditions sont évaluées par le canton.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.ge.ch/arriver-dans-canton-geneve-toutes-informations-pratiques/assurances-sociales-aide-sociale",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Emploi et formation",
+      "entries": [
+        {
+          "id": "job-room",
+          "title": "Job-Room",
+          "description": "Portail officiel du service public de l'emploi. Ne payez jamais pour une promesse d'emploi.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.job-room.ch/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Aide juridique et personnes réfugiées",
+      "entries": [
+        {
+          "id": "aide-aux-victimes",
+          "title": "Aide aux victimes Suisse",
+          "description": "Conseil gratuit et confidentiel après violence, menace ou exploitation; peut orienter vers une protection.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.aide-aux-victimes.ch/fr/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Adresse, documents et bagages",
+      "entries": [
+        {
+          "id": "identite-suisse",
+          "title": "Passeport ou carte d'identité",
+          "description": "Informations officielles pour demander ou remplacer un document. Signalez la perte et expliquez l'absence d'adresse fixe.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.ch.ch/fr/voyager-et-emigrer/voyager-a-l-etranger/passeport-et-carte-d-identite/demander-un-passeport-ou-une-carte-d-identite/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Mailing address",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Storage",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Femmes, jeunes, personnes LGBT+ et animaux",
+      "entries": [
+        {
+          "id": "police-117",
+          "title": "117 — police",
+          "description": "Appelez en cas de violence, menace ou danger immédiat. Pour une urgence médicale, utilisez le 144.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "117",
+          "website": "https://www.ch.ch/fr/securite-et-droit/dangers-et-urgences/",
+          "hours": "24 h/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Specialist support",
+      "entries": [
+        {
+          "id": "croix-rouge-migration",
+          "title": "Croix-Rouge suisse — migration",
+          "description": "Informations et soutien pour personnes migrantes ou réfugiées; les prestations varient selon le canton.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.redcross.ch/fr/notre-engagement/les-grands-axes-de-notre-action/migration-et-exil",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Veterans support",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Help for people with pets",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Avant de vous déplacer",
+      "entries": []
+    }
+  ]
+}

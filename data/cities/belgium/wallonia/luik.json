@@ -1,0 +1,313 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "fr-BE",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "BE",
+    "country_name": "Belgium",
+    "country_local_name": "Belgique",
+    "country_slug": "belgium",
+    "region_code": "WAL",
+    "region_name": "Wallonia",
+    "region_slug": "wallonia",
+    "city_name": "Liège",
+    "city_slug": "luik"
+  },
+  "seo": {
+    "title": "Aide aux personnes sans abri à Liège - No Home Help",
+    "description": "Contacts vérifiés à Liège pour hébergement, repas, santé, prestations, emploi, documents et droits."
+  },
+  "page": {
+    "heading": "Liège — aide aux personnes sans abri",
+    "last_verified": "2026-12-08",
+    "urgent": "En cas de danger immédiat, de blessure grave, de violence ou d'incendie, utilisez les numéros d'urgence ci-dessous.",
+    "notice": "Les places, horaires et critères peuvent changer. Appelez avant de vous déplacer. Aucune fiche ne garantit un lit, un repas, une prestation, un traitement ou un emploi.",
+    "intro": "Si la première option est complète, demandez une autre porte d'entrée et la prochaine solution sûre. Signalez toute urgence de santé, violence, handicap, âge avancé, enfant ou animal.",
+    "footer": "No Home Help est indépendant des services cités. Signalez tout changement par le lien de correction."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Urgence et première orientation",
+      "entries": [
+        {
+          "id": "112-urgences",
+          "title": "112 — urgences",
+          "description": "Urgence médicale, incendie, violence ou danger immédiat. Donnez d'abord votre localisation exacte.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "112",
+          "website": "https://112.be/fr",
+          "hours": "24 h/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Hébergement et accueils de jour",
+      "entries": [
+        {
+          "id": "abri-de-nuit-liege",
+          "title": "Abri de nuit de Liège",
+          "description": "Hébergement collectif gratuit pour adultes sans solution, 23 places toute l'année. Entrée jusqu'à épuisement des places; durée limitée.",
+          "last_verified": "2026-12-08",
+          "address": "Rue Saint-Laurent 79, 4000 Liège",
+          "phone": "04 237 00 57",
+          "website": "https://arca-asbl.org/abri-de-nuit-de-liege/",
+          "hours": "Accueil à partir de 20:30, 7 j/7",
+          "how_to_access": "Présentez-vous à l'ouverture; aucune place n'est garantie."
+        },
+        {
+          "id": "abri-thermos",
+          "title": "Abri de nuit Thermos",
+          "description": "Accueil nocturne assuré par des équipes bénévoles, environ 24 à 26 places. Appelez ou vérifiez l'ouverture avant de venir.",
+          "last_verified": "2026-12-08",
+          "address": "Rue Chevaufosse 80, 4000 Liège",
+          "phone": "",
+          "website": "https://www.thermos-liege.be/abri-de-nuit",
+          "hours": "Accueil à partir de 20:30",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Repas et aide alimentaire",
+      "entries": [
+        {
+          "id": "banques-alimentaires-belgique",
+          "title": "Banques Alimentaires Belgique",
+          "description": "Cherchez une association partenaire locale; l'accès et les critères dépendent du service social qui vous oriente.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.foodbanks.be/fr/",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "urgence-sociale-cpas",
+          "title": "Urgence sociale et Cellule SDF du CPAS",
+          "description": "Évaluation sociale, orientation vers l'abri et aide urgente. Le contact ne garantit pas un lit.",
+          "last_verified": "2026-12-08",
+          "address": "Rue du Vertbois 88, 4000 Liège",
+          "phone": "04 220 58 83",
+          "website": "https://www.logissocialdeliege.be/contact/liens-utiles/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Douches, vêtements et aide associative",
+      "entries": [
+        {
+          "id": "croix-rouge-belgique",
+          "title": "Croix-Rouge de Belgique",
+          "description": "Aide humanitaire, vêtements et orientation selon l'antenne locale. Vérifiez avant de vous déplacer.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.croix-rouge.be/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Showers, laundry and hygiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Clothing",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Santé et santé mentale",
+      "entries": [
+        {
+          "id": "medecins-du-monde",
+          "title": "Médecins du Monde Belgique",
+          "description": "Accès aux soins et orientation pour personnes vulnérables. En urgence vitale, appelez le 112.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://medecinsdumonde.be/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Mental health and addiction",
+      "entries": [
+        {
+          "id": "prevention-suicide",
+          "title": "Centre de Prévention du Suicide",
+          "description": "Écoute gratuite et anonyme. En danger immédiat, appelez le 112.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "0800 32 123",
+          "website": "https://www.preventionsuicide.be/",
+          "hours": "24 h/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Public toilets and day facilities",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Phone charging and internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestations et accompagnement social",
+      "entries": [
+        {
+          "id": "cpas",
+          "title": "CPAS — aide sociale",
+          "description": "Le CPAS évalue l'aide sociale, l'adresse de référence et l'accompagnement. La décision dépend de la situation.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.belgium.be/fr/famille/aide_sociale/cpas",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Emploi et formation",
+      "entries": [
+        {
+          "id": "le-forem",
+          "title": "Le Forem",
+          "description": "Inscription, offres et accompagnement vers l'emploi en Wallonie. Les services sont gratuits.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.leforem.be/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Aide juridique et personnes réfugiées",
+      "entries": [
+        {
+          "id": "aide-juridique",
+          "title": "Aide juridique",
+          "description": "Information officielle sur l'aide juridique de première et deuxième ligne pour les personnes sans moyens.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.justice.belgium.be/fr/besoin_dun_avis_juridique",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Adresse, documents et bagages",
+      "entries": [
+        {
+          "id": "documents-perdus",
+          "title": "Perte ou vol de documents",
+          "description": "Démarches officielles pour signaler et remplacer des documents. Expliquez si vous n'avez pas d'adresse fixe.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://diplomatie.belgium.be/fr/pour-les-belges-letranger/le-passeport-belge/perte-et-vol-du-passeport-ou-de-la-carte-didentite",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Mailing address",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Storage",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Femmes, jeunes, personnes LGBT+ et animaux",
+      "entries": [
+        {
+          "id": "violences-conjugales",
+          "title": "Écoute Violences Conjugales",
+          "description": "Écoute et orientation en cas de violence. En danger immédiat, appelez le 112.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "0800 30 030",
+          "website": "https://www.ecouteviolencesconjugales.be/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Specialist support",
+      "entries": [
+        {
+          "id": "fedasil",
+          "title": "Fedasil — demandeurs de protection internationale",
+          "description": "Informations sur l'accueil et l'asile. Ce service ne remplace pas l'hébergement général pour toute personne sans abri.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.fedasil.be/fr",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Veterans support",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Help for people with pets",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Avant de vous déplacer",
+      "entries": []
+    }
+  ]
+}

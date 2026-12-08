@@ -1,0 +1,312 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "fr-CH",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "CH",
+    "country_name": "Switzerland",
+    "country_local_name": "Suisse",
+    "country_slug": "switzerland",
+    "region_code": "VD",
+    "region_name": "Vaud",
+    "region_slug": "vaud",
+    "city_name": "Lausanne",
+    "city_slug": "lausanne"
+  },
+  "seo": {
+    "title": "Aide aux personnes sans abri à Lausanne - No Home Help",
+    "description": "Contacts vérifiés à Lausanne pour hébergement, repas, santé, prestations, emploi, documents et droits."
+  },
+  "page": {
+    "heading": "Lausanne — aide aux personnes sans abri",
+    "last_verified": "2026-12-08",
+    "urgent": "En cas de danger immédiat, de blessure grave, de violence ou d'incendie, utilisez les numéros d'urgence ci-dessous.",
+    "notice": "Les places, horaires et critères peuvent changer. Appelez avant de vous déplacer. Aucune fiche ne garantit un lit, un repas, une prestation, un traitement ou un emploi.",
+    "intro": "Si la première option est complète, demandez une autre porte d'entrée et la prochaine solution sûre. Signalez toute urgence de santé, violence, handicap, âge avancé, enfant ou animal.",
+    "footer": "No Home Help est indépendant des services cités. Signalez tout changement par le lien de correction."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Urgence et première orientation",
+      "entries": [
+        {
+          "id": "112-144-urgences",
+          "title": "112 / 144 — urgences",
+          "description": "Le 112 met en relation avec les secours; le 144 est l'urgence médicale. Donnez d'abord votre localisation exacte.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "112 / 144",
+          "website": "https://www.ch.ch/fr/securite-et-droit/dangers-et-urgences/",
+          "hours": "24 h/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Hébergement et accueils de jour",
+      "entries": [
+        {
+          "id": "bureau-reservations",
+          "title": "Bureau des réservations — hébergements d'urgence",
+          "description": "Point central pour demander un lit dans les hébergements lausannois. L'attribution dépend des places disponibles.",
+          "last_verified": "2026-12-08",
+          "address": "Rue Saint-Martin 12, Lausanne",
+          "phone": "079 615 21 21",
+          "website": "https://www.lausanne.ch/prestations/inclusion-et-actions-sociales-de-proximite/hebergement-nocturne-urgence.html",
+          "hours": "",
+          "how_to_access": "Demandez une réservation avant de vous rendre dans un abri."
+        },
+        {
+          "id": "sleep-in",
+          "title": "Sleep-In Lausanne",
+          "description": "Hébergement nocturne avec lit, douche, collation et petit-déjeuner. Présence obligatoire à l'heure d'entrée; places limitées.",
+          "last_verified": "2026-12-08",
+          "address": "Chemin de l'Usine à Gaz 10, 1020 Renens",
+          "phone": "021 625 66 77",
+          "website": "https://www.lausanne.ch/dam/jcr%3Aef9dd60f-fb45-411f-bafe-2db2ae74322a/Depliant_aide_sociale_urgence.pdf",
+          "hours": "Toutes les nuits, 21:00–08:00",
+          "how_to_access": "Réservez d'abord par le Bureau des réservations."
+        },
+        {
+          "id": "la-marmotte",
+          "title": "La Marmotte — Armée du Salut",
+          "description": "Accueil de nuit avec lit et services de base. L'accès passe par le système de réservation et dépend des places.",
+          "last_verified": "2026-12-08",
+          "address": "Rue Sera-Biasini 17, 1005 Lausanne",
+          "phone": "021 311 79 12",
+          "website": "https://www.lausanne.ch/dam/jcr%3Aef9dd60f-fb45-411f-bafe-2db2ae74322a/Depliant_aide_sociale_urgence.pdf",
+          "hours": "",
+          "how_to_access": "Confirmez l'adresse actuelle et réservez avant de vous déplacer."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Repas et aide alimentaire",
+      "entries": [
+        {
+          "id": "caritas-suisse",
+          "title": "Caritas Suisse — aide locale",
+          "description": "Demandez l'aide alimentaire, l'orientation sociale ou l'adresse régionale. Les prestations et critères varient.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.caritas.ch/fr/",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "soupe-populaire",
+          "title": "Soupe populaire — Fondation Mère Sofia",
+          "description": "Repas du soir sans hébergement. Les horaires peuvent changer; vérifiez avant de vous déplacer.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "078 626 43 22",
+          "website": "https://www.lausanne.ch/dam/jcr%3Af61de0b5-ed5d-4076-9c00-19a28324f8fe/Repertoire_Adresses_BLF_WEB.pdf",
+          "hours": "Tous les jours, 19:30–21:30",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Douches, vêtements et aide associative",
+      "entries": [
+        {
+          "id": "armee-du-salut-suisse",
+          "title": "Armée du Salut Suisse",
+          "description": "Aide sociale et services locaux. Vérifiez l'offre et les horaires avant de vous déplacer.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://armeedusalut.ch/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Showers, laundry and hygiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Clothing",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Santé et santé mentale",
+      "entries": []
+    },
+    {
+      "id": "mental-health",
+      "title": "Mental health and addiction",
+      "entries": [
+        {
+          "id": "la-main-tendue-143",
+          "title": "143 — La Main Tendue",
+          "description": "Écoute confidentielle en cas de détresse, crise ou solitude. En danger immédiat, appelez le 112 ou le 144.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "143",
+          "website": "https://www.143.ch/fr/",
+          "hours": "24 h/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Public toilets and day facilities",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Phone charging and internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestations et accompagnement social",
+      "entries": [
+        {
+          "id": "revenu-insertion-vaud",
+          "title": "Revenu d'insertion du canton de Vaud",
+          "description": "Aide financière et accompagnement social pour les personnes dont les ressources ne couvrent pas les besoins vitaux; conditions et dossier sont évalués par le Centre social régional.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.vd.ch/aides-financieres-et-soutien-social/aides-financieres-et-comment-les-demander/revenu-dinsertion-ri",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Emploi et formation",
+      "entries": [
+        {
+          "id": "job-room",
+          "title": "Job-Room",
+          "description": "Portail officiel du service public de l'emploi. Ne payez jamais pour une promesse d'emploi.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.job-room.ch/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Aide juridique et personnes réfugiées",
+      "entries": [
+        {
+          "id": "aide-aux-victimes",
+          "title": "Aide aux victimes Suisse",
+          "description": "Conseil gratuit et confidentiel après violence, menace ou exploitation; peut orienter vers une protection.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.aide-aux-victimes.ch/fr/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Adresse, documents et bagages",
+      "entries": [
+        {
+          "id": "identite-suisse",
+          "title": "Passeport ou carte d'identité",
+          "description": "Informations officielles pour demander ou remplacer un document. Signalez la perte et expliquez l'absence d'adresse fixe.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.ch.ch/fr/voyager-et-emigrer/voyager-a-l-etranger/passeport-et-carte-d-identite/demander-un-passeport-ou-une-carte-d-identite/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Mailing address",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Storage",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Femmes, jeunes, personnes LGBT+ et animaux",
+      "entries": [
+        {
+          "id": "police-117",
+          "title": "117 — police",
+          "description": "Appelez en cas de violence, menace ou danger immédiat. Pour une urgence médicale, utilisez le 144.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "117",
+          "website": "https://www.ch.ch/fr/securite-et-droit/dangers-et-urgences/",
+          "hours": "24 h/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Specialist support",
+      "entries": [
+        {
+          "id": "croix-rouge-migration",
+          "title": "Croix-Rouge suisse — migration",
+          "description": "Informations et soutien pour personnes migrantes ou réfugiées; les prestations varient selon le canton.",
+          "last_verified": "2026-12-08",
+          "address": "",
+          "phone": "",
+          "website": "https://www.redcross.ch/fr/notre-engagement/les-grands-axes-de-notre-action/migration-et-exil",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Veterans support",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Help for people with pets",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Avant de vous déplacer",
+      "entries": []
+    }
+  ]
+}
