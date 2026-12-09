@@ -1,0 +1,301 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "tr-TR",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "TR",
+    "country_name": "Türkiye",
+    "country_local_name": "Türkiye",
+    "country_slug": "turkiye",
+    "region_code": "46",
+    "region_name": "Kahramanmaraş",
+    "region_slug": "kahramanmaras",
+    "city_name": "Kahramanmaraş",
+    "city_slug": "kahramanmaras"
+  },
+  "seo": {
+    "title": "Evsizler için yardım — Kahramanmaraş - No Home Help",
+    "description": "Kahramanmaraş: Barınma, yemek, sağlık, sosyal yardım, iş, belge ve güvenlik için doğrulanmış iletişim bilgileri."
+  },
+  "page": {
+    "heading": "Kahramanmaraş — evsizler için yardım",
+    "last_verified": "2026-12-09",
+    "urgent": "Acil tehlike, ağır yaralanma, şiddet veya yangın varsa aşağıdaki acil numaraları kullanın.",
+    "notice": "Yataklar, saatler ve koşullar değişebilir. Mümkünse gitmeden önce arayın. Hiçbir kayıt yatak, yemek, yardım, tedavi veya iş garantisi vermez.",
+    "intro": "İlk seçenek doluysa başka bir başvuru noktası ve sonraki güvenli alternatifi sorun. Sağlık, şiddet, engellilik, ileri yaş, çocuk veya hayvan ihtiyacını baştan söyleyin.",
+    "footer": "No Home Help listelenen hizmetlerden bağımsızdır. Değişiklikleri düzeltme bağlantısından bildirin."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Acil yardım ve ilk yönlendirme",
+      "entries": [
+        {
+          "id": "112-acil",
+          "title": "112 Acil Çağrı Merkezi",
+          "description": "Hayati tehlike, ağır hastalık, şiddet, yangın veya sokakta hipotermi riski için ücretsiz acil numara.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "112",
+          "website": "https://www.112.gov.tr/",
+          "hours": "7/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Gece barınma ve geçici konaklama",
+      "entries": [
+        {
+          "id": "barinma-konaklama-merkezi",
+          "title": "Belediye Barınma, Konaklama ve Sosyal Yardım Merkezi",
+          "description": "Belediye yönetmeliği sokakta kalmış, kimsesiz ve yolda kalmış kişiler için geçici barınma yardımını tanımlar. Kabul, sosyal inceleme ve mevcut yere bağlıdır.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://kahramanmaras.bel.tr/fs/fields/attachments/yonetmelik.pdf",
+          "hours": "",
+          "how_to_access": "Büyükşehir Belediyesi Sosyal Hizmetler birimine başvurun; acil riskte 112."
+        },
+        {
+          "id": "onikisubat-sydv-konaklama",
+          "title": "Onikişubat SYDV — Evsizlere Konaklama Projesi",
+          "description": "Kamu misafirhanesi, pansiyon veya otelde geçici konaklama ile temizlik, gıda ve giyim desteği sağlayabilen resmî program.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://sydv.org.tr/kahramanmaras/onikisubat-sydv/hizmet-rehberi/proje-destek-programlari/",
+          "hours": "",
+          "how_to_access": "Onikişubat SYDV'ye şahsen başvurun ve aynı gece güvenli yer gerektiğini söyleyin."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Ücretsiz veya düşük ücretli yemek",
+      "entries": [
+        {
+          "id": "turk-kizilay-sosyal-hizmetler",
+          "title": "Türk Kızılay sosyal hizmetleri",
+          "description": "Yerel şube üzerinden gıda, giyim ve sosyal destek imkânlarını sorun. Yardım türü ve uygunluk şehre göre değişir.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://www.kizilay.org.tr/ne-yapiyoruz/sosyal-hizmetler",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "kahramanmaras-asevi",
+          "title": "Kahramanmaraş Büyükşehir Aşevi",
+          "description": "İhtiyaç sahibi ve kimsesiz kişilere sıcak yemek; kapasite ve dağıtım noktası değişebileceği için önce belediyeden bilgi alın.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://www.kahramanmaras.bel.tr/sosyal-tesisler",
+          "hours": "Haftanın 7 günü; güncel saati teyit edin",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Toplum ve dini kuruluşlar",
+      "entries": [
+        {
+          "id": "alo-183",
+          "title": "ALO 183 Sosyal Destek",
+          "description": "Aile, kadın, çocuk, engelli ve yaşlılar için sosyal destek ve yönlendirme hattı. Evsiz kalındığını ve güvenli konaklama ihtiyacını açıkça söyleyin.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "183",
+          "website": "https://www.aile.gov.tr/alo-183/",
+          "hours": "7/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Duş, çamaşır ve hijyen",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Giyim yardımı",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Sağlık hizmetleri",
+      "entries": [
+        {
+          "id": "mhrs-182",
+          "title": "MHRS ve ALO 182",
+          "description": "Kamu hastanesi randevusu ve sağlık kuruluşu bilgisi. Acil durumda 112'yi arayın; sigorta veya kimlik sorununuzu kayıt sırasında belirtin.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "182",
+          "website": "https://mhrs.gov.tr/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Ruh sağlığı ve bağımlılık",
+      "entries": []
+    },
+    {
+      "id": "public-facilities",
+      "title": "Kamusal tuvaletler ve gündüz hizmetleri",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Telefon şarjı ve internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Ulaşım",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Sosyal yardımlar",
+      "entries": [
+        {
+          "id": "sosyal-yardim-programlari",
+          "title": "Sosyal yardım programları",
+          "description": "Gıda, barınma, sağlık ve diğer desteklerin resmî açıklamaları. Başvuru çoğunlukla ikamet edilen yerdeki SYDV üzerinden değerlendirilir.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://www.aile.gov.tr/sygm/programlarimiz/sosyal-yardim-programlarimiz/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "İş ve mesleki destek",
+      "entries": [
+        {
+          "id": "iskur",
+          "title": "İŞKUR",
+          "description": "Ücretsiz iş arama, iş ve meslek danışmanlığı ve kurs bilgisi. İş sözü için para veya kimlik belgenizi bırakmayın.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://www.iskur.gov.tr/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ücretsiz hukuki yardım",
+      "entries": [
+        {
+          "id": "adli-yardim",
+          "title": "Adli yardım",
+          "description": "Maddi gücü olmayan kişiler için adli yardım bilgisi. Baro veya mahkeme gelir ve durum belgesi isteyebilir.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://adliyardim.adalet.gov.tr/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Kimlik ve belgeler",
+      "entries": [
+        {
+          "id": "nufus-kimlik",
+          "title": "Nüfus ve kimlik işlemleri",
+          "description": "Kimlik kartı, adres ve nüfus işlemleri için resmî bilgi. Sabit adresiniz yoksa sosyal hizmet görevlisinden başvuru desteği isteyin.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://www.nvi.gov.tr/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Yazışma adresi",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Eşya saklama",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Güvenlik ve aile içi şiddet",
+      "entries": [
+        {
+          "id": "kades-ve-siddet-destegi",
+          "title": "Şiddet durumunda ALO 183 ve KADES",
+          "description": "Aile içi şiddet, tehdit veya istismar için yönlendirme. Acil tehlikede 112; kadınlar KADES uygulamasını da kullanabilir.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "183",
+          "website": "https://www.aile.gov.tr/alo-183/",
+          "hours": "7/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Göçmenler ve uzman desteği",
+      "entries": [
+        {
+          "id": "unhcr-turkiye",
+          "title": "UNHCR Türkiye yardım sayfası",
+          "description": "Mülteciler ve sığınmacılar için kayıt, haklar, sağlık, eğitim ve güvenli destek bilgisi.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://help.unhcr.org/turkiye/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Gaziler için destek",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Evcil hayvanı olanlara yardım",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Diğer yararlı kaynaklar",
+      "entries": []
+    }
+  ]
+}

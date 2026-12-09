@@ -1,0 +1,290 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "tr-TR",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "TR",
+    "country_name": "Türkiye",
+    "country_local_name": "Türkiye",
+    "country_slug": "turkiye",
+    "region_code": "76",
+    "region_name": "Batman",
+    "region_slug": "batman",
+    "city_name": "Batman",
+    "city_slug": "batman"
+  },
+  "seo": {
+    "title": "Evsizler için yardım — Batman - No Home Help",
+    "description": "Batman: Barınma, yemek, sağlık, sosyal yardım, iş, belge ve güvenlik için doğrulanmış iletişim bilgileri."
+  },
+  "page": {
+    "heading": "Batman — evsizler için yardım",
+    "last_verified": "2026-12-09",
+    "urgent": "Acil tehlike, ağır yaralanma, şiddet veya yangın varsa aşağıdaki acil numaraları kullanın.",
+    "notice": "Yataklar, saatler ve koşullar değişebilir. Mümkünse gitmeden önce arayın. Hiçbir kayıt yatak, yemek, yardım, tedavi veya iş garantisi vermez.",
+    "intro": "İlk seçenek doluysa başka bir başvuru noktası ve sonraki güvenli alternatifi sorun. Sağlık, şiddet, engellilik, ileri yaş, çocuk veya hayvan ihtiyacını baştan söyleyin.",
+    "footer": "No Home Help listelenen hizmetlerden bağımsızdır. Değişiklikleri düzeltme bağlantısından bildirin."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Acil yardım ve ilk yönlendirme",
+      "entries": [
+        {
+          "id": "112-acil",
+          "title": "112 Acil Çağrı Merkezi",
+          "description": "Hayati tehlike, ağır hastalık, şiddet, yangın veya sokakta hipotermi riski için ücretsiz acil numara.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "112",
+          "website": "https://www.112.gov.tr/",
+          "hours": "7/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Gece barınma ve geçici konaklama",
+      "entries": [
+        {
+          "id": "evsizlere-konaklama-projesi",
+          "title": "Evsizlere Konaklama Projesi — SYDV",
+          "description": "Evsiz ve kimsesiz kişilerin kamu misafirhanesi, pansiyon veya otelde geçici konaklamasını değerlendiren resmî program.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://www.aile.gov.tr/media/302972/hizmet_rehber_sosyal_yardimlar_hizmetleri.pdf",
+          "hours": "",
+          "how_to_access": "Batman Merkez SYDV'ye şahsen başvurun; acil riskte 112."
+        },
+        {
+          "id": "batman-il-sosyal-hizmetler",
+          "title": "Batman Aile ve Sosyal Hizmetler İl Müdürlüğü",
+          "description": "Barınma, korunma ve sosyal hizmet ihtiyacı için değerlendirme ve yönlendirme. Merkez bir yatak garantisi vermez ancak uygun kurumu koordine edebilir.",
+          "last_verified": "2026-12-09",
+          "address": "Ziya Gökalp Mah. 80. Yıl Cad. No:14, Batman",
+          "phone": "0488 214 27 42 / 0488 213 16 45",
+          "website": "https://www.aile.tr/batman/kuruluslarimiz/",
+          "hours": "",
+          "how_to_access": "Mesai saatinde başvurun veya ALO 183'ü arayın."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Ücretsiz veya düşük ücretli yemek",
+      "entries": [
+        {
+          "id": "turk-kizilay-sosyal-hizmetler",
+          "title": "Türk Kızılay sosyal hizmetleri",
+          "description": "Yerel şube üzerinden gıda, giyim ve sosyal destek imkânlarını sorun. Yardım türü ve uygunluk şehre göre değişir.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://www.kizilay.org.tr/ne-yapiyoruz/sosyal-hizmetler",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Toplum ve dini kuruluşlar",
+      "entries": [
+        {
+          "id": "alo-183",
+          "title": "ALO 183 Sosyal Destek",
+          "description": "Aile, kadın, çocuk, engelli ve yaşlılar için sosyal destek ve yönlendirme hattı. Evsiz kalındığını ve güvenli konaklama ihtiyacını açıkça söyleyin.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "183",
+          "website": "https://www.aile.gov.tr/alo-183/",
+          "hours": "7/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Duş, çamaşır ve hijyen",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Giyim yardımı",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Sağlık hizmetleri",
+      "entries": [
+        {
+          "id": "mhrs-182",
+          "title": "MHRS ve ALO 182",
+          "description": "Kamu hastanesi randevusu ve sağlık kuruluşu bilgisi. Acil durumda 112'yi arayın; sigorta veya kimlik sorununuzu kayıt sırasında belirtin.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "182",
+          "website": "https://mhrs.gov.tr/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Ruh sağlığı ve bağımlılık",
+      "entries": []
+    },
+    {
+      "id": "public-facilities",
+      "title": "Kamusal tuvaletler ve gündüz hizmetleri",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Telefon şarjı ve internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Ulaşım",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Sosyal yardımlar",
+      "entries": [
+        {
+          "id": "sosyal-yardim-programlari",
+          "title": "Sosyal yardım programları",
+          "description": "Gıda, barınma, sağlık ve diğer desteklerin resmî açıklamaları. Başvuru çoğunlukla ikamet edilen yerdeki SYDV üzerinden değerlendirilir.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://www.aile.gov.tr/sygm/programlarimiz/sosyal-yardim-programlarimiz/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "İş ve mesleki destek",
+      "entries": [
+        {
+          "id": "iskur",
+          "title": "İŞKUR",
+          "description": "Ücretsiz iş arama, iş ve meslek danışmanlığı ve kurs bilgisi. İş sözü için para veya kimlik belgenizi bırakmayın.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://www.iskur.gov.tr/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ücretsiz hukuki yardım",
+      "entries": [
+        {
+          "id": "adli-yardim",
+          "title": "Adli yardım",
+          "description": "Maddi gücü olmayan kişiler için adli yardım bilgisi. Baro veya mahkeme gelir ve durum belgesi isteyebilir.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://adliyardim.adalet.gov.tr/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Kimlik ve belgeler",
+      "entries": [
+        {
+          "id": "nufus-kimlik",
+          "title": "Nüfus ve kimlik işlemleri",
+          "description": "Kimlik kartı, adres ve nüfus işlemleri için resmî bilgi. Sabit adresiniz yoksa sosyal hizmet görevlisinden başvuru desteği isteyin.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://www.nvi.gov.tr/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Yazışma adresi",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Eşya saklama",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Güvenlik ve aile içi şiddet",
+      "entries": [
+        {
+          "id": "kades-ve-siddet-destegi",
+          "title": "Şiddet durumunda ALO 183 ve KADES",
+          "description": "Aile içi şiddet, tehdit veya istismar için yönlendirme. Acil tehlikede 112; kadınlar KADES uygulamasını da kullanabilir.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "183",
+          "website": "https://www.aile.gov.tr/alo-183/",
+          "hours": "7/24",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Göçmenler ve uzman desteği",
+      "entries": [
+        {
+          "id": "unhcr-turkiye",
+          "title": "UNHCR Türkiye yardım sayfası",
+          "description": "Mülteciler ve sığınmacılar için kayıt, haklar, sağlık, eğitim ve güvenli destek bilgisi.",
+          "last_verified": "2026-12-09",
+          "address": "",
+          "phone": "",
+          "website": "https://help.unhcr.org/turkiye/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Gaziler için destek",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Evcil hayvanı olanlara yardım",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Diğer yararlı kaynaklar",
+      "entries": []
+    }
+  ]
+}
