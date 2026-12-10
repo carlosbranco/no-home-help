@@ -1,0 +1,300 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "de",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "AT",
+    "country_name": "Austria",
+    "country_local_name": "Österreich",
+    "country_slug": "austria",
+    "region_code": "07",
+    "region_name": "Tyrol",
+    "region_slug": "tyrol",
+    "city_name": "Innsbruck",
+    "city_slug": "innsbruck"
+  },
+  "seo": {
+    "title": "Innsbruck — Hilfe bei Wohnungslosigkeit - No Home Help",
+    "description": "Innsbruck: Geprüfte Kontakte für Notunterkunft, Essen, Gesundheit, Sozialleistungen, Arbeit, Dokumente und Sicherheit."
+  },
+  "page": {
+    "heading": "Innsbruck — Hilfe bei Wohnungslosigkeit",
+    "last_verified": "2026-12-10",
+    "urgent": "Bei akuter Lebensgefahr, schwerer Verletzung, Feuer oder Gewalt rufen Sie den Notruf.",
+    "notice": "Plätze, Öffnungszeiten und Voraussetzungen können sich ändern. Rufen Sie möglichst vorher an. Kein Eintrag garantiert einen Platz, eine Mahlzeit, Leistung oder Arbeit.",
+    "intro": "Wenn die erste Unterkunft voll ist, fragen Sie ausdrücklich nach der nächsten sicheren Möglichkeit und einer neuen Einschätzung. Nennen Sie Kinder, Schwangerschaft, Krankheit, Behinderung, Gewalt oder ein Tier.",
+    "footer": "No Home Help ist unabhängig von den genannten Stellen. Bitte melden Sie Änderungen über den Korrektur-Link."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Notfall und erste Anlaufstellen",
+      "entries": [
+        {
+          "id": "112-und-144-notruf",
+          "title": "112 und 144 — Notruf",
+          "description": "112 ist der Euronotruf; 144 erreicht die Rettung bei medizinischen Notfällen.",
+          "last_verified": "2026-12-10",
+          "address": "",
+          "phone": "112 / 144",
+          "website": "https://www.oesterreich.gv.at/themen/notfaelle_unfaelle_und_kriminalitaet/notrufnummern.html",
+          "hours": "24 Stunden",
+          "how_to_access": "Nennen Sie den genauen Ort und die akute Gefahr."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Notunterkunft und Zugang zu Wohnraum",
+      "entries": [
+        {
+          "id": "tsd-notschlafstelle",
+          "title": "TSD Notschlafstelle Innsbruck",
+          "description": "Kostenlose, ganzjährig geöffnete Schlafplätze für Erwachsene, getrennt nach Geschlecht, mit Dusche, Wäsche, Essen und Beratung. Keine Platzgarantie.",
+          "last_verified": "2026-12-10",
+          "address": "Schusterbergweg 73, 6020 Innsbruck",
+          "phone": "+43 660 412 5564",
+          "website": "https://www.tsd.gv.at/notschlafstellen/",
+          "hours": "Täglich 17:30–9:00",
+          "how_to_access": ""
+        },
+        {
+          "id": "rotes-kreuz-notschlafstelle",
+          "title": "Rotes Kreuz Innsbruck — Notschlafstelle",
+          "description": "Niederschwelliger Nachtplatz für Männer und Frauen; Zugangsvoraussetzungen und freien Platz vorher erfragen.",
+          "last_verified": "2026-12-10",
+          "address": "Richard-Berger-Straße 10, 6020 Innsbruck",
+          "phone": "0676 8314 4252 / 0676 8314 4253",
+          "website": "https://www.roteskreuz-innsbruck.at/service/gesundheit-soziale-dienste/notschlafstelle/",
+          "hours": "Täglich 18:00–8:00, Aufnahme bis 23:00",
+          "how_to_access": ""
+        },
+        {
+          "id": "mentlvilla",
+          "title": "Caritas Mentlvilla",
+          "description": "Notschlafstelle für wohnungslose Menschen mit Suchterkrankung, ohne Abstinenzpflicht. Aufnahme und Kapazität telefonisch klären.",
+          "last_verified": "2026-12-10",
+          "address": "Mentlgasse 20, 6020 Innsbruck",
+          "phone": "+43 512 564 351",
+          "website": "https://tirol.behoerdenkompass.at/wohnen.html",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Essen und Lebensmittelhilfe",
+      "entries": [
+        {
+          "id": "bahnhofsozialdienst",
+          "title": "Caritas Bahnhofsozialdienst",
+          "description": "Mahlzeiten, Beratung, Behördenhilfe und Vermittlung zu Schlafplätzen.",
+          "last_verified": "2026-12-10",
+          "address": "Heiliggeiststraße 16, 6020 Innsbruck",
+          "phone": "+43 676 8730 6293",
+          "website": "https://tirol.behoerdenkompass.at/wohnen.html",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Soziale und kirchliche Hilfe",
+      "entries": [
+        {
+          "id": "caritas-wegweiser",
+          "title": "Caritas Wegweiser",
+          "description": "Suche nach Caritas-Angeboten für Wohnen, Essen, Beratung, Gesundheit und soziale Notlagen.",
+          "last_verified": "2026-12-10",
+          "address": "",
+          "phone": "",
+          "website": "https://www.caritas.at/hilfe-angebote/",
+          "hours": "",
+          "how_to_access": "Wählen Sie das Bundesland und prüfen Sie Adresse und Öffnungszeit des Angebots."
+        },
+        {
+          "id": "nikado",
+          "title": "Nikado — niederschwellige Anlaufstelle",
+          "description": "Ganzjährige Anlaufstelle mit Beratung, Aufenthalt und Weitervermittlung für bedürftige Menschen.",
+          "last_verified": "2026-12-10",
+          "address": "Matthias-Schmid-Straße 10, Innsbruck",
+          "phone": "",
+          "website": "https://www.tsd.gv.at/nikado/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Dusche, Wäsche und Hygiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Kleidung",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Medizinische Hilfe",
+      "entries": [
+        {
+          "id": "1450-gesundheitsberatung",
+          "title": "1450 — Gesundheitsberatung",
+          "description": "Telefonische Gesundheitsberatung in Österreich für akute, nicht lebensbedrohliche Beschwerden.",
+          "last_verified": "2026-12-10",
+          "address": "",
+          "phone": "1450",
+          "website": "https://1450.at/",
+          "hours": "24 Stunden",
+          "how_to_access": "Rufen Sie 1450; bei Lebensgefahr 144 oder 112."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Psychische Krise und Sucht",
+      "entries": [
+        {
+          "id": "telefonseelsorge-142",
+          "title": "TelefonSeelsorge 142",
+          "description": "Kostenlose, vertrauliche Krisenhilfe und Gesprächsmöglichkeit in ganz Österreich.",
+          "last_verified": "2026-12-10",
+          "address": "",
+          "phone": "142",
+          "website": "https://www.telefonseelsorge.at/",
+          "hours": "24 Stunden",
+          "how_to_access": "Rufen Sie 142; bei akuter Lebensgefahr 144 oder 112."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Tagesaufenthalt und öffentliche Einrichtungen",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Telefon, Laden und Internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Mobilität",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Sozialleistungen und Beratung",
+      "entries": [
+        {
+          "id": "sozialhilfe-und-mindestsicherung",
+          "title": "Sozialhilfe und Mindestsicherung",
+          "description": "Offizielle Informationen zu Sozialhilfe, Voraussetzungen und zuständiger Landes- oder Gemeindestelle.",
+          "last_verified": "2026-12-10",
+          "address": "",
+          "phone": "",
+          "website": "https://www.oesterreich.gv.at/de/themen/hilfe_und_finanzielle_unterstuetzung_erhalten/4/Seite.1693914",
+          "hours": "",
+          "how_to_access": "Wenden Sie sich an die Sozialberatung der Stadt und stellen Sie den Antrag kostenlos."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Arbeit und Einkommen",
+      "entries": [
+        {
+          "id": "ams-arbeit-und-arbeitslosigkeit",
+          "title": "AMS — Arbeit und Arbeitslosigkeit",
+          "description": "Stellensuche, Vormerkung, Beratung und Informationen zu Leistungen des Arbeitsmarktservice.",
+          "last_verified": "2026-12-10",
+          "address": "",
+          "phone": "050904940",
+          "website": "https://www.ams.at/arbeitsuchende",
+          "hours": "",
+          "how_to_access": "Melden Sie sich beim AMS; fragen Sie bei fehlendem Internetzugang nach persönlicher Unterstützung."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Rechtliche Hilfe",
+      "entries": [
+        {
+          "id": "arbeiterkammer-beratung",
+          "title": "Arbeiterkammer — Beratung",
+          "description": "Kostenlose Beratung für Mitglieder zu Arbeit, Sozialrecht, Konsumentenschutz und Wohnen.",
+          "last_verified": "2026-12-10",
+          "address": "",
+          "phone": "",
+          "website": "https://www.arbeiterkammer.at/beratung/index.html",
+          "hours": "",
+          "how_to_access": "Wählen Sie das Bundesland und vereinbaren Sie bei Bedarf einen Termin."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Ausweis und Dokumente",
+      "entries": []
+    },
+    {
+      "id": "mail",
+      "title": "Postadresse",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Gepäckaufbewahrung",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Sicherheit und Gewalt",
+      "entries": [
+        {
+          "id": "frauenhelpline-gegen-gewalt",
+          "title": "Frauenhelpline gegen Gewalt",
+          "description": "Kostenlose, anonyme und mehrsprachige Beratung für Frauen, die von Gewalt betroffen sind.",
+          "last_verified": "2026-12-10",
+          "address": "",
+          "phone": "0800222555",
+          "website": "https://www.frauenhelpline.at/",
+          "hours": "24 Stunden",
+          "how_to_access": "Rufen Sie an; bei unmittelbarer Gefahr 133 oder 112."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Spezialisierte Hilfe",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Veteranenhilfe",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Hilfe mit Tieren",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Weitere hilfreiche Angebote",
+      "entries": []
+    }
+  ]
+}
