@@ -1,0 +1,324 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es-EC",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "EC",
+    "country_name": "Ecuador",
+    "country_local_name": "Ecuador",
+    "country_slug": "ecuador",
+    "region_code": "14",
+    "region_name": "Manabí",
+    "region_slug": "manabi",
+    "city_name": "Manta",
+    "city_slug": "manta"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Manta - No Home Help",
+    "description": "Contactos verificados en Manta para albergue, comida, salud, prestaciones, empleo, documentos y derechos."
+  },
+  "page": {
+    "heading": "Manta — ayuda para personas sin hogar",
+    "last_verified": "2026-12-11",
+    "urgent": "Si hay peligro inmediato, lesión grave, violencia o incendio, usa los números de emergencia que aparecen abajo.",
+    "notice": "Las plazas, horarios y requisitos pueden cambiar. Llama antes cuando sea posible. Ninguna ficha garantiza cama, comida, prestación, tratamiento o empleo.",
+    "intro": "Si la primera opción está llena, pide otra puerta de entrada y la siguiente alternativa segura. Explica necesidades de salud, violencia, discapacidad, edad avanzada, menores o animales.",
+    "footer": "No Home Help es independiente de los servicios citados. Informa cualquier cambio mediante el enlace de corrección."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergencias y orientación inmediata",
+      "entries": [
+        {
+          "id": "ecu-911",
+          "title": "ECU 911 — emergencias",
+          "description": "Llama por urgencia médica, violencia, incendio, accidente o peligro inmediato. Indica primero la ubicación exacta.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "911",
+          "website": "https://www.ecu911.gob.ec/gestion-de-la-atencion-de-emergencias/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Albergue y atención de calle",
+      "entries": [
+        {
+          "id": "familia-solidaria",
+          "title": "Casa de Acogida Familia Solidaria — Cáritas Manta",
+          "description": "Alojamiento temporal para familias completas y mujeres con niñas, niños o adolescentes. Es un recurso especializado en movilidad humana; el ingreso depende de entrevista, perfil y cupo.",
+          "last_verified": "2026-12-11",
+          "address": "Av. 3 entre calles 14 y 15, edificio Familia Solidaria, 2.º piso, Manta",
+          "phone": "099 278 6072",
+          "website": "https://migrasegura.org/informacao/albergues-viaje/",
+          "hours": "Lunes a viernes, 08:30–15:30",
+          "how_to_access": "Llama o acude primero a Cáritas Manta. Explica quiénes integran el grupo familiar y que necesitas alojamiento."
+        },
+        {
+          "id": "caritas-manta-derivacion",
+          "title": "Cáritas Manta — orientación y derivación",
+          "description": "Atención humanitaria, orientación social y derivación para personas migrantes, refugiadas y familias vulnerables. No es una cama garantizada, pero puede comprobar la Casa Familia Solidaria u otra alternativa disponible.",
+          "last_verified": "2026-12-11",
+          "address": "Av. 3 entre calles 14 y 15, edificio Familia Solidaria, 2.º piso, Manta",
+          "phone": "099 278 6072",
+          "website": "https://migrasegura.org/informacao/alimentacion/",
+          "hours": "Lunes a viernes, 09:00–16:00",
+          "how_to_access": "Llama antes si puedes; indica si hay menores, embarazo, discapacidad, enfermedad o riesgo de violencia."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Comida y ayuda alimentaria",
+      "entries": [
+        {
+          "id": "caritas-ecuador",
+          "title": "Cáritas Ecuador — red local",
+          "description": "Pregunta a la diócesis o parroquia local por alimentación, ropa, medicamentos o derivación disponible. Confirma antes de desplazarte.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://caritasecuador.org/contacto/",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "comedor-caritas-manta",
+          "title": "Comedor Comunitario Cáritas Manta",
+          "description": "Pregunta por comida preparada y apoyo alimentario disponible ese día. La atención y los cupos pueden cambiar.",
+          "last_verified": "2026-12-11",
+          "address": "Av. 3 entre calles 14 y 15, Manta",
+          "phone": "099 278 6072",
+          "website": "https://migrasegura.org/informacao/alimentacion/",
+          "hours": "Lunes a viernes; confirma el horario",
+          "how_to_access": "Confirma antes de desplazarte."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Ayuda comunitaria y religiosa",
+      "entries": [
+        {
+          "id": "red-caritas",
+          "title": "Red Cáritas y parroquias",
+          "description": "Apoyo comunitario que varía por localidad. Solicita el contacto de la sede más cercana y pregunta qué puede ofrecer ese día.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://caritasecuador.org/contacto/",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "caritas-manta",
+          "title": "Pastoral Social Cáritas Manta",
+          "description": "Puede orientar sobre alimentos, ropa, atención psicosocial, movilidad humana y otros apoyos de la red diocesana.",
+          "last_verified": "2026-12-11",
+          "address": "Av. 3 entre calles 14 y 15, Manta",
+          "phone": "099 278 6072",
+          "website": "https://www.caritasecuador.org/contacto/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa y abrigo",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención de salud",
+      "entries": [
+        {
+          "id": "salud-171",
+          "title": "Línea 171 — salud pública",
+          "description": "Citas e información de salud. Para una emergencia médica o peligro inmediato usa ECU 911.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "171",
+          "website": "https://www.salud.gob.ec/agendamiento-de-citas-medicas/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "salud-mental-msp",
+          "title": "Ministerio de Salud Pública — salud mental",
+          "description": "Solicita en el 171 orientación hacia atención de salud mental o el centro público correspondiente. En una crisis con peligro inmediato llama al 911.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "171",
+          "website": "https://www.salud.gob.ec/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Instalaciones públicas y centros de día",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y apoyo social",
+      "entries": [
+        {
+          "id": "bonos-mies",
+          "title": "Bonos y pensiones del MIES",
+          "description": "Información oficial sobre bonos y pensiones. La consulta o registro no garantiza asignación inmediata.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://www.inclusion.gob.ec/bonos-y-pensiones/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Empleo y formación",
+      "entries": [
+        {
+          "id": "encuentra-empleo",
+          "title": "Encuentra Empleo",
+          "description": "Portal público de vacantes y servicios de empleo. No pagues por postular ni por una promesa de trabajo.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://encuentraempleo.trabajo.gob.ec/socioEmpleo-war/paginas/index.jsf",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ayuda jurídica y derechos",
+      "entries": [
+        {
+          "id": "defensoria-publica",
+          "title": "Defensoría Pública",
+          "description": "Asistencia jurídica gratuita según el caso y los criterios del servicio. Explica si no tienes documentos, teléfono o domicilio.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://www.defensoria.gob.ec/?page_id=22777",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificación",
+      "entries": [
+        {
+          "id": "registro-civil",
+          "title": "Registro Civil",
+          "description": "Información sobre cédula, inscripción y certificados. Los servicios sociales pueden orientar si faltan documentos o medios de pago.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://www.registrocivil.gob.ec/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Guardar pertenencias",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Seguridad y violencia de género",
+      "entries": [
+        {
+          "id": "violencia-911",
+          "title": "Violencia de género — ECU 911",
+          "description": "En peligro inmediato llama al 911 y pide activación de la ruta de protección. Solicita un lugar seguro y no informes tu ubicación al agresor.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "911",
+          "website": "https://www.ecu911.gob.ec/gestion-de-la-atencion-de-emergencias/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": [
+        {
+          "id": "acnur-ecuador",
+          "title": "ACNUR Ecuador — ayuda para personas refugiadas",
+          "description": "Directorio de oficinas y organizaciones para personas refugiadas, solicitantes de asilo o en movilidad humana.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://help.unhcr.org/ecuador/donde-encontrar-ayuda/oficinas-acnur/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Apoyo a veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}

@@ -1,0 +1,312 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es-MX",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "MX",
+    "country_name": "Mexico",
+    "country_local_name": "México",
+    "country_slug": "mexico",
+    "region_code": "02",
+    "region_name": "Baja California",
+    "region_slug": "baja-california",
+    "city_name": "Ensenada",
+    "city_slug": "ensenada"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Ensenada - No Home Help",
+    "description": "Contactos verificados en Ensenada para albergue, comida, salud, prestaciones, empleo, documentos y derechos."
+  },
+  "page": {
+    "heading": "Ensenada — ayuda para personas sin hogar",
+    "last_verified": "2026-12-11",
+    "urgent": "Si hay peligro inmediato, lesión grave, violencia o incendio, usa los números de emergencia que aparecen abajo.",
+    "notice": "Las plazas, horarios y requisitos pueden cambiar. Llama antes cuando sea posible. Ninguna ficha garantiza cama, comida, prestación, tratamiento o empleo.",
+    "intro": "Si la primera opción está llena, pide otra puerta de entrada y la siguiente alternativa segura. Explica necesidades de salud, violencia, discapacidad, edad avanzada, menores o animales.",
+    "footer": "No Home Help es independiente de los servicios citados. Informa cualquier cambio mediante el enlace de corrección."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergencias y orientación inmediata",
+      "entries": [
+        {
+          "id": "emergencias-911",
+          "title": "911 — emergencias",
+          "description": "Llama por una urgencia médica, violencia, incendio, accidente o peligro inmediato. Da primero la ubicación exacta y un punto de referencia.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "911",
+          "website": "https://www.gob.mx/911",
+          "hours": "24 horas",
+          "how_to_access": "La llamada es gratuita."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Albergue y atención de calle",
+      "entries": [
+        {
+          "id": "san-vicente-ensenada",
+          "title": "Albergue San Vicente",
+          "description": "Alojamiento para mujeres, hombres y grupos de adultos con niñas o niños, con acceso sujeto a cupo y valoración.",
+          "last_verified": "2026-12-11",
+          "address": "Calle Novena 691, colonia Bustamante, Ensenada",
+          "phone": "646 176 0306",
+          "website": "https://static1.squarespace.com/static/5c27d16acc8fed340f5b72c0/t/678efb1107c1ca66921b36f1/1737423635399/Updated%2BDirectorio%2BFolleto%2B-%2BAlbergues%2By%2BCasas%2B_%2BActualizada%2B20-1-2025.pdf",
+          "hours": "Recepción indicada: todos los días, 16:30–19:00",
+          "how_to_access": "Llama antes y pregunta por espacio y documentos requeridos."
+        },
+        {
+          "id": "casa-oracion-migrante",
+          "title": "Casa de Oración del Migrante",
+          "description": "Albergue para personas migrantes en Ensenada. El acceso depende del perfil y de la capacidad disponible.",
+          "last_verified": "2026-12-11",
+          "address": "Calle Esmeralda 499, entre Jalisco e Industrial, Ensenada",
+          "phone": "664 693 8546",
+          "website": "https://static1.squarespace.com/static/5c27d16acc8fed340f5b72c0/t/678efb1107c1ca66921b36f1/1737423635399/Updated%2BDirectorio%2BFolleto%2B-%2BAlbergues%2By%2BCasas%2B_%2BActualizada%2B20-1-2025.pdf",
+          "hours": "24 horas según el directorio; confirma",
+          "how_to_access": "Llama antes de desplazarte."
+        },
+        {
+          "id": "atencion-calle-ensenada",
+          "title": "Atención municipal a grupos vulnerables",
+          "description": "El Ayuntamiento canaliza voluntariamente a personas en situación de calle hacia albergues y tratamiento. Es una ruta de derivación, no una cama directa.",
+          "last_verified": "2026-12-11",
+          "address": "Ensenada",
+          "phone": "646 194 6747",
+          "website": "https://www.ensenada.gob.mx/?p=28024",
+          "hours": "",
+          "how_to_access": "Llama para solicitar abordaje y explicar si hay una necesidad médica o de alojamiento urgente."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Comida y ayuda alimentaria",
+      "entries": [
+        {
+          "id": "bancos-alimentos-mexico",
+          "title": "Red de Bancos de Alimentos de México",
+          "description": "Directorio nacional de bancos de alimentos. La entrega, requisitos y cobertura dependen de cada sede; confirma antes de desplazarte.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://bamx.org.mx/",
+          "hours": "",
+          "how_to_access": ""
+        },
+        {
+          "id": "corralito",
+          "title": "Comedor Comunitario El Corralito",
+          "description": "Comedor que atiende a personas en situación de calle, mayores y personas deportadas. Confirma el horario antes de acudir.",
+          "last_verified": "2026-12-11",
+          "address": "Calle Novena y Castillo, Ensenada",
+          "phone": "",
+          "website": "https://www.ensenada.gob.mx/?p=28024",
+          "hours": "Atención diaria; confirma horario",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Ayuda comunitaria y religiosa",
+      "entries": [
+        {
+          "id": "caritas-mexicana",
+          "title": "Cáritas Mexicana — red local",
+          "description": "Busca la Cáritas diocesana o parroquia más cercana y pregunta por comida, ropa, medicamentos o canalización disponibles ese día.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://caritasmexicana.org/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa y abrigo",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención de salud",
+      "entries": [
+        {
+          "id": "imss-bienestar",
+          "title": "IMSS-Bienestar — atención pública de salud",
+          "description": "Orienta y presta atención en unidades públicas a personas sin seguridad social. En una emergencia grave llama primero al 911.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "800 298 1150",
+          "website": "https://www.imssbienestar.gob.mx/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "linea-de-la-vida",
+          "title": "Línea de la Vida",
+          "description": "Orientación gratuita y confidencial para crisis emocional, riesgo suicida y consumo de alcohol u otras drogas. Si el peligro es inmediato o hay sobredosis, llama al 911.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "800 911 2000",
+          "website": "https://www.gob.mx/conasama/articulos/linea-de-la-vida-800-911-2000",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Instalaciones públicas y centros de día",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y apoyo social",
+      "entries": [
+        {
+          "id": "programas-bienestar",
+          "title": "Programas para el Bienestar",
+          "description": "Portal oficial para consultar apoyos sociales y reglas vigentes. No pagues a intermediarios; la inscripción no garantiza un pago inmediato.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://programasparaelbienestar.gob.mx/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Empleo y formación",
+      "entries": [
+        {
+          "id": "servicio-nacional-empleo",
+          "title": "Servicio Nacional de Empleo",
+          "description": "Orientación laboral, vinculación con vacantes y centros de empleo. El servicio es gratuito: nunca pagues por una vacante.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "800 841 2020",
+          "website": "https://www.gob.mx/stps/es/acciones-y-programas/servicio-nacional-de-empleo-99031",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ayuda jurídica y derechos",
+      "entries": [
+        {
+          "id": "defensoria-publica-federal",
+          "title": "Instituto Federal de Defensoría Pública",
+          "description": "Asesoría y representación jurídica federal gratuita. Explica si no tienes identificación, domicilio o dinero para un abogado.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "800 224 2426",
+          "website": "https://ifdp.oaj.gob.mx/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificación",
+      "entries": [
+        {
+          "id": "consulta-curp",
+          "title": "CURP — consulta e impresión",
+          "description": "Consulta e imprime gratuitamente la CURP. Si los datos son incorrectos o no puedes completar el trámite, pide apoyo en Registro Civil o DIF.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://www.gob.mx/curp/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Guardar pertenencias",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Seguridad y violencia de género",
+      "entries": [
+        {
+          "id": "violencia-mujeres-911",
+          "title": "Violencia contra las mujeres — 911",
+          "description": "En peligro inmediato llama al 911. Para orientación y servicios locales, pide al DIF o al instituto estatal de las mujeres la ruta vigente y un refugio seguro.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "911",
+          "website": "https://www.gob.mx/inmujeres/acciones-y-programas/vida-sin-violencia",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Apoyo a veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}

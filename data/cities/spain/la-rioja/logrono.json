@@ -1,0 +1,345 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "es-ES",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Europe",
+    "country_code": "ES",
+    "country_name": "Spain",
+    "country_local_name": "España",
+    "country_slug": "spain",
+    "region_code": "27",
+    "region_name": "La Rioja",
+    "region_slug": "la-rioja",
+    "city_name": "Logroño",
+    "city_slug": "logrono"
+  },
+  "seo": {
+    "title": "Ayuda para personas sin hogar en Logroño - No Home Help",
+    "description": "Contactos verificados en Logroño para albergue, comida, salud, prestaciones, empleo, documentos y derechos."
+  },
+  "page": {
+    "heading": "Logroño — ayuda para personas sin hogar",
+    "last_verified": "2026-12-11",
+    "urgent": "Si hay peligro inmediato, lesión grave, violencia o incendio, usa los números de emergencia que aparecen abajo.",
+    "notice": "Las plazas, horarios y requisitos pueden cambiar. Llama antes cuando sea posible. Ninguna ficha garantiza cama, comida, prestación, tratamiento o empleo.",
+    "intro": "Si la primera opción está llena, pide otra puerta de entrada y la siguiente alternativa segura. Explica necesidades de salud, violencia, discapacidad, edad avanzada, menores o animales.",
+    "footer": "No Home Help es independiente de los servicios citados. Informa cualquier cambio mediante el enlace de corrección."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Ayuda urgente y orientación",
+      "entries": [
+        {
+          "id": "112-emergencias",
+          "title": "112 — emergencias",
+          "description": "Llama ante peligro inmediato, lesión grave, incendio, sobredosis o delito en curso. Es gratuito y coordina los servicios de emergencia.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "112",
+          "website": "https://europa.eu/youreurope/citizens/travel/security-and-emergencies/emergency/index_es.htm",
+          "hours": "24 horas",
+          "how_to_access": "Di la dirección o punto reconocible, qué ocurre y cuántas personas necesitan ayuda."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Alojamiento de emergencia y vivienda",
+      "entries": [
+        {
+          "id": "centro-acogida-logrono",
+          "title": "Centro Municipal de Acogida",
+          "description": "Alojamiento y manutención temporal para personas sin recursos ni alojamiento, con atención social orientada a la inclusión.",
+          "last_verified": "2026-12-11",
+          "address": "Calle Herrerías 22, 26001 Logroño",
+          "phone": "941 262 247",
+          "website": "https://logrono.es/es/-/centro-municipal-de-acogida-1",
+          "hours": "Atención social en franjas de mañana y tarde; llama",
+          "how_to_access": "Llama o acude para valoración; las plazas son limitadas."
+        },
+        {
+          "id": "servicios-sociales-logrono",
+          "title": "Servicios Sociales — emergencia y derivación",
+          "description": "Orienta a residentes y personas de paso hacia alojamiento, comedor y prestaciones. No es una cama directa.",
+          "last_verified": "2026-12-11",
+          "address": "Centro Municipal de Acogida, Calle Herrerías 22",
+          "phone": "010; 941 262 247",
+          "website": "https://sedeelectronica.logrono.es/wps/portal/web/%21ut/p/c4/04_SB8K8xLLM9MSSzPy8xBz9CP0os3hDIwNHJydDRwMDN08zA08_EwMjFzNvYwNXU_2CbEdFAEDLYaw%21/?WCM_GLOBAL_CONTEXT=%2Fwps%2Fwcm%2Fconnect%2Fsedeelectronica%2Fsedeelectronica%2Ftramites%2F2894",
+          "hours": "Lunes a viernes, 11:00–13:00 y 17:00–19:00; confirma",
+          "how_to_access": "Personas de paso pueden presentarse en el Centro Municipal de Acogida."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Comida y alimentos",
+      "entries": [
+        {
+          "id": "bancos-de-alimentos-fesbal",
+          "title": "Bancos de Alimentos — localizar una entidad",
+          "description": "La red informa de bancos de alimentos provinciales. Normalmente la entrega se realiza mediante entidades sociales y puede requerir derivación.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://www.fesbal.org.es/",
+          "hours": "",
+          "how_to_access": "Busca el banco provincial y pregunta qué entidad puede valorar y tramitar la ayuda en tu zona."
+        },
+        {
+          "id": "cocina-economica-logrono",
+          "title": "Cocina Económica de Logroño",
+          "description": "Comidas y cenas todos los días del año. El acceso puede requerir vale o valoración de Servicios Sociales según la situación.",
+          "last_verified": "2026-12-11",
+          "address": "Calle Rodríguez Paterna 21, 26001 Logroño",
+          "phone": "941 251 730",
+          "website": "https://www.cocina-economica.com/que-hacemos/comedor-social/",
+          "hours": "Comida 13:15; cena 20:00; confirma",
+          "how_to_access": "Pregunta en el Centro Municipal de Acogida por el vale si no tienes medios."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Apoyo comunitario",
+      "entries": [
+        {
+          "id": "caritas-ayuda",
+          "title": "Cáritas — acogida y ayuda cercana",
+          "description": "La red diocesana ofrece acogida, orientación y, según la localidad, alimentos, ropa, alojamiento o apoyo de vivienda. Los recursos y horarios cambian por sede.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://www.caritas.es/",
+          "hours": "",
+          "how_to_access": "Usa el buscador de Cáritas diocesanas, llama antes y pregunta por el punto de acogida más cercano."
+        },
+        {
+          "id": "cruz-roja-ayuda",
+          "title": "Cruz Roja — atención a personas vulnerables",
+          "description": "Puede orientar sobre necesidades básicas, empleo, salud, migración y otros programas. Cada asamblea dispone de servicios distintos.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "900221122",
+          "website": "https://www2.cruzroja.es/",
+          "hours": "",
+          "how_to_access": "Llama o localiza la asamblea más cercana; explica la necesidad urgente y dónde te encuentras."
+        },
+        {
+          "id": "caritas-la-rioja",
+          "title": "Cáritas La Rioja",
+          "description": "Acogida y orientación para personas en exclusión; pregunta por apoyo material, vivienda, empleo o derivación.",
+          "last_verified": "2026-12-11",
+          "address": "Calle Marqués de San Nicolás 35, Logroño",
+          "phone": "941 252 340",
+          "website": "https://www.caritas.es/larioja/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Duchas, lavandería e higiene",
+      "entries": []
+    },
+    {
+      "id": "clothing",
+      "title": "Ropa y calzado",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atención sanitaria",
+      "entries": [
+        {
+          "id": "informacion-sanitaria-publica",
+          "title": "Sistema Nacional de Salud — orientación sanitaria",
+          "description": "Información sobre acceso a atención primaria, urgencias y tarjeta sanitaria. En una urgencia vital no retrases la atención por falta de documentos.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://www.sanidad.gob.es/profesionales/prestacionesSanitarias/CarteraDeServicios/home.htm",
+          "hours": "",
+          "how_to_access": "Pregunta en el centro de salud más cercano o en servicios sociales qué documentación alternativa puede aceptarse."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Salud mental y adicciones",
+      "entries": [
+        {
+          "id": "linea-024",
+          "title": "024 — atención a la conducta suicida",
+          "description": "Línea nacional gratuita, confidencial y disponible para personas con pensamientos suicidas y para familiares. Si existe peligro inmediato, llama al 112.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "024",
+          "website": "https://www.sanidad.gob.es/linea024/home.htm",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Espacios públicos útiles",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Teléfono, carga e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Prestaciones y servicios sociales",
+      "entries": [
+        {
+          "id": "ingreso-minimo-vital",
+          "title": "Ingreso Mínimo Vital",
+          "description": "Prestación de la Seguridad Social para hogares con ingresos y patrimonio bajos. Exige solicitud y comprobación de requisitos; no es una ayuda inmediata.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "020",
+          "website": "https://imv.seg-social.es/",
+          "hours": "",
+          "how_to_access": "Usa el simulador o pide cita con la Seguridad Social. Si no tienes dirección estable, solicita apoyo de servicios sociales."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Trabajo y formación",
+      "entries": [
+        {
+          "id": "sepe-empleo",
+          "title": "SEPE — prestaciones y búsqueda de empleo",
+          "description": "Información sobre prestaciones por desempleo, inscripción, formación y ofertas. Algunas gestiones requieren cita, identificación o inscripción autonómica.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "060",
+          "website": "https://www.sepe.es/HomeSepe/",
+          "hours": "",
+          "how_to_access": "Pide una cita o ayuda presencial si no tienes internet, teléfono estable o documentos completos."
+        },
+        {
+          "id": "empleate-portal",
+          "title": "Empléate — ofertas de trabajo",
+          "description": "Portal público de ofertas de empleo y formación. Nunca pagues por una entrevista y no entregues documentos originales a un supuesto empleador.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://empleate.gob.es/empleo/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ayuda jurídica",
+      "entries": [
+        {
+          "id": "asistencia-juridica-gratuita",
+          "title": "Asistencia jurídica gratuita",
+          "description": "Las personas sin recursos suficientes pueden solicitar abogado y otras prestaciones si cumplen los requisitos. La concesión no es automática.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://www.mjusticia.gob.es/es/ciudadania/tramites/asistencia-juridica-gratuita",
+          "hours": "",
+          "how_to_access": "Pregunta en el Colegio de la Abogacía o juzgado de tu ciudad por el Servicio de Orientación Jurídica."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos y empadronamiento",
+      "entries": []
+    },
+    {
+      "id": "mail",
+      "title": "Correo y dirección postal",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Consigna y pertenencias",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Violencia, abuso y seguridad",
+      "entries": [
+        {
+          "id": "telefono-016",
+          "title": "016 — violencia contra las mujeres",
+          "description": "Información, asesoramiento jurídico y atención psicosocial ante violencia contra las mujeres. No aparece en la factura, aunque conviene borrar el registro del teléfono.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "016",
+          "website": "https://violenciagenero.igualdad.gob.es/informacionUtil/recursos/telefono016/",
+          "hours": "24 horas",
+          "how_to_access": "En peligro inmediato llama al 112. También admite WhatsApp en el 600 000 016 y chat web."
+        },
+        {
+          "id": "trata-explotacion",
+          "title": "Atención ante trata o explotación",
+          "description": "La Policía Nacional mantiene un canal confidencial para comunicar trata de personas y explotación. En peligro inmediato llama al 112.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "900105090",
+          "website": "https://www.policia.es/_es/colabora_trata.php",
+          "hours": "24 horas",
+          "how_to_access": "También puede usarse trata@policia.es. No confrontes a la persona que controla a la víctima."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoyo especializado",
+      "entries": [
+        {
+          "id": "cear-refugio-asilo",
+          "title": "CEAR — asilo y refugio",
+          "description": "Orientación para personas solicitantes de asilo, refugiadas o apátridas. Las citas, plazas y programas dependen de cada delegación.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://www.cear.es/",
+          "hours": "",
+          "how_to_access": "Consulta la delegación más cercana y confirma si atiende con cita o por derivación."
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ayuda con animales",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Otros recursos útiles",
+      "entries": []
+    }
+  ]
+}

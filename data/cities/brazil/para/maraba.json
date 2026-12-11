@@ -1,0 +1,335 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "pt-BR",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "BR",
+    "country_name": "Brazil",
+    "country_local_name": "Brasil",
+    "country_slug": "brazil",
+    "region_code": "16",
+    "region_name": "Pará",
+    "region_slug": "para",
+    "city_name": "Marabá",
+    "city_slug": "maraba"
+  },
+  "seo": {
+    "title": "Ajuda para pessoas em situação de rua em Marabá - No Home Help",
+    "description": "Contatos verificados em Marabá para acolhimento, alimentação, saúde, benefícios, trabalho, documentos e direitos."
+  },
+  "page": {
+    "heading": "Marabá — ajuda para pessoas em situação de rua",
+    "last_verified": "2026-12-11",
+    "urgent": "Em perigo imediato, lesão grave, violência ou incêndio, use os números de emergência abaixo.",
+    "notice": "Vagas, horários e critérios podem mudar. Ligue antes quando possível. Nenhuma ficha garante cama, refeição, benefício, tratamento ou emprego.",
+    "intro": "Se a primeira opção estiver lotada, peça outra porta de entrada e a próxima alternativa segura. Informe problemas de saúde, violência, deficiência, idade avançada, crianças ou animais.",
+    "footer": "No Home Help é independente das entidades listadas. Informe qualquer alteração pelo link de correção."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergência e orientação imediata",
+      "entries": [
+        {
+          "id": "samu-192",
+          "title": "SAMU — emergência médica",
+          "description": "Ligue em caso de inconsciência, falta de ar, dor forte no peito, convulsão, sangramento grave, overdose ou outra urgência médica.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "192",
+          "website": "https://www.gov.br/saude/pt-br/composicao/saes/samu-192",
+          "hours": "24 horas",
+          "how_to_access": ""
+        },
+        {
+          "id": "policia-e-bombeiros",
+          "title": "Polícia Militar e Bombeiros",
+          "description": "Polícia Militar: 190. Bombeiros: 193. Use para violência, crime em andamento, incêndio, resgate ou perigo físico imediato.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "190 / 193",
+          "website": "https://www.gov.br/mcom/pt-br/noticias/2026/setembro/emergencia-voce-sabe-para-quem-ligar-quando-precisa-de-ajuda/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Acolhimento e atendimento de rua",
+      "entries": [
+        {
+          "id": "acolhimento-pop-maraba",
+          "title": "Espaço de Acolhimento Provisório para Pessoas Adultas em Situação de Rua",
+          "description": "Serviço de acolhimento provisório para adultos e famílias. A entrada depende de avaliação e capacidade.",
+          "last_verified": "2026-12-11",
+          "address": "Folha 28, Quadra 19, Lote 12, Nova Marabá",
+          "phone": "(94) 3322-1877",
+          "website": "https://territoriosemrede.org.br/wp-content/uploads/2023/11/2023_TR_guia-de-servicos-sociais-maraba_digital-1.pdf",
+          "hours": "Segunda a sexta, 08:00–18:00 para atendimento",
+          "how_to_access": "Ligue antes e peça orientação sobre acolhimento noturno e vaga."
+        },
+        {
+          "id": "centro-pop-maraba",
+          "title": "Centro POP Marabá",
+          "description": "Atendimento especializado e abordagem social para pessoas em situação de rua, com higiene, alimentação, documentos e encaminhamentos.",
+          "last_verified": "2026-12-11",
+          "address": "Nova Marabá; confirme o lote pelo telefone, pois documentos municipais apresentam numeração diferente",
+          "phone": "(94) 3322-1877",
+          "website": "https://territoriosemrede.org.br/wp-content/uploads/2023/11/2023_TR_guia-de-servicos-sociais-maraba_digital-1.pdf",
+          "hours": "Segunda a sexta, 08:00–18:00",
+          "how_to_access": "Confirme o endereço antes de sair."
+        },
+        {
+          "id": "seaspac-maraba",
+          "title": "SEASPAC — rede de acolhimento",
+          "description": "Secretaria municipal responsável pelo Centro POP e acolhimento. Use como segunda porta se não conseguir contato com a unidade; não é cama garantida.",
+          "last_verified": "2026-12-11",
+          "address": "Marabá",
+          "phone": "",
+          "website": "https://maraba.pa.gov.br/secretarias/seaspac/",
+          "hours": "Horário administrativo",
+          "how_to_access": "Peça o contato vigente do Centro POP/Acolhimento para adultos em situação de rua."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Alimentação",
+      "entries": [
+        {
+          "id": "alimentacao-centro-pop-maraba",
+          "title": "Alimentação — Centro POP",
+          "description": "O Centro POP pode oferecer refeições dentro do atendimento gratuito e orientar sobre segurança alimentar.",
+          "last_verified": "2026-12-11",
+          "address": "Nova Marabá",
+          "phone": "(94) 3322-1877",
+          "website": "https://www.gov.br/pt-br/servicos/acessar-centro-pop-centro-de-referencia-especializado-para-populacao-em-situacao-de-rua",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Ajuda comunitária e religiosa",
+      "entries": [
+        {
+          "id": "caritas-brasileira",
+          "title": "Cáritas Brasileira — rede local",
+          "description": "A rede católica mantém iniciativas que variam por diocese. Use o diretório para localizar a Cáritas ou paróquia mais próxima e confirmar alimentação, roupa ou encaminhamento disponível.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://caritas.org.br/",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "hygiene",
+      "title": "Banho, lavanderia e higiene",
+      "entries": [
+        {
+          "id": "higiene-centro-pop-maraba",
+          "title": "Higiene e lavanderia — Centro POP",
+          "description": "Serviços básicos para pessoas em situação de rua; confirme a disponibilidade local.",
+          "last_verified": "2026-12-11",
+          "address": "Nova Marabá",
+          "phone": "(94) 3322-1877",
+          "website": "https://www.gov.br/pt-br/servicos/acessar-centro-pop-centro-de-referencia-especializado-para-populacao-em-situacao-de-rua",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Roupas e agasalhos",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Atendimento de saúde",
+      "entries": [
+        {
+          "id": "disque-saude-136",
+          "title": "Disque Saúde — 136",
+          "description": "Orientação sobre o SUS, unidades e programas de saúde. Uma emergência médica deve ser encaminhada ao SAMU pelo 192.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "136",
+          "website": "https://www.gov.br/saude/pt-br/canais-de-atendimento/ouvsus",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Saúde mental e dependência",
+      "entries": [
+        {
+          "id": "cvv-188",
+          "title": "CVV — apoio emocional",
+          "description": "Escuta sigilosa e gratuita para sofrimento emocional e prevenção do suicídio. Em risco imediato, ligue 192 ou 190.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "188",
+          "website": "https://cvv.org.br/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Equipamentos públicos e centros de dia",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Telefone, carregamento e internet",
+      "entries": []
+    },
+    {
+      "id": "transport",
+      "title": "Transporte",
+      "entries": []
+    },
+    {
+      "id": "benefits",
+      "title": "Benefícios e assistência social",
+      "entries": [
+        {
+          "id": "cadastro-unico",
+          "title": "Cadastro Único",
+          "description": "Cadastro usado por programas sociais. Pessoas em situação de rua têm procedimentos específicos; procure CRAS, Centro POP ou posto municipal. O cadastro não garante benefício automático.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "121",
+          "website": "https://www.gov.br/mds/pt-br/acoes-e-programas/cadastro-unico/Cadastro-unico",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Emprego e qualificação",
+      "entries": [
+        {
+          "id": "sine-e-emprega-brasil",
+          "title": "SINE e Emprega Brasil",
+          "description": "Vagas, orientação e intermediação de emprego gratuitas. Não pague por promessa de vaga e confirme empregador, salário, endereço e horário.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://www.gov.br/pt-br/servicos/buscar-emprego-no-sistema-nacional-de-emprego-sine",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Ajuda jurídica e direitos",
+      "entries": [
+        {
+          "id": "diretorio-defensorias",
+          "title": "Diretório nacional das Defensorias Públicas",
+          "description": "Lista de contatos das Defensorias estaduais para confirmar unidade, horário e forma de atendimento.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://www.anadep.org.br/wtk/pagina/defensorias_nacionais",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documentos e identificação",
+      "entries": [
+        {
+          "id": "carteira-identidade-nacional",
+          "title": "Carteira de Identidade Nacional",
+          "description": "Informações oficiais sobre emissão da identidade. Centro POP, CRAS e Defensoria podem ajudar a reunir certidões e encaminhar pedidos.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "",
+          "website": "https://www.gov.br/governodigital/pt-br/identidade/cin/perguntas-frequentes-sobre-a-cin/onde-os-brasileiros-e-brasileiras",
+          "hours": "",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Endereço para correspondência",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Guarda de pertences",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Segurança e violência contra a mulher",
+      "entries": [
+        {
+          "id": "disque-100",
+          "title": "Disque 100 — direitos humanos",
+          "description": "Denuncie violência, discriminação, retirada de pertences ou outras violações. Para perigo imediato, use 190 ou 192.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "100",
+          "website": "https://www.gov.br/mdh/pt-br/ondh/",
+          "hours": "24 horas",
+          "how_to_access": ""
+        },
+        {
+          "id": "ligue-180",
+          "title": "Ligue 180 — violência contra a mulher",
+          "description": "Orientação nacional e encaminhamento para a rede de proteção. Em perigo imediato, ligue 190.",
+          "last_verified": "2026-12-11",
+          "address": "",
+          "phone": "180",
+          "website": "https://www.gov.br/mulheres/pt-br/ligue180",
+          "hours": "24 horas",
+          "how_to_access": ""
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Apoio especializado",
+      "entries": []
+    },
+    {
+      "id": "veterans",
+      "title": "Apoio a veteranos",
+      "entries": []
+    },
+    {
+      "id": "pets",
+      "title": "Ajuda com animais",
+      "entries": []
+    },
+    {
+      "id": "other",
+      "title": "Outros recursos úteis",
+      "entries": []
+    }
+  ]
+}
