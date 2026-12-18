@@ -1,0 +1,394 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "en",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "US",
+    "country_name": "United States",
+    "country_local_name": "United States",
+    "country_slug": "usa",
+    "region_code": "SD",
+    "region_name": "South Dakota",
+    "region_slug": "south-dakota",
+    "city_name": "Aberdeen",
+    "city_slug": "aberdeen"
+  },
+  "seo": {
+    "title": "Homeless and housing-crisis help in Aberdeen - No Home Help",
+    "description": "Current Aberdeen contacts for shelter, meals, day services, health care, benefits, jobs, legal help and specialist support."
+  },
+  "page": {
+    "heading": "Homeless and housing-crisis help in Aberdeen",
+    "last_verified": "2026-12-18",
+    "urgent": "Immediate danger or medical emergency: call 911. Local shelter or housing access: call 8006641349 (South Dakota Coordinated Entry — Aberdeen). Community referrals: call 211. Mental-health crisis: call or text 988.",
+    "notice": "Shelters and services can be full, change hours or require an assessment. Call before travelling whenever possible. No listing guarantees a bed, housing, appointment, benefit, payment, treatment or job.",
+    "intro": "Start with the local shelter-access or coordinated-entry contact. If one shelter is full, ask about overflow, outreach and the next safe option. State who needs help, whether children or a pet are present, and any urgent health, safety, mobility or language needs.",
+    "footer": "No Home Help is independent of government and service providers. Information was checked against official provider or government pages; report a change if a number, address or access rule is no longer correct."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergency help and referral",
+      "entries": [
+        {
+          "id": "911-emergency-services",
+          "title": "911 — emergency services",
+          "description": "Call for immediate danger, serious injury, suspected overdose, fire or a crime in progress. Give the exact address or nearest intersection.",
+          "last_verified": "2026-12-18",
+          "address": "Telephone service",
+          "phone": "911",
+          "website": "https://www.911.gov/needtocallortext911.html",
+          "hours": "24 hours",
+          "how_to_access": "Call 911. Do not use a shelter or referral number when someone needs an ambulance, fire response or immediate police help."
+        },
+        {
+          "id": "211-community-referrals",
+          "title": "211 — community-service referrals",
+          "description": "Referral service for current food, housing, health, transport and other help in Aberdeen. Availability and eligibility are controlled by each provider.",
+          "last_verified": "2026-12-18",
+          "address": "Telephone and online service",
+          "phone": "211",
+          "website": "https://www.211.org/",
+          "hours": "24 hours",
+          "how_to_access": "Call 211 and state the city, household type and immediate need. Ask the navigator to confirm hours and eligibility before travelling."
+        },
+        {
+          "id": "sd-coordinated-entry-aberdeen",
+          "title": "South Dakota Coordinated Entry — Aberdeen",
+          "description": "Local access point for housing assessment, outreach and current shelter referrals. An assessment or referral does not guarantee a bed or housing. Statewide assessment and referral system for people experiencing homelessness.",
+          "last_verified": "2026-12-18",
+          "address": "Telephone assessment for Brown County",
+          "phone": "8006641349",
+          "website": "https://dakotaathome.sd.gov/search/32121801-5688-56a9-8324-95518e4b9974",
+          "hours": "Monday–Friday business hours",
+          "how_to_access": "Call or visit during the stated hours. Explain who needs help, the current sleeping location and urgent health, safety, disability, family or pet needs. Ask separately about same-night shelter."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Shelter and housing access",
+      "entries": [
+        {
+          "id": "journey-home-aberdeen",
+          "title": "Journey Home — emergency housing by appointment",
+          "description": "Emergency or temporary shelter. Capacity, eligibility, identification, belongings and conduct rules can change. Emergency housing and supportive assistance for adults; responses may take up to 48 hours.",
+          "last_verified": "2026-12-18",
+          "address": "420 S Washington Street, Aberdeen, SD 57401",
+          "phone": "6057257031",
+          "website": "https://www.journeyhomesd.org/contactneed",
+          "hours": "Monday–Friday; call for an appointment",
+          "how_to_access": "Call before travelling. State who needs shelter and ask about space, intake time, identification, accessibility, belongings, pets and programme rules."
+        },
+        {
+          "id": "salvation-army-aberdeen",
+          "title": "Salvation Army Aberdeen — homelessness assistance",
+          "description": "Emergency or temporary shelter. Capacity, eligibility, identification, belongings and conduct rules can change. Call to ask about current emergency lodging, temporary housing or referral options.",
+          "last_verified": "2026-12-18",
+          "address": "1003 6th Avenue SW, Aberdeen, SD 57401",
+          "phone": "6052257410",
+          "website": "https://www.salvationarmyusa.org/sd/aberdeen/6th-avenue-sw-corps/",
+          "hours": "Monday–Friday 09:00–16:30",
+          "how_to_access": "Call before travelling. State who needs shelter and ask about space, intake time, identification, accessibility, belongings, pets and programme rules."
+        },
+        {
+          "id": "safe-harbor-aberdeen",
+          "title": "Safe Harbor — emergency domestic-violence shelter",
+          "description": "Emergency or temporary shelter. Capacity, eligibility, identification, belongings and conduct rules can change. Safe shelter for adults and children fleeing violence; limited on-site pet accommodation is available.",
+          "last_verified": "2026-12-18",
+          "address": "2005 S Merton Street, Aberdeen, SD 57401",
+          "phone": "6052261212",
+          "website": "https://safeharborsd.org/services/emergency-shelter/",
+          "hours": "24 hours",
+          "how_to_access": "Call before travelling. State who needs shelter and ask about space, intake time, identification, accessibility, belongings, pets and programme rules."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food",
+      "entries": [
+        {
+          "id": "journey-home-food-box",
+          "title": "Journey Home — food boxes",
+          "description": "Free meals, groceries or food-assistance referrals. Supplies, schedules and household rules can change. Monthly emergency food boxes are available with programme limits.",
+          "last_verified": "2026-12-18",
+          "address": "420 S Washington Street, Aberdeen, SD 57401",
+          "phone": "6057257031",
+          "website": "https://www.journeyhomesd.org/assist",
+          "hours": "Call for an appointment",
+          "how_to_access": "Call or check the provider before travelling. Confirm serving time, stock, documents and household eligibility."
+        },
+        {
+          "id": "salvation-army-aberdeen-food",
+          "title": "Salvation Army Aberdeen — food programmes",
+          "description": "Free meals, groceries or food-assistance referrals. Supplies, schedules and household rules can change.",
+          "last_verified": "2026-12-18",
+          "address": "1003 6th Avenue SW, Aberdeen, SD 57401",
+          "phone": "6052257410",
+          "website": "https://www.salvationarmyusa.org/sd/aberdeen/6th-avenue-sw-corps/",
+          "hours": "Monday–Friday; call for pantry and meal times",
+          "how_to_access": "Call or check the provider before travelling. Confirm serving time, stock, documents and household eligibility."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Community and religious help",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Showers, laundry and hygiene",
+      "entries": [
+        {
+          "id": "salvation-army-aberdeen-basic",
+          "title": "Salvation Army Aberdeen — clothing and basic-needs help",
+          "description": "Daytime access to showers, laundry, hygiene supplies or other basic services. Daily capacity and sign-up rules can change.",
+          "last_verified": "2026-12-18",
+          "address": "1003 6th Avenue SW, Aberdeen, SD 57401",
+          "phone": "6052257410",
+          "website": "https://www.salvationarmyusa.org/sd/aberdeen/6th-avenue-sw-corps/",
+          "hours": "Monday–Friday 09:00–16:30",
+          "how_to_access": "Call or ask staff how shower, laundry and hygiene sign-ups work that day. Bring only items the provider permits."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Clothing",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Health care",
+      "entries": [
+        {
+          "id": "aberdeen-community-health",
+          "title": "Aberdeen Community Health Center",
+          "description": "Primary, behavioral or low-cost health care. Appointment, walk-in, insurance and sliding-fee rules vary.",
+          "last_verified": "2026-12-18",
+          "address": "516 S Wilson Street, Aberdeen, SD 57401",
+          "phone": "6057253900",
+          "website": "https://www.horizonhealthcare.org/locations/aberdeen-community-health-center/",
+          "hours": "Call for appointments and current hours",
+          "how_to_access": "Call for an appointment or the current walk-in process. Ask about fees, documents, prescriptions and language or accessibility support."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Mental health and addiction",
+      "entries": [
+        {
+          "id": "988-crisis-lifeline",
+          "title": "988 Suicide & Crisis Lifeline",
+          "description": "Crisis counselling by call, text or chat for mental-health, suicide or substance-use distress. It is not a substitute for 911 during immediate physical danger or a medical emergency.",
+          "last_verified": "2026-12-18",
+          "address": "Telephone, text and online service",
+          "phone": "988",
+          "website": "https://988lifeline.org/",
+          "hours": "24 hours",
+          "how_to_access": "Call or text 988. Call 911 instead for immediate danger, serious injury or overdose requiring emergency medical care."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Public toilets and day facilities",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Phone charging and internet",
+      "entries": [
+        {
+          "id": "aberdeen-library",
+          "title": "K.O. Lee Aberdeen Public Library",
+          "description": "Public library access to computers, Wi-Fi, charging and printing. Guest sessions and printing may be limited.",
+          "last_verified": "2026-12-18",
+          "address": "215 4th Avenue SE, Aberdeen, SD 57401",
+          "phone": "6056267097",
+          "website": "https://aberdeen.sd.us/22/Library",
+          "hours": "Check current library hours",
+          "how_to_access": "Ask staff about guest computer access, Wi-Fi, charging and printing. Keep passwords and personal documents secure."
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": [
+        {
+          "id": "ride-line-aberdeen",
+          "title": "Ride Line — Aberdeen public transport",
+          "description": "Local public transport information. Routes, fares, reduced-fare rules and service hours can change.",
+          "last_verified": "2026-12-18",
+          "address": "Aberdeen and Brown County service",
+          "phone": "6056263333",
+          "website": "https://ridelinesd.org/",
+          "hours": "Reserve and check current service hours",
+          "how_to_access": "Check the current route and schedule before travelling. Ask about reduced fares, accessibility and service alerts."
+        }
+      ]
+    },
+    {
+      "id": "benefits",
+      "title": "Benefits and social support",
+      "entries": [
+        {
+          "id": "south-dakota-dss",
+          "title": "South Dakota DSS — SNAP and medical assistance",
+          "description": "Official route for food, medical, cash or related public-benefit applications. Eligibility and processing follow programme rules.",
+          "last_verified": "2026-12-18",
+          "address": "Online and local DSS offices",
+          "phone": "8779995612",
+          "website": "https://dss.sd.gov/economicassistance/",
+          "hours": "Telephone hours vary",
+          "how_to_access": "Apply and keep the confirmation number. Ask about expedited food assistance and respond promptly to verification requests."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Employment",
+      "entries": [
+        {
+          "id": "american-job-center-locator",
+          "title": "American Job Center — local job and training help",
+          "description": "Public employment service offering job search, resume, training and unemployment-service referrals. Individual programmes have eligibility rules.",
+          "last_verified": "2026-12-18",
+          "address": "Use the official locator for the nearest center",
+          "phone": "8778725627",
+          "website": "https://www.careeronestop.org/LocalHelp/AmericanJobCenters/find-american-job-centers.aspx",
+          "hours": "Hours vary by center",
+          "how_to_access": "Call or visit to confirm walk-in hours, identification needs and available job-search or training services."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Legal aid",
+      "entries": [
+        {
+          "id": "east-river-legal-services",
+          "title": "East River Legal Services",
+          "description": "Free civil legal information or representation for eligible low-income residents. Help is not guaranteed.",
+          "last_verified": "2026-12-18",
+          "address": "Statewide telephone and online intake",
+          "phone": "8009523015",
+          "website": "https://erlservices.org/",
+          "hours": "Call or apply online",
+          "how_to_access": "Mention any eviction, court, benefits, domestic-violence or filing deadline immediately during intake."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents and identification",
+      "entries": [
+        {
+          "id": "sd-driver-licensing-documents",
+          "title": "South Dakota Driver Licensing — identification documents",
+          "description": "Official information for obtaining or replacing identification documents. Fees, proof and residency rules apply.",
+          "last_verified": "2026-12-18",
+          "address": "Driver exam stations across South Dakota",
+          "phone": "6057736883",
+          "website": "https://dps.sd.gov/driver-licensing/required-documents",
+          "hours": "Check station hours and appointment rules",
+          "how_to_access": "Check the required documents and fee before visiting. Ask a shelter or caseworker about fee assistance if cost is a barrier."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Mailing address",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Storage",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Safety and domestic violence",
+      "entries": [
+        {
+          "id": "safe-harbor-crisis",
+          "title": "Safe Harbor — domestic-violence crisis line",
+          "description": "Confidential crisis support, safety planning, advocacy and possible shelter for survivors. Call 911 for immediate danger.",
+          "last_verified": "2026-12-18",
+          "address": "2005 S Merton Street, Aberdeen, SD 57401",
+          "phone": "6052261212",
+          "website": "https://safeharborsd.org/services/safety-planning/",
+          "hours": "24 hours",
+          "how_to_access": "Call from a safe device if possible. State whether children, immediate danger, shelter, transport, language help or pet safety are needed."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Specialist support",
+      "entries": [
+        {
+          "id": "lss-aberdeen",
+          "title": "Lutheran Social Services — youth and family support",
+          "description": "Specialist support for young people, families or another population facing homelessness. Age, household and programme rules apply.",
+          "last_verified": "2026-12-18",
+          "address": "110 6th Avenue SE, Suite 200, Aberdeen, SD 57401",
+          "phone": "6052291500",
+          "website": "https://lsssd.org/",
+          "hours": "Call for current programmes and referrals",
+          "how_to_access": "Call and confirm age or household eligibility, current openings, intake hours and required documents."
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Veterans support",
+      "entries": [
+        {
+          "id": "va-homeless-veterans-call-center",
+          "title": "National Call Center for Homeless Veterans",
+          "description": "VA line connecting veterans who are homeless or at risk with local shelter, housing, health-care and benefits support.",
+          "last_verified": "2026-12-18",
+          "address": "Telephone service",
+          "phone": "8774243838",
+          "website": "https://www.va.gov/homeless/nationalcallcenter.asp",
+          "hours": "24 hours",
+          "how_to_access": "Call and provide the veteran's location and immediate needs. Ask for the nearest local VA homeless coordinator and emergency options."
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "title": "Help for people with pets",
+      "entries": [
+        {
+          "id": "aberdeen-humane-society",
+          "title": "Aberdeen Area Humane Society — community pet help",
+          "description": "Pet-food, temporary-care or veterinary-support information. Funding, supplies and eligibility vary.",
+          "last_verified": "2026-12-18",
+          "address": "2511 385th Avenue S, Aberdeen, SD 57401",
+          "phone": "6052261200",
+          "website": "https://anewleashonlife.net/",
+          "hours": "Call for current assistance and shelter hours",
+          "how_to_access": "Call before travelling. Explain the housing situation, pet, location and urgent food, boarding or veterinary need."
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other useful resources",
+      "entries": []
+    }
+  ]
+}
