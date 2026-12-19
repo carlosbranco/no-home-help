@@ -1,0 +1,394 @@
+{
+  "$schema": "https://nohomehelp.com/schemas/city.schema.json",
+  "documentation": "https://github.com/carlosbranco/no-home-help/blob/main/EDIT_CITY_JSON.md",
+  "schema_version": 2,
+  "status": "published",
+  "locale": {
+    "language": "en",
+    "direction": "ltr",
+    "primary": true
+  },
+  "location": {
+    "continent": "Americas",
+    "country_code": "US",
+    "country_name": "United States",
+    "country_local_name": "United States",
+    "country_slug": "usa",
+    "region_code": "RI",
+    "region_name": "Rhode Island",
+    "region_slug": "rhode-island",
+    "city_name": "Pawtucket",
+    "city_slug": "pawtucket"
+  },
+  "seo": {
+    "title": "Homeless and housing-crisis help in Pawtucket - No Home Help",
+    "description": "Current Pawtucket contacts for shelter, meals, day services, health care, benefits, jobs, legal help and specialist support."
+  },
+  "page": {
+    "heading": "Homeless and housing-crisis help in Pawtucket",
+    "last_verified": "2026-12-19",
+    "urgent": "Immediate danger or medical emergency: call 911. Local shelter or housing access: call 4012145542 (OpenDoors Pawtucket Regional Access Point). Community referrals: call 211. Mental-health crisis: call or text 988.",
+    "notice": "Shelters and services can be full, change hours or require an assessment. Call before travelling whenever possible. No listing guarantees a bed, housing, appointment, benefit, payment, treatment or job.",
+    "intro": "Start with the local shelter-access or coordinated-entry contact. If one shelter is full, ask about overflow, outreach and the next safe option. State who needs help, whether children or a pet are present, and any urgent health, safety, mobility or language needs.",
+    "footer": "No Home Help is independent of government and service providers. Information was checked against official provider or government pages; report a change if a number, address or access rule is no longer correct."
+  },
+  "categories": [
+    {
+      "id": "emergency",
+      "title": "Emergency help and referral",
+      "entries": [
+        {
+          "id": "911-emergency-services",
+          "title": "911 — emergency services",
+          "description": "Call for immediate danger, serious injury, suspected overdose, fire or a crime in progress.",
+          "last_verified": "2026-12-19",
+          "address": "Telephone service",
+          "phone": "911",
+          "website": "https://www.911.gov/needtocallortext911.html",
+          "hours": "24 hours",
+          "how_to_access": "Call 911 and give the exact address or nearest intersection."
+        },
+        {
+          "id": "rhode-island-211",
+          "title": "211 Rhode Island",
+          "description": "Free multilingual referrals for housing, food, health, jobs, transport and other needs.",
+          "last_verified": "2026-12-19",
+          "address": "Telephone, text and online service statewide",
+          "phone": "211",
+          "website": "https://www.unitedwayri.org/get-help/",
+          "hours": "24 hours",
+          "how_to_access": "Call 211, text 898-211 or use the official directory; ask for the nearest open service."
+        },
+        {
+          "id": "opendoors-pawtucket-rap",
+          "title": "OpenDoors Pawtucket Regional Access Point",
+          "description": "Local housing assessment, shelter referral and case management.",
+          "last_verified": "2026-12-19",
+          "address": "1139 Main Street, Pawtucket, RI 02860",
+          "phone": "4012145542",
+          "website": "https://opendoorsri.org/pawtucketshelter.html",
+          "hours": "Monday–Friday 9 a.m.–3 p.m.",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "shelter",
+      "title": "Shelter and housing access",
+      "entries": [
+        {
+          "id": "pawtucket-group-shelter",
+          "title": "OpenDoors Pawtucket Group Shelter",
+          "description": "100-bed year-round shelter for adult men and women, with showers and support; referrals go through the local access point. Capacity, eligibility, identification, belongings and programme rules can change. A referral or assessment does not guarantee a bed.",
+          "last_verified": "2026-12-19",
+          "address": "1139 Main Street, Pawtucket, RI 02860",
+          "phone": "4012145542",
+          "website": "https://opendoorsri.org/pawtucketshelter.html",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        },
+        {
+          "id": "opendoors-housing",
+          "title": "OpenDoors — shelter and housing programmes",
+          "description": "Nearby group shelter, transitional recovery and supportive-housing programmes. Capacity, eligibility, identification, belongings and programme rules can change. A referral or assessment does not guarantee a bed.",
+          "last_verified": "2026-12-19",
+          "address": "485 Plainfield Street, Providence, RI 02909",
+          "phone": "4017815808",
+          "website": "https://opendoorsri.org/housing-summary.html",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        },
+        {
+          "id": "sojourner-house-pawtucket",
+          "title": "Sojourner House — survivor housing access",
+          "description": "Confidential housing assessment, advocacy and shelter referral for people fleeing domestic violence. Capacity, eligibility, identification, belongings and programme rules can change. A referral or assessment does not guarantee a bed.",
+          "last_verified": "2026-12-19",
+          "address": "1570 Westminster Street, Providence, RI 02909",
+          "phone": "4017653232",
+          "website": "https://sojournerri.org/get-help/",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "title": "Food",
+      "entries": [
+        {
+          "id": "bvcap-pawtucket",
+          "title": "Blackstone Valley Community Action Program",
+          "description": "Local food, benefits, heating and family-support programmes. Meal times, pantry stock and household rules can change; confirm before travelling.",
+          "last_verified": "2026-12-19",
+          "address": "32 Goff Avenue, Pawtucket, RI 02860",
+          "phone": "4017234520",
+          "website": "https://bvcap.org/",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        },
+        {
+          "id": "rhode-island-food-bank",
+          "title": "Rhode Island Community Food Bank — Find Food",
+          "description": "Official directory of member pantries and meal sites. Meal times, pantry stock and household rules can change; confirm before travelling.",
+          "last_verified": "2026-12-19",
+          "address": "Statewide food-assistance directory",
+          "phone": "4019426325",
+          "website": "https://rifoodbank.org/find-food/",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "community",
+      "title": "Community and religious help",
+      "entries": []
+    },
+    {
+      "id": "hygiene",
+      "title": "Showers, laundry and hygiene",
+      "entries": [
+        {
+          "id": "shower-to-empower-pawtucket",
+          "title": "House of Hope — Shower to Empower mobile service",
+          "description": "Mobile outreach, housing assessment and hygiene support; location and schedule can change. Access to showers, laundry or hygiene supplies can depend on programme status and daily capacity.",
+          "last_verified": "2026-12-19",
+          "address": "Tuesday site: 36 Park Place, Pawtucket, RI 02860",
+          "phone": "4014633324",
+          "website": "https://housing.ri.gov/resources/individuals-experiencing-homelessness",
+          "hours": "Tuesday mornings; verify current schedule",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "clothing",
+      "title": "Clothing",
+      "entries": []
+    },
+    {
+      "id": "health",
+      "title": "Health care",
+      "entries": [
+        {
+          "id": "bvchc-pawtucket",
+          "title": "Blackstone Valley Community Health Care",
+          "description": "Community medical, dental and behavioural-health care. Ask about same-day access, fees, insurance, sliding scales and documents before travelling.",
+          "last_verified": "2026-12-19",
+          "address": "39 East Avenue, Pawtucket, RI 02860",
+          "phone": "4017220081",
+          "website": "https://www.bvchc.org/",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "mental-health",
+      "title": "Mental health and addiction",
+      "entries": [
+        {
+          "id": "community-care-alliance",
+          "title": "Community Care Alliance",
+          "description": "Regional mental-health, substance-use, housing and crisis-support services. For immediate danger call 911; for a mental-health or substance-use crisis call or text 988.",
+          "last_verified": "2026-12-19",
+          "address": "245 Main Street, Woonsocket, RI 02895",
+          "phone": "4012357000",
+          "website": "https://www.communitycareri.org/",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "public-facilities",
+      "title": "Public toilets and day facilities",
+      "entries": []
+    },
+    {
+      "id": "phone-internet",
+      "title": "Phone charging and internet",
+      "entries": [
+        {
+          "id": "pawtucket-library",
+          "title": "Pawtucket Public Library",
+          "description": "Public computers, Wi-Fi, charging and information services. Library cards may be required for some services, but staff can explain guest computer and charging access.",
+          "last_verified": "2026-12-19",
+          "address": "13 Summer Street, Pawtucket, RI 02860",
+          "phone": "4017253714",
+          "website": "https://www.pawtucketlibrary.org/",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "transport",
+      "title": "Transport",
+      "entries": [
+        {
+          "id": "ripta-pawtucket",
+          "title": "RIPTA — public transport",
+          "description": "Statewide bus routes, fares and reduced-fare information. Routes, fares, eligibility and booking requirements can change; confirm the trip in advance.",
+          "last_verified": "2026-12-19",
+          "address": "Rhode Island service area",
+          "phone": "4017819400",
+          "website": "https://www.ripta.com/",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "benefits",
+      "title": "Benefits and social support",
+      "entries": [
+        {
+          "id": "rhode-island-benefits",
+          "title": "Rhode Island DHS — public benefits",
+          "description": "Official applications for SNAP, cash assistance, health coverage and other benefits. Eligibility and required documents depend on the programme; an application does not guarantee approval.",
+          "last_verified": "2026-12-19",
+          "address": "Online and local DHS access",
+          "phone": "8556974347",
+          "website": "https://dhs.ri.gov/apply-now",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "employment",
+      "title": "Employment",
+      "entries": [
+        {
+          "id": "rhode-island-career-services-pawtucket",
+          "title": "Rhode Island jobseeker services",
+          "description": "State job-search, training and unemployment assistance. Ask about walk-in job search, training, unemployment and document requirements.",
+          "last_verified": "2026-12-19",
+          "address": "Statewide online and career-centre access",
+          "phone": "4014624100",
+          "website": "https://dlt.ri.gov/individuals/jobseeker-resources",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "legal",
+      "title": "Legal aid",
+      "entries": [
+        {
+          "id": "rhode-island-legal-services",
+          "title": "Rhode Island Legal Services",
+          "description": "Civil legal help for eligible low-income Rhode Islanders. Civil legal help is subject to eligibility, conflict checks, case type and staff capacity.",
+          "last_verified": "2026-12-19",
+          "address": "Statewide telephone intake",
+          "phone": "4012742652",
+          "website": "https://www.rils.org/",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "documents",
+      "title": "Documents and identification",
+      "entries": [
+        {
+          "id": "rhode-island-state-id",
+          "title": "Rhode Island DMV — state identification card",
+          "description": "Official state-ID requirements, fees and DMV information. Fees, identity evidence, residency evidence and appointment rules vary by document.",
+          "last_verified": "2026-12-19",
+          "address": "600 New London Avenue, Cranston, RI 02920",
+          "phone": "4014624368",
+          "website": "https://dmv.ri.gov/licenses-permits-ids/state-id",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "mail",
+      "title": "Mailing address",
+      "entries": []
+    },
+    {
+      "id": "storage",
+      "title": "Storage",
+      "entries": []
+    },
+    {
+      "id": "safety",
+      "title": "Safety and domestic violence",
+      "entries": [
+        {
+          "id": "sojourner-house-pawtucket-safety",
+          "title": "Sojourner House",
+          "description": "Confidential safety planning, advocacy and housing or shelter access. Services are confidential. If it is unsafe to call, use the provider website only from a safe device.",
+          "last_verified": "2026-12-19",
+          "address": "1570 Westminster Street, Providence, RI 02909",
+          "phone": "4017653232",
+          "website": "https://sojournerri.org/get-help/",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "specialist-support",
+      "title": "Specialist support",
+      "entries": [
+        {
+          "id": "opendoors-resource-center",
+          "title": "OpenDoors Resource Center",
+          "description": "Housing applications, employment services, re-entry support and referrals. Eligibility and availability vary; call or visit to explain the current situation and immediate need.",
+          "last_verified": "2026-12-19",
+          "address": "485 Plainfield Street, Providence, RI 02909",
+          "phone": "4017815808",
+          "website": "https://opendoorsri.org/contact-us.html",
+          "hours": "Monday–Friday 9 a.m.–4 p.m.; verify before travelling",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "veterans",
+      "title": "Veterans support",
+      "entries": [
+        {
+          "id": "va-homeless-veterans",
+          "title": "VA National Call Center for Homeless Veterans",
+          "description": "Connects veterans who are homeless or at risk with VA housing and support services. The national line connects homeless and at-risk veterans with VA services; it does not guarantee immediate accommodation.",
+          "last_verified": "2026-12-19",
+          "address": "Telephone service and local VA referrals",
+          "phone": "8774243838",
+          "website": "https://www.va.gov/homeless/nationalcallcenter.asp",
+          "hours": "24 hours",
+          "how_to_access": "Call 877-424-3838. Veterans can call directly; another person may also call with the veteran present when possible."
+        }
+      ]
+    },
+    {
+      "id": "pets",
+      "title": "Help for people with pets",
+      "entries": [
+        {
+          "id": "rhode-island-spca-pawtucket",
+          "title": "Rhode Island SPCA",
+          "description": "Regional animal-welfare provider; ask about current pet-food, veterinary and safe-care referrals. Ask before travelling because food, veterinary funds, foster care and boarding capacity can change.",
+          "last_verified": "2026-12-19",
+          "address": "155 Plan Way, Warwick, RI 02886",
+          "phone": "4014388150",
+          "website": "https://www.rispca.org/",
+          "hours": "Call or check the website for current hours",
+          "how_to_access": "Call or visit the official website before travelling. Explain who needs help, the current situation and any urgent health, safety, disability, family, language or pet needs."
+        }
+      ]
+    },
+    {
+      "id": "other",
+      "title": "Other useful resources",
+      "entries": []
+    }
+  ]
+}
